@@ -1,6 +1,5 @@
 {
   "dependencies": {
-    "com.anklebreaker.unity-mcp": "2.32.0",
     "com.apple.unityplugin.core": "3.1.17",
     "com.apple.unityplugin.gamekit": "2.2.18",
     "com.applovin.mediation.adapters.bidmachine.android": "3040000.0.0",
@@ -16,11 +15,11 @@
     "com.applovin.mediation.adapters.google.android": "24050001.0.0",
     "com.applovin.mediation.adapters.google.ios": "12110000.0.0",
     "com.applovin.mediation.adapters.inmobi.android": "11020000.0.0",
-    "com.applovin.mediation.adapters.inmobi.ios": "11020000.0.0",
+    "com.applovin.mediation.adapters.inmobi.ios": "11030000.0.0",
     "com.applovin.mediation.adapters.ironsource.android": "811010000.0.0",
     "com.applovin.mediation.adapters.ironsource.ios": "811000000.0.0",
     "com.applovin.mediation.adapters.mintegral.android": "16099100.0.0",
-    "com.applovin.mediation.adapters.mintegral.ios": "707090000.0.0",
+    "com.applovin.mediation.adapters.mintegral.ios": "801050000.0.0",
     "com.applovin.mediation.adapters.moloco.android": "4080000.0.0",
     "com.applovin.mediation.adapters.moloco.ios": "4060000.0.0",
     "com.applovin.mediation.adapters.unityads.android": "4160100.0.0",
@@ -31,6 +30,7 @@
     "com.code-philosophy.luban": "1.1.1",
     "com.code-philosophy.obfuz": "3.1.0",
     "com.code-philosophy.obfuz4hybridclr": "3.0.0",
+    "com.deviceqa.autotest-bridge": "https://github.com/dehuaichendragonplus/device_qa.git#upm",
     "com.dragonplus.ad.max": "1.0.253",
     "com.dragonplus.gooleplay": "1.0.132",
     "com.dragonplus.haptics": "1.0.93",
@@ -41,12 +41,11 @@
     "com.unity.2d.sprite": "1.0.0",
     "com.unity.2d.tilemap": "1.0.0",
     "com.unity.2d.tilemap.extras": "3.1.3",
-    "com.unity.ai.inference": "2.5.0",
     "com.unity.collab-proxy": "2.7.1",
     "com.unity.collections": "2.5.7",
+    "com.unity.device-simulator.devices": "1.0.1",
     "com.unity.feature.development": "1.0.1",
     "com.unity.ide.rider": "3.0.36",
-    "com.unity.memoryprofiler": "1.1.6",
     "com.unity.mobile.android-logcat": "1.4.7",
     "com.unity.mobile.notifications": "2.4.0",
     "com.unity.purchasing": "4.14.2",
@@ -78,7 +77,8 @@
     "com.unity.modules.unitywebrequestaudio": "1.0.0",
     "com.unity.modules.unitywebrequesttexture": "1.0.0",
     "com.unity.modules.unitywebrequestwww": "1.0.0",
-    "com.unity.modules.video": "1.0.0"
+    "com.unity.modules.video": "1.0.0",
+    "com.unity.pipeline": "1.0.1"
   },
   "scopedRegistries": [
     {
@@ -119,7 +119,6 @@
       "name": "package.openupm.com",
       "url": "https://package.openupm.com",
       "scopes": [
-        "com.anklebreaker.unity-mcp",
         "com.code-philosophy.hybridclr",
         "com.code-philosophy.luban",
         "com.code-philosophy.obfuz",

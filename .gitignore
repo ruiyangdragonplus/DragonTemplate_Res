@@ -1,16 +1,32 @@
-# 本仓库若作为 Unity 工程打开（美术迭代用），忽略 Unity 派生目录
-[Ll]ibrary/
-[Tt]emp/
-[Oo]bj/
-[Ll]ogs/
-[Uu]serSettings/
+# 美术工程里归本仓库管的只有三样：资源、第三方插件、美术工具。
+# 其余内容（代码空壳、场景、工程设置等）由工具栏的「更新代码」从 dll 分支取来，不要提交。
+/ArtProject/Assets/*
+!/ArtProject/Assets/Res/
+!/ArtProject/Assets/Res.meta
+!/ArtProject/Assets/ThirdParty/
+!/ArtProject/Assets/ThirdParty.meta
+!/ArtProject/Assets/ArtTools/
+!/ArtProject/Assets/ArtTools.meta
+
+# 工程设置只留 Unity 版本号（Unity Hub 靠它选版本），其余随代码一起来
+/ArtProject/ProjectSettings/*
+!/ArtProject/ProjectSettings/ProjectVersion.txt
+
+# Unity 自己生成的
+/ArtProject/[Ll]ibrary/
+/ArtProject/[Tt]emp/
+/ArtProject/[Oo]bj/
+/ArtProject/[Ll]ogs/
+/ArtProject/[Uu]ser[Ss]ettings/
+/ArtProject/[Bb]uild/
+/ArtProject/*.csproj
+/ArtProject/*.sln
+/ArtProject/.vs/
+/ArtProject/.idea/
+/ArtProject/.vscode/
+FR2_Cache.asset
+FR2_Cache.asset.meta
+
+# 系统
 .DS_Store
 Thumbs.db
-
-# 美术工程派生目录
-ArtProject/[Ll]ibrary/
-ArtProject/[Tt]emp/
-ArtProject/[Ll]ogs/
-ArtProject/[Uu]serSettings/
-ArtProject/*.csproj
-ArtProject/*.sln

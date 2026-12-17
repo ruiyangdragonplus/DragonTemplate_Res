@@ -5,7 +5,6 @@ using System.Collections.Generic;
 using System.IO;
 using System.Linq;
 using System.Text.RegularExpressions;
-using Beebyte.Obfuscator;
 using Newtonsoft.Json;
 using UnityEditor;
 using UnityEditorInternal;
@@ -144,8 +143,16 @@ namespace ExportDllFixGuid
             if (Directory.Exists(dllPlatformDir))
                 Directory.Delete(dllPlatformDir, true);
 
-            List<string> assemblies = new List<string>();
-            foreach (var ada in config.assemblyDefinitionAssets)
+            // 导出清单 = 配置里列的 + Assets 下能找到的全部 asmdef。新加的程序集不用再手工登记，
+            // 漏登记会让美术工程里对应的脚本丢失。哪些进美术工程由 Tools/art_dll.py 按壳的范围决定。
+            List<AssemblyDefinitionAsset> asmdefAssets = new List<AssemblyDefinitionAsset>(config.assemblyDefinitionAssets);
+            foreach (string guid in AssetDatabase.FindAssets("t:AssemblyDefinitionAsset", new[] {"Assets"}))
+            {
+                asmdefAssets.Add(AssetDatabase.LoadAssetAtPath<AssemblyDefinitionAsset>(AssetDatabase.GUIDToAssetPath(guid)));
+            }
+
+            HashSet<string> assemblies = new HashSet<string>();
+            foreach (var ada in asmdefAssets)
             {
                 if(ada == null)
                     continue;
@@ -156,35 +163,21 @@ namespace ExportDllFixGuid
                 }
             }
 
-            List<string> obfuscateDlls = new List<string>();
+            // 美术工程拿到的是未混淆的原样 DLL（防的是看到源码，不防反编译）。
+            // 当前目标下没编出来的程序集（限定了平台或宏）跳过。
+            int exported = 0;
             foreach (string assembly in assemblies)
             {
-                string target = $"{dllPlatformDir}/{assembly}";
-                CopyFile($"Library/ScriptAssemblies/{assembly}.dll",
-                         $"{target}.dll");
-                CopyFile($"Library/ScriptAssemblies/{assembly}.pdb",
-                         $"{target}.pdb");
-                obfuscateDlls.Add($"{target}.dll");
-            }
-            
-            List<UnityEngine.Object> assemblyDlls = new List<UnityEngine.Object>();
-            if(platformName == "Android")
-                assemblyDlls = config.assemblysAndroid;
-            else if(platformName == "iOS")
-                assemblyDlls = config.assemblysIOS;
-            else if(platformName == "WindowsMacLinux")
-                assemblyDlls = config.assemblysStandalone;
-            foreach (Object assembly in assemblyDlls)
-            {
-                if(assembly == null)
+                if (!File.Exists($"Library/ScriptAssemblies/{assembly}.dll"))
                     continue;
-                string target = $"{dllPlatformDir}/{assembly.name}";
-                string assetPath = AssetDatabase.GetAssetPath(assembly);
-                CopyFile(assetPath, $"{target}.dll");
-                obfuscateDlls.Add($"{target}.dll");
+                string target = $"{dllPlatformDir}/{assembly}";
+                CopyFile($"Library/ScriptAssemblies/{assembly}.dll", $"{target}.dll");
+                if (File.Exists($"Library/ScriptAssemblies/{assembly}.pdb"))
+                    CopyFile($"Library/ScriptAssemblies/{assembly}.pdb", $"{target}.pdb");
+                exported++;
             }
 
-            Obfuscate(obfuscateDlls.ToArray());
+            Debug.Log($"[ExportDll] {platformName}: {exported} 个程序集 -> {dllPlatformDir}");
 
             // foreach (Object file in config.fileAssets)
             // {
@@ -481,32 +474,6 @@ namespace ExportDllFixGuid
             }
 
             return false;
-        }
-
-        static void Obfuscate(string[] dlls)
-        {
-            var options     = OptionsManager.LoadOptions();
-            var lastEnabled = options.enabled;
-            try
-            {
-                options.enabled = false;
-                foreach (var dll in dlls)
-                {
-                    try
-                    {
-                        Obfuscator.Obfuscate(new[] { dll }, null, options, EditorUserBuildSettings.activeBuildTarget);
-                    }
-                    catch (Exception ex)
-                    {
-                        Debug.LogErrorFormat("{0} Obfuscate Error, {1}", dll, ex.Message);
-                    }
-                }
-            }
-            finally
-            {
-                options.enabled = lastEnabled;
-                EditorUtility.ClearProgressBar();
-            }
         }
 
         static void CopyFile(string fromFilePath, string toFilePath)

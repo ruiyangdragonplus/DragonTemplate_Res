@@ -178,7 +178,7 @@ namespace YooAsset
 		public static void Encrypt(string savePath)
 		{
 			byte[] bytesData = FileUtility.ReadAllBytes(savePath);
-			bytesData = YooEncryptDecrypt.EncryptBytes(bytesData);
+			bytesData = ManifestCodec.Encrypt(bytesData);
             
 			using (FileStream fs = new FileStream(savePath, FileMode.Create))
 			{
@@ -189,7 +189,7 @@ namespace YooAsset
 
 		public static byte[] Decrypt(byte[] binaryData)
 		{
-			return YooEncryptDecrypt.DecryptBytes(binaryData);
+			return ManifestCodec.Decrypt(binaryData);
 		}
 #endif
 

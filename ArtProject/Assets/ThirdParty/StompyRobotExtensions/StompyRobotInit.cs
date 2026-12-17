@@ -1,3 +1,4 @@
+#if !DISABLE_SRDEBUGGER
 using System;
 using UnityEngine;
 
@@ -24,3 +25,4 @@ public class StompyRobotInit : MonoBehaviour
         }
     }
 }
+#endif

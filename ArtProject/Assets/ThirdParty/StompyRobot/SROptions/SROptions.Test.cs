@@ -1,4 +1,5 @@
-﻿//#define ENABLE_TEST_SROPTIONS
+﻿#if !DISABLE_SRDEBUGGER
+//#define ENABLE_TEST_SROPTIONS
 
 using System;
 using System.ComponentModel;
@@ -377,3 +378,4 @@ public partial class SROptions
 
 #endif
 }
+#endif

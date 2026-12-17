@@ -6,5 +6,8 @@
     "includePlatforms": [
         "Editor"
     ],
-    "excludePlatforms": []
+    "excludePlatforms": [],
+    "defineConstraints": [
+        "!DISABLE_SRDEBUGGER"
+    ]
 }

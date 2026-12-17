@@ -1,4 +1,5 @@
-﻿using System;
+﻿#if !DISABLE_SRDEBUGGER
+using System;
 
 public partial class SROptions
 {
@@ -62,3 +63,4 @@ public partial class SROptions
         }
     }
 }
+#endif

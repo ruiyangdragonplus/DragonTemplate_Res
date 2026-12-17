@@ -1,4 +1,5 @@
-﻿using System.ComponentModel;
+﻿#if !DISABLE_SRDEBUGGER
+using System.ComponentModel;
 using SRF.Service;
 using UnityEngine;
 using UnityEngine.Scripting;
@@ -52,3 +53,4 @@ public partial class SROptions : INotifyPropertyChanged
         remove { InterfacePropertyChangedEventHandler -= value; }
     }
 }
+#endif

@@ -30,7 +30,7 @@ namespace YooAsset
 
         public DeserializeManifestOperation(byte[] binaryData)
         {
-           	_buffer = new BufferReader(YooEncryptDecrypt.DecryptBytes(binaryData));
+           	_buffer = new BufferReader(ManifestCodec.Decrypt(binaryData));
         }
         internal override void InternalOnStart()
         {
