@@ -54,6 +54,7 @@
     "com.unity.timeline": "1.7.7",
     "com.unity.ugui": "1.0.0",
     "com.yasirkula.nativeshare": "1.5.3",
+    "com.yasirkula.ingamedebugconsole": "1.9.1",
     "com.unity.modules.androidjni": "1.0.0",
     "com.unity.modules.animation": "1.0.0",
     "com.unity.modules.assetbundle": "1.0.0",
@@ -120,7 +121,8 @@
         "com.code-philosophy.hybridclr",
         "com.code-philosophy.luban",
         "com.code-philosophy.obfuz",
-        "com.code-philosophy.obfuz4hybridclr"
+        "com.code-philosophy.obfuz4hybridclr",
+        "com.yasirkula.ingamedebugconsole"
       ]
     }
   ]
