@@ -1,7 +1,0 @@
-fileFormatVersion: 2
-guid: _replace_guid_
-TextScriptImporter:
-  externalObjects: {}
-  userData: 
-  assetBundleName: 
-  assetBundleVariant: 

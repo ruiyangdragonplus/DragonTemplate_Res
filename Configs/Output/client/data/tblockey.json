@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "key": "NAME"
+  },
+  {
+    "id": 2,
+    "key": "UI_button_level"
+  },
+  {
+    "id": 3,
+    "key": "UI_button_continue"
+  },
+  {
+    "id": 4,
+    "key": "UI_button_ok"
+  },
+  {
+    "id": 5,
+    "key": "UI_button_return"
+  },
+  {
+    "id": 6,
+    "key": "UI_button_off"
+  },
+  {
+    "id": 7,
+    "key": "UI_button_on"
+  },
+  {
+    "id": 8,
+    "key": "UI_button_claim"
+  },
+  {
+    "id": 9,
+    "key": "UI_button_claimed"
+  },
+  {
+    "id": 10,
+    "key": "UI_button_new"
+  },
+  {
+    "id": 11,
+    "key": "UI_button_tap_continue"
+  },
+  {
+    "id": 12,
+    "key": "UI_button_TapToClaim"
+  },
+  {
+    "id": 13,
+    "key": "UI_button_update"
+  },
+  {
+    "id": 14,
+    "key": "UI_button_yes"
+  },
+  {
+    "id": 15,
+    "key": "UI_button_no"
+  },
+  {
+    "id": 16,
+    "key": "UI_button_free"
+  },
+  {
+    "id": 17,
+    "key": "UI_button_next"
+  },
+  {
+    "id": 18,
+    "key": "UI_button_open"
+  },
+  {
+    "id": 19,
+    "key": "UI_button_retry"
+  },
+  {
+    "id": 20,
+    "key": "UI_button_buy"
+  },
+  {
+    "id": 21,
+    "key": "UI_seting_title"
+  },
+  {
+    "id": 22,
+    "key": "UI_seting_sound"
+  },
+  {
+    "id": 23,
+    "key": "UI_seting_vibration"
+  },
+  {
+    "id": 24,
+    "key": "UI_seting_music"
+  },
+  {
+    "id": 25,
+    "key": "UI_seting_Language"
+  },
+  {
+    "id": 26,
+    "key": "ui_settings_delete"
+  },
+  {
+    "id": 27,
+    "key": "ui_delete_account_title"
+  },
+  {
+    "id": 28,
+    "key": "ui_delete_account_desc1"
+  },
+  {
+    "id": 29,
+    "key": "ui_delete_account_desc2"
+  },
+  {
+    "id": 30,
+    "key": "ui_delete_account_desc3"
+  },
+  {
+    "id": 31,
+    "key": "UI_seting_Privacy"
+  },
+  {
+    "id": 32,
+    "key": "UI_seting_Terms"
+  },
+  {
+    "id": 33,
+    "key": "UI_setting_user_id"
+  },
+  {
+    "id": 34,
+    "key": "UI_setting_version"
+  },
+  {
+    "id": 35,
+    "key": "UI_pause_title"
+  },
+  {
+    "id": 36,
+    "key": "UI_props_title"
+  },
+  {
+    "id": 37,
+    "key": "UI_props_name1"
+  },
+  {
+    "id": 38,
+    "key": "UI_props_desc1"
+  },
+  {
+    "id": 39,
+    "key": "UI_props_name2"
+  },
+  {
+    "id": 40,
+    "key": "UI_props_desc2"
+  },
+  {
+    "id": 41,
+    "key": "UI_props_name3"
+  },
+  {
+    "id": 42,
+    "key": "UI_props_desc3"
+  },
+  {
+    "id": 43,
+    "key": "UI_tips_AdsLoading"
+  },
+  {
+    "id": 44,
+    "key": "UI_tips_propsunlock"
+  },
+  {
+    "id": 45,
+    "key": "UI_tips_props1"
+  },
+  {
+    "id": 46,
+    "key": "UI_tips_props2"
+  },
+  {
+    "id": 47,
+    "key": "UI_DownloadFailed_text"
+  },
+  {
+    "id": 48,
+    "key": "UI_notice_title"
+  },
+  {
+    "id": 49,
+    "key": "UI_choose_progress_title_text"
+  },
+  {
+    "id": 50,
+    "key": "UI_choose_progress_desc_main_text"
+  },
+  {
+    "id": 51,
+    "key": "UI_choose_progress_on_server"
+  },
+  {
+    "id": 52,
+    "key": "UI_choose_progress_on_device"
+  },
+  {
+    "id": 53,
+    "key": "UI_choose_progress_button_server"
+  },
+  {
+    "id": 54,
+    "key": "UI_choose_progress_button_device"
+  },
+  {
+    "id": 55,
+    "key": "UI_profile_force_use_server_profile_desc"
+  },
+  {
+    "id": 95,
+    "key": "UI_privacy_message_native_title"
+  },
+  {
+    "id": 56,
+    "key": "UI_privacy_message_native"
+  },
+  {
+    "id": 96,
+    "key": "UI_privacy_message_native_button"
+  },
+  {
+    "id": 57,
+    "key": "UI_errmsg_duplicate_login_native"
+  },
+  {
+    "id": 58,
+    "key": "UI_button_play"
+  },
+  {
+    "id": 59,
+    "key": "UI_level_preview_title"
+  },
+  {
+    "id": 60,
+    "key": "UI_main_level"
+  },
+  {
+    "id": 61,
+    "key": "UI_main_comingsoon"
+  },
+  {
+    "id": 62,
+    "key": "UI_level_preview_desc"
+  },
+  {
+    "id": 63,
+    "key": "UI_button_home"
+  },
+  {
+    "id": 64,
+    "key": "UI_setting_contactus"
+  },
+  {
+    "id": 65,
+    "key": "UI_email_title"
+  },
+  {
+    "id": 66,
+    "key": "UI_button_send"
+  },
+  {
+    "id": 67,
+    "key": "UI_email_desc"
+  },
+  {
+    "id": 68,
+    "key": "UI_contactus_panel_email_textbox_text"
+  },
+  {
+    "id": 69,
+    "key": "UI_contactus_panel_input_textbox_text"
+  },
+  {
+    "id": 70,
+    "key": "UI_contactus_panel_email_err_text"
+  },
+  {
+    "id": 71,
+    "key": "UI_shop_ads_package"
+  },
+  {
+    "id": 72,
+    "key": "UI_shop_ads_package_desc"
+  },
+  {
+    "id": 73,
+    "key": "UI_claim_title"
+  },
+  {
+    "id": 74,
+    "key": "UI_compensation_title"
+  },
+  {
+    "id": 75,
+    "key": "UI_cannot_connect_store"
+  },
+  {
+    "id": 76,
+    "key": "UI_tips_notselected"
+  },
+  {
+    "id": 77,
+    "key": "ui_game_moves"
+  },
+  {
+    "id": 78,
+    "key": "ui_game_level"
+  },
+  {
+    "id": 79,
+    "key": "ui_game_props_add_popup"
+  },
+  {
+    "id": 80,
+    "key": "ui_game_props_add_popup_desc_1"
+  },
+  {
+    "id": 81,
+    "key": "ui_game_props_add_popup_desc_2"
+  },
+  {
+    "id": 82,
+    "key": "ui_game_props_add_popup_desc_3"
+  },
+  {
+    "id": 83,
+    "key": "ui_game_props_add_popup_desc_4"
+  },
+  {
+    "id": 84,
+    "key": "ui_game_props_unlock_popup"
+  },
+  {
+    "id": 85,
+    "key": "ui_game_props_unlock_popup_1"
+  },
+  {
+    "id": 86,
+    "key": "ui_game_props_unlock_popup_2"
+  },
+  {
+    "id": 87,
+    "key": "ui_game_props_unlock_popup_3"
+  },
+  {
+    "id": 88,
+    "key": "ui_game_props_unlock_popup_4"
+  },
+  {
+    "id": 90,
+    "key": "ui_game_hard_tips_1"
+  },
+  {
+    "id": 91,
+    "key": "ui_game_hard_tips_2"
+  },
+  {
+    "id": 113,
+    "key": "ui_game_hard_tips_3"
+  },
+  {
+    "id": 92,
+    "key": "ui_game_loose_life_popup_title"
+  },
+  {
+    "id": 93,
+    "key": "ui_game_loose_life_popup_desc"
+  },
+  {
+    "id": 94,
+    "key": "ui_game_loose_life_popup_button"
+  },
+  {
+    "id": 97,
+    "key": "ui_life_max"
+  },
+  {
+    "id": 98,
+    "key": "ui_life_add_title"
+  },
+  {
+    "id": 99,
+    "key": "ui_life_add_desc"
+  },
+  {
+    "id": 100,
+    "key": "ui_life_add_button"
+  },
+  {
+    "id": 101,
+    "key": "ui_game_pass_title"
+  },
+  {
+    "id": 102,
+    "key": "ui_game_fail_title"
+  },
+  {
+    "id": 103,
+    "key": "ui_game_fail_desc"
+  },
+  {
+    "id": 104,
+    "key": "ui_game_fail_add_moves"
+  },
+  {
+    "id": 105,
+    "key": "ui_game_fail_skip"
+  },
+  {
+    "id": 106,
+    "key": "ui_game_fail_check"
+  },
+  {
+    "id": 107,
+    "key": "ui_game_fail_confirm_title"
+  },
+  {
+    "id": 108,
+    "key": "ui_game_fail_confirm_desc"
+  },
+  {
+    "id": 109,
+    "key": "ui_game_fail_confirm_button_1"
+  },
+  {
+    "id": 110,
+    "key": "ui_game_fail_confirm_button_2"
+  },
+  {
+    "id": 111,
+    "key": "ui_main_level_max"
+  },
+  {
+    "id": 112,
+    "key": "ui_tips"
+  },
+  {
+    "id": 114,
+    "key": "ui_tips_not_enough_coin"
+  },
+  {
+    "id": 115,
+    "key": "ui_ad_loading"
+  },
+  {
+    "id": 116,
+    "key": "ui_ad_notunlock"
+  },
+  {
+    "id": 117,
+    "key": "ui_ad_cooldown"
+  },
+  {
+    "id": 118,
+    "key": "ui_ad_timeslimited"
+  },
+  {
+    "id": 119,
+    "key": "ui_internet_check"
+  },
+  {
+    "id": 120,
+    "key": "ui_text_connectfail1"
+  },
+  {
+    "id": 121,
+    "key": "ui_text_connectfail2"
+  },
+  {
+    "id": 122,
+    "key": "ui_text_connectfail3"
+  },
+  {
+    "id": 123,
+    "key": "ui_text_connectfail4"
+  },
+  {
+    "id": 124,
+    "key": "ui_desc_otherlog"
+  },
+  {
+    "id": 125,
+    "key": "ui_desc_netoff1"
+  },
+  {
+    "id": 126,
+    "key": "ui_desc_netoff2"
+  },
+  {
+    "id": 127,
+    "key": "ui_desc_failedconnect_gp"
+  },
+  {
+    "id": 128,
+    "key": "ui_desc_failedconnect_ap"
+  },
+  {
+    "id": 129,
+    "key": "ui_desc_failedpurchase1"
+  },
+  {
+    "id": 130,
+    "key": "ui_desc_failedpurchase3"
+  },
+  {
+    "id": 131,
+    "key": "ui_desc_replenishment"
+  },
+  {
+    "id": 132,
+    "key": "ui_iap_restore"
+  },
+  {
+    "id": 133,
+    "key": "setting_recover_popup_desc1"
+  },
+  {
+    "id": 134,
+    "key": "setting_recover_popup_desc2"
+  },
+  {
+    "id": 135,
+    "key": "setting_delete_desc1"
+  },
+  {
+    "id": 136,
+    "key": "ui_text_linked_1"
+  },
+  {
+    "id": 137,
+    "key": "ui_text_linked_2"
+  },
+  {
+    "id": 138,
+    "key": "ui_bind_fb_fail_authen_error_text_2"
+  },
+  {
+    "id": 139,
+    "key": "ui_update_app_title2"
+  },
+  {
+    "id": 140,
+    "key": "ui_update_app_desc_text"
+  },
+  {
+    "id": 141,
+    "key": "ui_update_app_btn_later"
+  },
+  {
+    "id": 142,
+    "key": "ui_rateus_title_text"
+  },
+  {
+    "id": 143,
+    "key": "ui_rateus_ios_desc_text"
+  },
+  {
+    "id": 144,
+    "key": "ui_rateus_ios_rate_text"
+  },
+  {
+    "id": 145,
+    "key": "ui_rateus_ios_later_text"
+  },
+  {
+    "id": 146,
+    "key": "ui_rateus_ios_no_text"
+  },
+  {
+    "id": 147,
+    "key": "player_name_save_success"
+  },
+  {
+    "id": 148,
+    "key": "player_name_error_empty"
+  },
+  {
+    "id": 149,
+    "key": "player_name_error_outlength"
+  },
+  {
+    "id": 150,
+    "key": "player_name_error_invalid"
+  },
+  {
+    "id": 151,
+    "key": "player_name_error_cd"
+  },
+  {
+    "id": 152,
+    "key": "ui_common_available"
+  },
+  {
+    "id": 153,
+    "key": "ui_time_day"
+  },
+  {
+    "id": 154,
+    "key": "ui_time_hour"
+  },
+  {
+    "id": 155,
+    "key": "ui_time_min"
+  },
+  {
+    "id": 156,
+    "key": "ui_time_sec"
+  },
+  {
+    "id": 157,
+    "key": "ui_shop_tagtype_2"
+  },
+  {
+    "id": 158,
+    "key": "ui_store_noad_area_title"
+  },
+  {
+    "id": 159,
+    "key": "ui_store_noad_package"
+  },
+  {
+    "id": 160,
+    "key": "ui_store_noad_package_tips"
+  },
+  {
+    "id": 161,
+    "key": "ui_store_noad"
+  },
+  {
+    "id": 162,
+    "key": "ui_store_noad_tips"
+  },
+  {
+    "id": 163,
+    "key": "ui_store_ad_coin_tips"
+  },
+  {
+    "id": 164,
+    "key": "ui_store_free_coin_tips"
+  },
+  {
+    "id": 165,
+    "key": "ui_store_coin_area_title"
+  },
+  {
+    "id": 166,
+    "key": "ui_store_bundle_area_title"
+  },
+  {
+    "id": 167,
+    "key": "ui_store_starter_pack"
+  },
+  {
+    "id": 168,
+    "key": "ui_store_starter_pack_label"
+  },
+  {
+    "id": 169,
+    "key": "ui_store_special_pack"
+  },
+  {
+    "id": 170,
+    "key": "ui_store_special_pack_label"
+  },
+  {
+    "id": 171,
+    "key": "ui_iv_break_title"
+  },
+  {
+    "id": 172,
+    "key": "ui_iv_break_content"
+  },
+  {
+    "id": 173,
+    "key": "ui_iv_break_tips"
+  },
+  {
+    "id": 174,
+    "key": "ui_tab_store"
+  },
+  {
+    "id": 175,
+    "key": "ui_tab_home"
+  },
+  {
+    "id": 176,
+    "key": "ui_tab_rank"
+  },
+  {
+    "id": 178,
+    "key": "play_moves"
+  },
+  {
+    "id": 180,
+    "key": "play_win_title"
+  },
+  {
+    "id": 182,
+    "key": "play_fail_title"
+  }
+]

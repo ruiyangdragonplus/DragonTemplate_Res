@@ -186,7 +186,7 @@ class ExcelDownloader {
             // 构建下载URL
             const url = new URL(this.config.global.base_url);
             url.searchParams.append('spreadsheetId', spreadsheetId);
-            url.searchParams.append('password', this.config.global.password);
+            url.searchParams.append('password', process.env.TABLE_TOOLS_PASSWORD || this.config.global.password); // 口令放环境变量，配置文件里只留占位
             
             // 添加合并单元格选项，默认为false，替换为服务端接口参数：includeFormulas
             const mergeCells = !!fileConfig.mergeCells;
