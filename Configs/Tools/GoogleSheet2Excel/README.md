@@ -160,10 +160,10 @@ node downloader.js my_config.json test
 📋 可用文件列表:
 
 1: test/valid_file.xlsx - 有效的测试文件 [名称: Valid Test]
-   💾 保存路径: D:\Self\dragon-sheet2excel\test\valid_file.xlsx
+   💾 保存路径: <工具目录>\test\valid_file.xlsx
 
 2: test/invalid_file.xlsx - 无效的测试文件 [名称: Invalid Test] ⚠️  [配置不完整]
-   💾 保存路径: D:\Self\dragon-sheet2excel\test\invalid_file.xlsx
+   💾 保存路径: <工具目录>\test\invalid_file.xlsx
    ❌ 跳过原因: spreadsheetId为空
 ```
 
