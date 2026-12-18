@@ -1,0 +1,10 @@
+<module>
+    <bean name="ItemCount">
+        <var name="itemId" type="int" comment="id"/>
+        <var name="count" type="int" comment="count"/>
+    </bean>
+
+    <bean name="ItemCountList">
+        <var name="items" type="(list#sep=|), (ItemCount#sep=,)"/>
+    </bean>
+</module>

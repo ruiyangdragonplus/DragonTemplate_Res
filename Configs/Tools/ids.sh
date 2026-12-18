@@ -1,0 +1,1 @@
+grep -E '"Id":\s*\d+' tblevel.json | awk -F'"Id":\s*' '{print $2}' | sed '$ s/,$//' | awk 'BEGIN {print "["} {print} END {print "]"}' > ids.json

@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Res_TemplateGame_Code_UI_UICommon_Textures.atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 4
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: fb1d5413b9178d643885d1907a7f5c4e, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 0a66676066c1afa4bbb4e0bdd0054753: 21300000
+    - 588ebe4118372ad49ae366debbd6510b: 21300000
+    - 8b347b71542000545a641016324b492b: 21300000
+    - 30d9f3b18a413124fa75c8472c4865c3: 21300000
+    - 6f7792126c10f374d8bca703bf2aafeb: 21300000
+    - e9545ce2c63d4864cbc96616927df77e: 21300000
+    - a87ca5d3b61f43cbb844c7397e276cfd: 21300000
+    - cc2753e51482449fb59980d2b423b59b: 21300000
+    - d7162b4778e64ec98389e36485821bb2: 21300000
+    - 34c189f78ef49ff43b04601f04c45952: 21300000
+    - 69353c68fc2d5e14a9e92d98b36311c6: 21300000
+    - 7b3b6f2a4cf56cf48a9ca4d6a8380097: 21300000
+    - c7ddf78cf6d3f6347b53f3da8506fbc2: 21300000
+    - c7dd99ecd06344a4a9f3d4b47396424f: 21300000
+    - 62a7faad1e3147b2a36674cde1f3bce5: 21300000
+    - b93b556e0ecc9da48aabd7f365186c95: 21300000
+    - fed8a44fc7df4db4cbf355be6ad49c9c: 21300000
+    - 00b3879f9762ca149ba2b8ccbad8dc60: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 0a66676066c1afa4bbb4e0bdd0054753, type: 3}
+  - {fileID: 21300000, guid: 588ebe4118372ad49ae366debbd6510b, type: 3}
+  - {fileID: 21300000, guid: 8b347b71542000545a641016324b492b, type: 3}
+  - {fileID: 21300000, guid: 30d9f3b18a413124fa75c8472c4865c3, type: 3}
+  - {fileID: 21300000, guid: 6f7792126c10f374d8bca703bf2aafeb, type: 3}
+  - {fileID: 21300000, guid: e9545ce2c63d4864cbc96616927df77e, type: 3}
+  - {fileID: 21300000, guid: a87ca5d3b61f43cbb844c7397e276cfd, type: 3}
+  - {fileID: 21300000, guid: cc2753e51482449fb59980d2b423b59b, type: 3}
+  - {fileID: 21300000, guid: d7162b4778e64ec98389e36485821bb2, type: 3}
+  - {fileID: 21300000, guid: 34c189f78ef49ff43b04601f04c45952, type: 3}
+  - {fileID: 21300000, guid: 69353c68fc2d5e14a9e92d98b36311c6, type: 3}
+  - {fileID: 21300000, guid: 7b3b6f2a4cf56cf48a9ca4d6a8380097, type: 3}
+  - {fileID: 21300000, guid: c7ddf78cf6d3f6347b53f3da8506fbc2, type: 3}
+  - {fileID: 21300000, guid: c7dd99ecd06344a4a9f3d4b47396424f, type: 3}
+  - {fileID: 21300000, guid: 62a7faad1e3147b2a36674cde1f3bce5, type: 3}
+  - {fileID: 21300000, guid: b93b556e0ecc9da48aabd7f365186c95, type: 3}
+  - {fileID: 21300000, guid: fed8a44fc7df4db4cbf355be6ad49c9c, type: 3}
+  - {fileID: 21300000, guid: 00b3879f9762ca149ba2b8ccbad8dc60, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - tg_home_btn_play
+  - tg_ui_mask
+  - UI_Common_BG01
+  - tg_home_btn_add
+  - UI_Common_QuitBtn_Green01
+  - tg_home_currency_bg
+  - tp2_level_arrow_blue
+  - tp2_level_hex_gray
+  - tp2_level_hex_gold
+  - UI_Common_Gray
+  - UI_Common_BG_10
+  - UI_Common_BG03
+  - UI_Common_Red
+  - tp2_level_arrow_gray
+  - tp2_level_hex_blue
+  - UI_Common_Green
+  - tg_ui_icon_coin
+  - UI_Common_BG02
+  m_RenderDataMap: {}
+  m_Tag: Res_TemplateGame_Code_UI_UICommon_Textures.atlas
+  m_IsVariant: 0

@@ -1,0 +1,21 @@
+[
+  {
+    "Id": 0,
+    "CountryNames": [
+      "US",
+      "AU",
+      "CA",
+      "JP"
+    ]
+  },
+  {
+    "Id": 1,
+    "CountryNames": [
+      "GB",
+      "AT",
+      "HK",
+      "DE",
+      "KR"
+    ]
+  }
+]

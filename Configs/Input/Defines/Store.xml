@@ -1,0 +1,18 @@
+<module>
+
+    <bean name="StoreItem" comment="商城陈列条目">
+        <var name="id" type="int" group="c" comment="唯一标识"/>
+        <var name="itemType" type="string" group="c" comment="售卖类型代理键 StarterPack/SpecialOffer/GiftPackGate/NoAds/AdCoin/FreeCoin/Coin"/>
+        <var name="section" type="int" group="c" comment="分区 1礼包 2去广告 3免费 4金币"/>
+        <var name="order" type="int" group="c" comment="区内排序 数字越小越靠前"/>
+        <var name="shopId" type="int" group="c" comment="TbShop的id 0=非IAP条目"/>
+        <var name="giftType" type="int" group="c" comment="EGiftType GiftPackGate类型用 其余填0"/>
+        <var name="icon" type="string" group="c" comment="条目图标资源名(按文件名加载Sprite)"/>
+        <var name="itemIds" type="(list#sep=,),int" group="c" comment="内容道具id组(展示/非IAP发放)"/>
+        <var name="itemNums" type="(list#sep=,),int" group="c" comment="内容道具数量组"/>
+        <var name="watchCountEnterCd" type="(list#sep=,),int" group="c" comment="AdCoin:各playerGroup(100/200/300/400→下标0..3)观看多少次后进入CD(0=不限次无CD)"/>
+        <var name="Cd" type="(list#sep=,),int" group="c" comment="AdCoin:各playerGroup(100/200/300/400→下标0..3)进入CD后的冷却时长(分钟)"/>
+    </bean>
+
+    <table name="TbStoreItem" value="StoreItem" group="c" input="StoreItem@Store/Store.xlsx"/> 商城陈列表
+</module>

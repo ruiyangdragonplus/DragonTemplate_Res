@@ -1,0 +1,18 @@
+[
+  {
+    "SegmentationId": 4000,
+    "RuleExpression": "{BasicGroup} == 4000 or {Campaign} == 1 or ( {BasicGroupInvalid} and {IsPlayerT0T1} )"
+  },
+  {
+    "SegmentationId": 3000,
+    "RuleExpression": "{BasicGroup} == 3000 or {Campaign} == 2 or ({BasicGroupInvalid} and {IsPlayerT2})"
+  },
+  {
+    "SegmentationId": 2000,
+    "RuleExpression": "{BasicGroup} == 2000 or {Campaign} == 3  or {Campaign} == 4 or ( {BasicGroupInvalid} and {IsPlayerOther} )"
+  },
+  {
+    "SegmentationId": 1000,
+    "RuleExpression": ""
+  }
+]

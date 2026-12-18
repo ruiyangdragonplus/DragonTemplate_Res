@@ -1,0 +1,84 @@
+[
+  {
+    "id": 0,
+    "androidQuestionList": [
+      1
+    ],
+    "iosQuestionList": [
+      1
+    ],
+    "question": "",
+    "answer": "q0",
+    "YN": 0,
+    "successor": 0,
+    "successorY": 0,
+    "successorN": 0,
+    "messageFlag": ""
+  },
+  {
+    "id": 1,
+    "androidQuestionList": [],
+    "iosQuestionList": [],
+    "question": "q1",
+    "answer": "a1",
+    "YN": 0,
+    "successor": 0,
+    "successorY": 0,
+    "successorN": 0,
+    "messageFlag": ""
+  },
+  {
+    "id": 2,
+    "androidQuestionList": [],
+    "iosQuestionList": [],
+    "question": "q3",
+    "answer": "a3",
+    "YN": 0,
+    "successor": 3,
+    "successorY": 0,
+    "successorN": 0,
+    "messageFlag": ""
+  },
+  {
+    "id": 3,
+    "androidQuestionList": [
+      4,
+      5
+    ],
+    "iosQuestionList": [
+      4,
+      5
+    ],
+    "question": "",
+    "answer": "a4",
+    "YN": 1,
+    "successor": 0,
+    "successorY": 4,
+    "successorN": 5,
+    "messageFlag": ""
+  },
+  {
+    "id": 4,
+    "androidQuestionList": [],
+    "iosQuestionList": [],
+    "question": "q5",
+    "answer": "a5",
+    "YN": 0,
+    "successor": 0,
+    "successorY": 0,
+    "successorN": 0,
+    "messageFlag": "del_profile"
+  },
+  {
+    "id": 5,
+    "androidQuestionList": [],
+    "iosQuestionList": [],
+    "question": "q6",
+    "answer": "a6",
+    "YN": 0,
+    "successor": 0,
+    "successorY": 0,
+    "successorN": 0,
+    "messageFlag": ""
+  }
+]

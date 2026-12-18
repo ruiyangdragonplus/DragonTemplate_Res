@@ -1,0 +1,142 @@
+[
+  {
+    "id": 1,
+    "levelJsonName": "level_0001",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 2,
+    "levelJsonName": "level_0002",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 3,
+    "levelJsonName": "level_0003",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 4,
+    "levelJsonName": "level_0004",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 5,
+    "levelJsonName": "level_0005",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 6,
+    "levelJsonName": "level_0006",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 7,
+    "levelJsonName": "level_0007",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 8,
+    "levelJsonName": "level_0008",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 9,
+    "levelJsonName": "level_0009",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 10,
+    "levelJsonName": "level_0010",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 11,
+    "levelJsonName": "level_0011",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 12,
+    "levelJsonName": "level_0012",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 13,
+    "levelJsonName": "level_0013",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 14,
+    "levelJsonName": "level_0014",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 15,
+    "levelJsonName": "level_0015",
+    "difficulty": 2,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 16,
+    "levelJsonName": "level_0016",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 17,
+    "levelJsonName": "level_0017",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 18,
+    "levelJsonName": "level_0018",
+    "difficulty": 2,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 19,
+    "levelJsonName": "level_0019",
+    "difficulty": 1,
+    "extraStep": 3,
+    "guideId": 0
+  },
+  {
+    "id": 20,
+    "levelJsonName": "level_0020",
+    "difficulty": 3,
+    "extraStep": 3,
+    "guideId": 0
+  }
+]

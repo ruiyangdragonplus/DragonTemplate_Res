@@ -1,0 +1,962 @@
+[
+  {
+    "SegmentationId": 4303,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 519,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4302,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 509,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4301,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4203,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4202,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 503,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4201,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4103,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4102,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4101,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4003,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4002,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 4000,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3303,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 519,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3302,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 509,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3301,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3203,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3202,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 503,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3201,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3103,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3102,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3101,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      110,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3003,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      108,
+      102,
+      103,
+      104,
+      110,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3002,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      108,
+      102,
+      103,
+      104,
+      110,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 3000,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      102,
+      103,
+      104,
+      109,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2303,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 519,
+    "DiamondGoodsFold": [
+      102,
+      103,
+      104,
+      109,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2302,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 509,
+    "DiamondGoodsFold": [
+      103,
+      104,
+      109,
+      105,
+      111,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2301,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      103,
+      104,
+      110,
+      111,
+      112,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2203,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      103,
+      104,
+      110,
+      111,
+      112,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2202,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 503,
+    "DiamondGoodsFold": [
+      103,
+      104,
+      110,
+      111,
+      112,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2201,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2103,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      110,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2102,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2101,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2003,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2002,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 2000,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      108,
+      102,
+      103,
+      104,
+      110,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1303,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 519,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1302,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 509,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1301,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 1,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1203,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 301,
+    "DailyTaskGroup": 301,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 103,
+    "RVShopListGroup": 505,
+    "DiamondGoodsFold": [
+      107,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1202,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 503,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1201,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1103,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 401,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1102,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 201,
+    "DailyTaskGroup": 201,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 102,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1101,
+    "LevelGroup": 200,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      108,
+      102,
+      103,
+      104,
+      110
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1003,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 201,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1002,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  },
+  {
+    "SegmentationId": 1000,
+    "LevelGroup": 100,
+    "DailyShopGroup": 101,
+    "FlashSaleGroup": 101,
+    "GiftPackGroup": 101,
+    "DailyTaskGroup": 101,
+    "RVFlashSaleGroup": 0,
+    "DailyFreeGroup": 101,
+    "RVShopListGroup": 101,
+    "DiamondGoodsFold": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "RVSpeedUpFactor": 20
+  }
+]

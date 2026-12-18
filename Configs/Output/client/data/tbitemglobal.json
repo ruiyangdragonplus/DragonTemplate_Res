@@ -1,0 +1,13 @@
+[
+  {
+    "Coin": 101,
+    "Diamond": 0,
+    "Live": 201,
+    "Exp": 104,
+    "InitItems": [],
+    "LiveRecoverPrice": {
+      "id": 1,
+      "count": 250
+    }
+  }
+]

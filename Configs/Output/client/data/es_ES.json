@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "text": "TemplateGame"
+  },
+  {
+    "id": 2,
+    "text": "Nivel {0}"
+  },
+  {
+    "id": 3,
+    "text": "Continuar"
+  },
+  {
+    "id": 4,
+    "text": "De acuerdo"
+  },
+  {
+    "id": 5,
+    "text": "Volver"
+  },
+  {
+    "id": 6,
+    "text": "Abrir"
+  },
+  {
+    "id": 7,
+    "text": "Cerrar"
+  },
+  {
+    "id": 8,
+    "text": "Reclamar"
+  },
+  {
+    "id": 9,
+    "text": "Reclamado"
+  },
+  {
+    "id": 10,
+    "text": "Nuevo"
+  },
+  {
+    "id": 11,
+    "text": "Toque para continuar"
+  },
+  {
+    "id": 12,
+    "text": "Toque para reclamar"
+  },
+  {
+    "id": 13,
+    "text": "Actualizar"
+  },
+  {
+    "id": 14,
+    "text": "Sí"
+  },
+  {
+    "id": 15,
+    "text": "NO"
+  },
+  {
+    "id": 16,
+    "text": "Gratis"
+  },
+  {
+    "id": 17,
+    "text": "Próximo"
+  },
+  {
+    "id": 18,
+    "text": "Abierto"
+  },
+  {
+    "id": 19,
+    "text": "Rever"
+  },
+  {
+    "id": 20,
+    "text": "Comprar"
+  },
+  {
+    "id": 21,
+    "text": "Ajustes"
+  },
+  {
+    "id": 22,
+    "text": "Efectos de sonido"
+  },
+  {
+    "id": 23,
+    "text": "Vibración"
+  },
+  {
+    "id": 24,
+    "text": "Música"
+  },
+  {
+    "id": 25,
+    "text": "Idioma"
+  },
+  {
+    "id": 26,
+    "text": "Eliminar cuenta"
+  },
+  {
+    "id": 27,
+    "text": "Verificación de eliminación"
+  },
+  {
+    "id": 28,
+    "text": "Si eliminas tu cuenta, perderás todos los datos (incluido el progreso de niveles) y no podrás continuar el juego en este dispositivo. Ten cuidado. ¿Estás seguro de que quieres eliminar tu cuenta?"
+  },
+  {
+    "id": 29,
+    "text": "Después de la eliminación, perderás permanentemente todos los datos del juego (incluido el progreso de niveles) y no se podrán recuperar. Ingresa el número {0} a continuación y toca Confirmar."
+  },
+  {
+    "id": 30,
+    "text": "Introduzca el código aquí..."
+  },
+  {
+    "id": 31,
+    "text": "Política de privacidad"
+  },
+  {
+    "id": 32,
+    "text": "Términos de servicio"
+  },
+  {
+    "id": 33,
+    "text": "UID: {0}"
+  },
+  {
+    "id": 34,
+    "text": "Versión: {0}"
+  },
+  {
+    "id": 35,
+    "text": "Pausa"
+  },
+  {
+    "id": 36,
+    "text": "Desbloquear nuevo objeto"
+  },
+  {
+    "id": 37,
+    "text": "Varita mágica"
+  },
+  {
+    "id": 38,
+    "text": "Completar un área al instante"
+  },
+  {
+    "id": 39,
+    "text": "Escoba mágica"
+  },
+  {
+    "id": 40,
+    "text": "Completar los objetos del estante"
+  },
+  {
+    "id": 41,
+    "text": "Imán universal"
+  },
+  {
+    "id": 42,
+    "text": "Completar objetos al azar"
+  },
+  {
+    "id": 43,
+    "text": "Cargando anuncios..."
+  },
+  {
+    "id": 44,
+    "text": "Este objeto se desbloquea en el nivel {0}"
+  },
+  {
+    "id": 45,
+    "text": "Esta área está completa"
+  },
+  {
+    "id": 46,
+    "text": "No hay objetos para limpiar"
+  },
+  {
+    "id": 47,
+    "text": "No se pudo conectar al servidor. Por favor, revise su conexión a internet y vuelva a intentarlo."
+  },
+  {
+    "id": 48,
+    "text": "Aviso"
+  },
+  {
+    "id": 49,
+    "text": "SELECCIÓN DE PROGRESO"
+  },
+  {
+    "id": 50,
+    "text": "¿Qué progreso deseas conservar?"
+  },
+  {
+    "id": 51,
+    "text": "En la nube"
+  },
+  {
+    "id": 52,
+    "text": "En el dispositivo"
+  },
+  {
+    "id": 53,
+    "text": "Servidor"
+  },
+  {
+    "id": 54,
+    "text": "Su dispositivo"
+  },
+  {
+    "id": 55,
+    "text": "Hemos recuperado tu perfil de juego. ¡Sigue jugando!"
+  },
+  {
+    "id": 95,
+    "text": "Acepte el acuerdo de privacidad."
+  },
+  {
+    "id": 56,
+    "text": "Para continuar jugando, debes confirmar que aceptas nuestra Política de privacidad."
+  },
+  {
+    "id": 96,
+    "text": "Estoy de acuerdo"
+  },
+  {
+    "id": 57,
+    "text": "Abriste el juego en otro dispositivo. Para jugar en ese otro dispositivo, cierra el juego. Para seguir jugando, pulsa \"Aceptar\" y el juego se reiniciará."
+  },
+  {
+    "id": 58,
+    "text": "Jugar"
+  },
+  {
+    "id": 59,
+    "text": "¡Felicidades!"
+  },
+  {
+    "id": 60,
+    "text": "Nivel"
+  },
+  {
+    "id": 61,
+    "text": "Próximamente"
+  },
+  {
+    "id": 62,
+    "text": "Completar nivel {0}"
+  },
+  {
+    "id": 63,
+    "text": "Inicio"
+  },
+  {
+    "id": 64,
+    "text": "Contáctenos"
+  },
+  {
+    "id": 65,
+    "text": "Correo electrónico:"
+  },
+  {
+    "id": 66,
+    "text": "Enviar"
+  },
+  {
+    "id": 67,
+    "text": "Ingresar texto"
+  },
+  {
+    "id": 68,
+    "text": "Introduzca su dirección de correo electrónico aquí"
+  },
+  {
+    "id": 69,
+    "text": "Ingrese sus preguntas aquí"
+  },
+  {
+    "id": 70,
+    "text": "Por favor, introduce una dirección de correo electrónico válida"
+  },
+  {
+    "id": 71,
+    "text": "Paquete para eliminar anuncios"
+  },
+  {
+    "id": 72,
+    "text": "Eliminar anuncios"
+  },
+  {
+    "id": 73,
+    "text": "Recompensa obtenida"
+  },
+  {
+    "id": 74,
+    "text": "Reentrega de recompensa"
+  },
+  {
+    "id": 75,
+    "text": "¡No se puede conectar a la tienda! Por favor, inténtelo de nuevo más tarde."
+  },
+  {
+    "id": 76,
+    "text": "Por favor, selecciona el objeto para colocar"
+  },
+  {
+    "id": 77,
+    "text": "Pasos: {0}"
+  },
+  {
+    "id": 78,
+    "text": "Nivel {0}"
+  },
+  {
+    "id": 79,
+    "text": "Suministros"
+  },
+  {
+    "id": 80,
+    "text": "Agregar pasos adicionales"
+  },
+  {
+    "id": 81,
+    "text": "Haz clic para destruir una parcela de terreno."
+  },
+  {
+    "id": 82,
+    "text": "Destruye la pieza que seleccionaste"
+  },
+  {
+    "id": 83,
+    "text": "Colócalo sobre la baldosa y luego destruye las piezas que lo rodean."
+  },
+  {
+    "id": 84,
+    "text": "Los objetos han sido desbloqueados."
+  },
+  {
+    "id": 85,
+    "text": "Agregar pasos adicionales"
+  },
+  {
+    "id": 86,
+    "text": "Haz clic para destruir una parcela de terreno."
+  },
+  {
+    "id": 87,
+    "text": "Destruye la pieza que seleccionaste"
+  },
+  {
+    "id": 88,
+    "text": "Colócalo sobre la baldosa y luego destruye las piezas que lo rodean."
+  },
+  {
+    "id": 90,
+    "text": "Difícil"
+  },
+  {
+    "id": 91,
+    "text": "Súper difícil"
+  },
+  {
+    "id": 113,
+    "text": "Medio"
+  },
+  {
+    "id": 92,
+    "text": "Pérdida de vida"
+  },
+  {
+    "id": 93,
+    "text": "¿Confirmar salida?"
+  },
+  {
+    "id": 94,
+    "text": "Volver a la página principal"
+  },
+  {
+    "id": 97,
+    "text": "Máximo"
+  },
+  {
+    "id": 98,
+    "text": "Reponer vida"
+  },
+  {
+    "id": 99,
+    "text": "Tiempo restante necesario para la recuperación de la vida"
+  },
+  {
+    "id": 100,
+    "text": "+{0} Vida"
+  },
+  {
+    "id": 101,
+    "text": "¡Enhorabuena por superar el nivel!"
+  },
+  {
+    "id": 102,
+    "text": "Resurrección"
+  },
+  {
+    "id": 103,
+    "text": "Continúa jugando aumentando el número de movimientos."
+  },
+  {
+    "id": 104,
+    "text": "+{0} pasos"
+  },
+  {
+    "id": 105,
+    "text": "Salte por encima"
+  },
+  {
+    "id": 106,
+    "text": "Mantén pulsado para ver el tablero de ajedrez."
+  },
+  {
+    "id": 107,
+    "text": "Pérdida de vida"
+  },
+  {
+    "id": 108,
+    "text": "¿Confirmar salida?"
+  },
+  {
+    "id": 109,
+    "text": "Rever"
+  },
+  {
+    "id": 110,
+    "text": "Volver a la página principal"
+  },
+  {
+    "id": 111,
+    "text": "Manténganse al tanto"
+  },
+  {
+    "id": 112,
+    "text": "No hay espacio disponible"
+  },
+  {
+    "id": 114,
+    "text": "Monedas de oro insuficientes"
+  },
+  {
+    "id": 115,
+    "text": "El anuncio aún no está listo."
+  },
+  {
+    "id": 116,
+    "text": "Anuncio no habilitado"
+  },
+  {
+    "id": 117,
+    "text": "En el CD publicitario"
+  },
+  {
+    "id": 118,
+    "text": "Los anuncios superaron los límites de reproducción diarios."
+  },
+  {
+    "id": 119,
+    "text": "Por favor, compruebe el estado de su red."
+  },
+  {
+    "id": 120,
+    "text": "Falló la conexión con el servidor API. Por favor, compruebe su conexión de red e inténtelo de nuevo."
+  },
+  {
+    "id": 121,
+    "text": "No se pudo establecer la conexión con el servidor del juego. Por favor, compruebe su conexión a internet e inténtelo de nuevo."
+  },
+  {
+    "id": 122,
+    "text": "Error al iniciar sesión en el servidor del juego. Por favor, compruebe su conexión a internet e inténtelo de nuevo."
+  },
+  {
+    "id": 123,
+    "text": "Se ha perdido la conexión de red. Por favor, compruebe su conexión a internet e inténtelo de nuevo."
+  },
+  {
+    "id": 124,
+    "text": "La cuenta estaba iniciada en otro dispositivo."
+  },
+  {
+    "id": 125,
+    "text": "Te has desconectado de la red."
+  },
+  {
+    "id": 126,
+    "text": "El servidor está en mantenimiento y usted se ha desconectado de la red."
+  },
+  {
+    "id": 127,
+    "text": "No se pudo conectar con Google Play. Inténtalo de nuevo más tarde."
+  },
+  {
+    "id": 128,
+    "text": "No se pudo conectar con la iTunes Store. Inténtalo de nuevo más tarde."
+  },
+  {
+    "id": 129,
+    "text": "La compra ha fallado. ¿Quieres intentarlo de nuevo?"
+  },
+  {
+    "id": 130,
+    "text": "La compra falló"
+  },
+  {
+    "id": 131,
+    "text": "Pedido completado"
+  },
+  {
+    "id": 132,
+    "text": "Por el momento, no es necesario restaurar ningún producto."
+  },
+  {
+    "id": 133,
+    "text": "Recuperación exitosa"
+  },
+  {
+    "id": 134,
+    "text": "privilegio irrecuperable"
+  },
+  {
+    "id": 135,
+    "text": "Se ha enviado tu solicitud de eliminación de cuenta. Tu cuenta se eliminará permanentemente en 7 días."
+  },
+  {
+    "id": 136,
+    "text": "Tu ID de Apple ya estaba vinculada a otra cuenta. El problema se ha solucionado."
+  },
+  {
+    "id": 137,
+    "text": "Tu cuenta de Facebook estaba vinculada a otra cuenta. El problema ya se ha solucionado."
+  },
+  {
+    "id": 138,
+    "text": "Falló la vinculación de la cuenta de Facebook, error de autenticación."
+  },
+  {
+    "id": 139,
+    "text": "Nueva versión"
+  },
+  {
+    "id": 140,
+    "text": "Se ha encontrado una nueva versión. Dirígete a la tienda para descargarla y actualizarla. Inicia sesión después de actualizar para desbloquear más contenido del juego."
+  },
+  {
+    "id": 141,
+    "text": "Más tarde"
+  },
+  {
+    "id": 142,
+    "text": "Reseña del juego"
+  },
+  {
+    "id": 143,
+    "text": "Si te gusta este juego, ¡por favor, tómate un momento para darnos una reseña de cinco estrellas! ¡Nos ayudaría muchísimo! ¡Gracias!"
+  },
+  {
+    "id": 144,
+    "text": "Califícalo ahora"
+  },
+  {
+    "id": 145,
+    "text": "Recordatorio más tarde"
+  },
+  {
+    "id": 146,
+    "text": "No, gracias."
+  },
+  {
+    "id": 147,
+    "text": "Guardado correctamente"
+  },
+  {
+    "id": 148,
+    "text": "El nuevo nombre está vacío."
+  },
+  {
+    "id": 149,
+    "text": "Nombre demasiado largo"
+  },
+  {
+    "id": 150,
+    "text": "Nombre no válido"
+  },
+  {
+    "id": 151,
+    "text": "CD renombrado"
+  },
+  {
+    "id": 152,
+    "text": "{0}/{1} Disponible"
+  },
+  {
+    "id": 153,
+    "text": "{0} días"
+  },
+  {
+    "id": 154,
+    "text": "{0}"
+  },
+  {
+    "id": 155,
+    "text": "{0} puntos"
+  },
+  {
+    "id": 156,
+    "text": "{0} segundos"
+  },
+  {
+    "id": 157,
+    "text": "Descuento {0}"
+  },
+  {
+    "id": 158,
+    "text": "Monedas gratis"
+  },
+  {
+    "id": 159,
+    "text": "Paquete sin anuncios"
+  },
+  {
+    "id": 160,
+    "text": "Los anuncios intersticiales y los banners se eliminarán permanentemente."
+  },
+  {
+    "id": 161,
+    "text": "Sin anuncios"
+  },
+  {
+    "id": 162,
+    "text": "Los anuncios recompensados ​​pueden seguir utilizándose"
+  },
+  {
+    "id": 163,
+    "text": "Gana monedas viendo anuncios."
+  },
+  {
+    "id": 164,
+    "text": "Consigue una moneda gratis cada día."
+  },
+  {
+    "id": 165,
+    "text": "Oro"
+  },
+  {
+    "id": 166,
+    "text": "Paquete de regalo"
+  },
+  {
+    "id": 167,
+    "text": "Paquete de inicio"
+  },
+  {
+    "id": 168,
+    "text": "Sólo una vez"
+  },
+  {
+    "id": 169,
+    "text": "Paquete especial"
+  },
+  {
+    "id": 170,
+    "text": "Mejor relación calidad-precio"
+  },
+  {
+    "id": 171,
+    "text": "Hacer una pausa"
+  },
+  {
+    "id": 172,
+    "text": "Próximamente se publicará un anuncio."
+  },
+  {
+    "id": 173,
+    "text": "Otorgar"
+  },
+  {
+    "id": 174,
+    "text": "Almacenar"
+  },
+  {
+    "id": 175,
+    "text": "Hogar"
+  },
+  {
+    "id": 176,
+    "text": "Categoría"
+  },
+  {
+    "id": 178,
+    "text": "Movimientos"
+  },
+  {
+    "id": 180,
+    "text": "¡Nivel completado!"
+  },
+  {
+    "id": 182,
+    "text": "No quedan movimientos"
+  }
+]

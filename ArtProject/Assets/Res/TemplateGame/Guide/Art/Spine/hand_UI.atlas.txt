@@ -1,0 +1,12 @@
+hand_UI.png
+size:512,256
+filter:Linear,Linear
+pma:true
+arrow
+bounds:174,170,258,82
+hand
+bounds:2,2,170,250
+s1
+bounds:174,88,56,80
+s2
+bounds:434,172,56,80

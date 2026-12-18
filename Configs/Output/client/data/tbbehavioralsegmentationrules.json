@@ -1,0 +1,66 @@
+[
+  {
+    "SegmentationId": 4301,
+    "RuleExpression": "{Spending30Days}>=2999 or {MaxSpending30Days}>=1999"
+  },
+  {
+    "SegmentationId": 4201,
+    "RuleExpression": "{Spending30Days}>=999 or {MaxSpending30Days}>=499"
+  },
+  {
+    "SegmentationId": 4101,
+    "RuleExpression": "{Spending30Days}>0"
+  },
+  {
+    "SegmentationId": 4000,
+    "RuleExpression": "{Spending30Days}=0"
+  },
+  {
+    "SegmentationId": 3301,
+    "RuleExpression": "{Spending30Days}>=2999 or {MaxSpending30Days}>=1999"
+  },
+  {
+    "SegmentationId": 3201,
+    "RuleExpression": "{Spending30Days}>=999 or {MaxSpending30Days}>=499"
+  },
+  {
+    "SegmentationId": 3101,
+    "RuleExpression": "{Spending30Days}>0"
+  },
+  {
+    "SegmentationId": 3000,
+    "RuleExpression": "{Spending30Days}=0"
+  },
+  {
+    "SegmentationId": 2301,
+    "RuleExpression": "{Spending30Days}>=2999 or {MaxSpending30Days}>=1999"
+  },
+  {
+    "SegmentationId": 2201,
+    "RuleExpression": "{Spending30Days}>=999 or {MaxSpending30Days}>=499"
+  },
+  {
+    "SegmentationId": 2101,
+    "RuleExpression": "{Spending30Days}>0"
+  },
+  {
+    "SegmentationId": 2000,
+    "RuleExpression": "{Spending30Days}=0"
+  },
+  {
+    "SegmentationId": 1301,
+    "RuleExpression": "{Spending30Days}>=2999 or {MaxSpending30Days}>=1999"
+  },
+  {
+    "SegmentationId": 1201,
+    "RuleExpression": "{Spending30Days}>=999 or {MaxSpending30Days}>=499"
+  },
+  {
+    "SegmentationId": 1101,
+    "RuleExpression": "{Spending30Days}>0"
+  },
+  {
+    "SegmentationId": 1000,
+    "RuleExpression": "{Spending30Days}=0"
+  }
+]

@@ -1,0 +1,6 @@
+<module>
+
+    <table name="TbFaq" value="Faq" group="c" readSchemaFromFile="true" input="faq@Faq/Faq.xlsx"/>
+    <table name="TbFaqI18n" value="FaqI18n" group="c" readSchemaFromFile="true" input="i18n@Faq/Faq.xlsx"/>
+
+</module>

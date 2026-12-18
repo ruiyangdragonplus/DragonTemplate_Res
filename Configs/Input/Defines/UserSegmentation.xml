@@ -1,0 +1,34 @@
+<module>
+    <bean name="SegmentationRule">
+        <var name="SegmentationId" type="int" group="c" comment="分层Id"/>
+        <var name="RuleExpression" type="string" group="c" comment="分层规则表达式"/>
+    </bean>
+    
+    <bean name="SegmentationRulePreset">
+        <var name="PresetKey" type="string" group="c" comment="预设名称"/>
+        <var name="PresetValue" type="string" group="c" comment="预设值"/>
+    </bean>
+
+    <!-- 体力礼包分层信息 -->
+    <bean name="SegmentationMappingGroup" group="c">
+        <var name="SegmentationId" type="int" comment="行为画像分层ID"/>
+        <var name="LevelGroup" type="int" comment="LevelGroup"/>
+        <var name="DailyShopGroup" type="int" comment="DailyShopGroup"/>
+        <var name="FlashSaleGroup" type="int" comment="FlashSaleGroup"/>
+        <var name="GiftPackGroup" type="int" comment="GiftPackGroup"/>
+		<var name="DailyTaskGroup" type="int" comment="DailyTaskGroup"/>
+        <var name="RVFlashSaleGroup" type="int" comment="RVFlashSaleGroup"/>
+        <var name="DailyFreeGroup" type="int" comment="DailyFreeGroup"/>
+        <var name="RVShopListGroup" type="int" comment="RVShopListGroup"/>
+        <var name="DiamondGoodsFold" type="(list#sep=,),int" comment="DiamondGoodsFold"/>
+        <var name="RVSpeedUpFactor" type="int" comment="RVSpeedUpFactor"/>
+    </bean>
+
+    <table name="TbSegmentationRulePreset" value="SegmentationRulePreset" group="c" input="Preset@UserSegmentation/UserSegmentation.xlsx"/>
+    <table name="TbBasicSegmentationRules" value="SegmentationRule" group="c" input="BasicSegmentationRules@UserSegmentation/UserSegmentation.xlsx"/> 
+    <table name="TbBehavioralSegmentationRules" value="SegmentationRule" group="c" input="BehavioralSegmentationRules@UserSegmentation/UserSegmentation.xlsx"/>
+
+    <!-- 具体功能的分层 -->
+    <table name="TbSegmentationAdvertise" value="Advertise" group="c" readSchemaFromFile="true" input="Advertise@UserSegmentation/UserSegmentation.xlsx"/>
+    <table name="TbSegmentationShop" value="SegmentationMappingGroup" group="c" input="Shop@UserSegmentation/UserSegmentation.xlsx"/>
+</module>

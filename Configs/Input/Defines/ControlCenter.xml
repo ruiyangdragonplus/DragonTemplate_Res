@@ -1,0 +1,10 @@
+<module>
+    <table name="TbMainControl" group="c" index="Id" value="MainControl" readSchemaFromFile="true"  input="MainControl@ControlCenter/ControlCenter.xlsx"/>
+
+    <table name="TbMainUIEntrance" group="c" index="Id" value="MainUIEntrance" readSchemaFromFile="true"  input="MainUIEntrance@ControlCenter/ControlCenter.xlsx"/>
+
+    <table name="TbMainTaskNode" group="c" index="TaskName" value="MainTaskNode" readSchemaFromFile="true"  input="MainTaskNode@ControlCenter/ControlCenter.xlsx"/>
+
+    <table name="TbCountryStage" group="c" index="Id" value="CountryStage" readSchemaFromFile="true"  input="CountryStage@ControlCenter/ControlCenter.xlsx"/>
+
+</module>

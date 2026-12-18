@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "text": "TemplateGame"
+  },
+  {
+    "id": 2,
+    "text": "Level {0}"
+  },
+  {
+    "id": 3,
+    "text": "Continue"
+  },
+  {
+    "id": 4,
+    "text": "OK"
+  },
+  {
+    "id": 5,
+    "text": "Back"
+  },
+  {
+    "id": 6,
+    "text": "Open"
+  },
+  {
+    "id": 7,
+    "text": "Close"
+  },
+  {
+    "id": 8,
+    "text": "Claim"
+  },
+  {
+    "id": 9,
+    "text": "Claimed"
+  },
+  {
+    "id": 10,
+    "text": "New"
+  },
+  {
+    "id": 11,
+    "text": "Tap to continue"
+  },
+  {
+    "id": 12,
+    "text": "Tap To Claim"
+  },
+  {
+    "id": 13,
+    "text": "Update"
+  },
+  {
+    "id": 14,
+    "text": "Yes"
+  },
+  {
+    "id": 15,
+    "text": "NO"
+  },
+  {
+    "id": 16,
+    "text": "Free"
+  },
+  {
+    "id": 17,
+    "text": "Next"
+  },
+  {
+    "id": 18,
+    "text": "Open"
+  },
+  {
+    "id": 19,
+    "text": "Retry"
+  },
+  {
+    "id": 20,
+    "text": "Buy"
+  },
+  {
+    "id": 21,
+    "text": "Settings"
+  },
+  {
+    "id": 22,
+    "text": "Sound Effects"
+  },
+  {
+    "id": 23,
+    "text": "Vibration"
+  },
+  {
+    "id": 24,
+    "text": "Music"
+  },
+  {
+    "id": 25,
+    "text": "Language"
+  },
+  {
+    "id": 26,
+    "text": "Delete Account"
+  },
+  {
+    "id": 27,
+    "text": "Delete Verification"
+  },
+  {
+    "id": 28,
+    "text": "If you delete your account, you will lose all data (including level progress) and cannot continue the game on this device. Please be careful. Are you sure you want to delete your account?"
+  },
+  {
+    "id": 29,
+    "text": "After deletion, you will permanently lose all game data (including level progress) and it cannot be recovered. Please enter the number {0} below and tap confirm."
+  },
+  {
+    "id": 30,
+    "text": "Enter code here..."
+  },
+  {
+    "id": 31,
+    "text": "Privacy Policy"
+  },
+  {
+    "id": 32,
+    "text": "Terms of Service"
+  },
+  {
+    "id": 33,
+    "text": "UID: {0}"
+  },
+  {
+    "id": 34,
+    "text": "Version: {0}"
+  },
+  {
+    "id": 35,
+    "text": "Pause"
+  },
+  {
+    "id": 36,
+    "text": "Unlock new item"
+  },
+  {
+    "id": 37,
+    "text": "Magic Wand"
+  },
+  {
+    "id": 38,
+    "text": "Instantly complete an area"
+  },
+  {
+    "id": 39,
+    "text": "Magic Broom"
+  },
+  {
+    "id": 40,
+    "text": "Complete the items on the shelf"
+  },
+  {
+    "id": 41,
+    "text": "Universal Magnet"
+  },
+  {
+    "id": 42,
+    "text": "Randomly complete items"
+  },
+  {
+    "id": 43,
+    "text": "Loading ads..."
+  },
+  {
+    "id": 44,
+    "text": "This item unlocks at level {0}"
+  },
+  {
+    "id": 45,
+    "text": "This area is complete"
+  },
+  {
+    "id": 46,
+    "text": "No items to clear"
+  },
+  {
+    "id": 47,
+    "text": "Failed to connect to the server. Please check your Internet connection\nand try again."
+  },
+  {
+    "id": 48,
+    "text": "Notice"
+  },
+  {
+    "id": 49,
+    "text": "PROGRESS SELECTION"
+  },
+  {
+    "id": 50,
+    "text": "Which progress do you want to keep?"
+  },
+  {
+    "id": 51,
+    "text": "On Cloud"
+  },
+  {
+    "id": 52,
+    "text": "On Device"
+  },
+  {
+    "id": 53,
+    "text": "Server"
+  },
+  {
+    "id": 54,
+    "text": "Your device"
+  },
+  {
+    "id": 55,
+    "text": "We've recovered your game profile. Let's keep playing!"
+  },
+  {
+    "id": 95,
+    "text": "Accept the privacy agreement"
+  },
+  {
+    "id": 56,
+    "text": "To continue playing, you need to confirm that you agree to our Privacy Policy."
+  },
+  {
+    "id": 96,
+    "text": "I agree"
+  },
+  {
+    "id": 57,
+    "text": "You've opened the game on another device. To play on the other device, please close this game. To keep playing here, just tap 'OK' and this game will restart."
+  },
+  {
+    "id": 58,
+    "text": "Play"
+  },
+  {
+    "id": 59,
+    "text": "Congrats!"
+  },
+  {
+    "id": 60,
+    "text": "Level"
+  },
+  {
+    "id": 61,
+    "text": "Coming Soon"
+  },
+  {
+    "id": 62,
+    "text": "Clear level {0}"
+  },
+  {
+    "id": 63,
+    "text": "Home"
+  },
+  {
+    "id": 64,
+    "text": "Contact Us"
+  },
+  {
+    "id": 65,
+    "text": "Email:"
+  },
+  {
+    "id": 66,
+    "text": "Send"
+  },
+  {
+    "id": 67,
+    "text": "Enter text"
+  },
+  {
+    "id": 68,
+    "text": "Enter your email address here"
+  },
+  {
+    "id": 69,
+    "text": "Enter your questions here"
+  },
+  {
+    "id": 70,
+    "text": "Please enter a valid email address"
+  },
+  {
+    "id": 71,
+    "text": "Remove Ads Package"
+  },
+  {
+    "id": 72,
+    "text": "Remove Ads"
+  },
+  {
+    "id": 73,
+    "text": "Reward Obtained"
+  },
+  {
+    "id": 74,
+    "text": "Reward Reissue"
+  },
+  {
+    "id": 75,
+    "text": "Cannot connect to the store! Please try again later."
+  },
+  {
+    "id": 76,
+    "text": "Please select the item to place"
+  },
+  {
+    "id": 77,
+    "text": "Steps: {0}"
+  },
+  {
+    "id": 78,
+    "text": "Level {0}"
+  },
+  {
+    "id": 79,
+    "text": "Supplies"
+  },
+  {
+    "id": 80,
+    "text": "Add extra steps"
+  },
+  {
+    "id": 81,
+    "text": "Click to destroy a plot of land."
+  },
+  {
+    "id": 82,
+    "text": "Destroy the piece you selected"
+  },
+  {
+    "id": 83,
+    "text": "Place it on the tile and then destroy the pieces around it."
+  },
+  {
+    "id": 84,
+    "text": "Items have been unlocked"
+  },
+  {
+    "id": 85,
+    "text": "Add extra steps"
+  },
+  {
+    "id": 86,
+    "text": "Click to destroy a plot of land."
+  },
+  {
+    "id": 87,
+    "text": "Destroy the piece you selected"
+  },
+  {
+    "id": 88,
+    "text": "Place it on the tile and then destroy the pieces around it."
+  },
+  {
+    "id": 90,
+    "text": "Hard"
+  },
+  {
+    "id": 91,
+    "text": "Super Hard"
+  },
+  {
+    "id": 113,
+    "text": "Medium"
+  },
+  {
+    "id": 92,
+    "text": "Loss of life"
+  },
+  {
+    "id": 93,
+    "text": "Confirm exit?"
+  },
+  {
+    "id": 94,
+    "text": "Return to homepage"
+  },
+  {
+    "id": 97,
+    "text": "Max"
+  },
+  {
+    "id": 98,
+    "text": "Replenish life"
+  },
+  {
+    "id": 99,
+    "text": "Remaining time required for life recovery"
+  },
+  {
+    "id": 100,
+    "text": "+{0} Life"
+  },
+  {
+    "id": 101,
+    "text": "Congratulations on clearing the level!"
+  },
+  {
+    "id": 102,
+    "text": "Resurrection"
+  },
+  {
+    "id": 103,
+    "text": "Continue playing by increasing the number of moves."
+  },
+  {
+    "id": 104,
+    "text": "+{0} steps"
+  },
+  {
+    "id": 105,
+    "text": "Jump over"
+  },
+  {
+    "id": 106,
+    "text": "Long press to view the chessboard"
+  },
+  {
+    "id": 107,
+    "text": "Loss of life"
+  },
+  {
+    "id": 108,
+    "text": "Confirm exit?"
+  },
+  {
+    "id": 109,
+    "text": "Retry"
+  },
+  {
+    "id": 110,
+    "text": "Return to homepage"
+  },
+  {
+    "id": 111,
+    "text": "Stay tuned"
+  },
+  {
+    "id": 112,
+    "text": "No space available"
+  },
+  {
+    "id": 114,
+    "text": "Insufficient gold coins"
+  },
+  {
+    "id": 115,
+    "text": "The advertisement is not yet ready."
+  },
+  {
+    "id": 116,
+    "text": "Ad not enabled"
+  },
+  {
+    "id": 117,
+    "text": "In the advertising CD"
+  },
+  {
+    "id": 118,
+    "text": "Ads exceeded daily playback limits"
+  },
+  {
+    "id": 119,
+    "text": "Please check your network status."
+  },
+  {
+    "id": 120,
+    "text": "API server connection failed. Please check your network and try again."
+  },
+  {
+    "id": 121,
+    "text": "The game server connection failed to be established. Please check your network and try again."
+  },
+  {
+    "id": 122,
+    "text": "Game server login failed. Please check your network and try again."
+  },
+  {
+    "id": 123,
+    "text": "The network connection has been lost. Please check your network and try again."
+  },
+  {
+    "id": 124,
+    "text": "The account was logged in on another device."
+  },
+  {
+    "id": 125,
+    "text": "You have been disconnected from the network."
+  },
+  {
+    "id": 126,
+    "text": "The server is under maintenance and you have been disconnected from the network."
+  },
+  {
+    "id": 127,
+    "text": "Unable to connect to Google Play. Please try again later."
+  },
+  {
+    "id": 128,
+    "text": "Unable to connect to the iTunes Store. Please try again later."
+  },
+  {
+    "id": 129,
+    "text": "Purchase failed. Try again?"
+  },
+  {
+    "id": 130,
+    "text": "Purchase failed"
+  },
+  {
+    "id": 131,
+    "text": "Order completed"
+  },
+  {
+    "id": 132,
+    "text": "No products need to be restored at the moment."
+  },
+  {
+    "id": 133,
+    "text": "Recovery successful"
+  },
+  {
+    "id": 134,
+    "text": "Unrecoverable privilege"
+  },
+  {
+    "id": 135,
+    "text": "Your account deletion request has been submitted. Your account will be permanently deleted in 7 days."
+  },
+  {
+    "id": 136,
+    "text": "Your Apple ID was already linked to another account. It has been fixed for you."
+  },
+  {
+    "id": 137,
+    "text": "Your Facebook account was linked to another account. It has been fixed for you."
+  },
+  {
+    "id": 138,
+    "text": "Facebook account binding failed, authentication error."
+  },
+  {
+    "id": 139,
+    "text": "New version"
+  },
+  {
+    "id": 140,
+    "text": "A new version has been found. Please go to the store to download and update. Log in after updating to unlock more game content."
+  },
+  {
+    "id": 141,
+    "text": "Later"
+  },
+  {
+    "id": 142,
+    "text": "Review the game"
+  },
+  {
+    "id": 143,
+    "text": "If you enjoy this game, please take a moment to give us a five-star review! It will help us a lot! Thank you!"
+  },
+  {
+    "id": 144,
+    "text": "Rate it now"
+  },
+  {
+    "id": 145,
+    "text": "Reminder later"
+  },
+  {
+    "id": 146,
+    "text": "No, thank you."
+  },
+  {
+    "id": 147,
+    "text": "Saved successfully"
+  },
+  {
+    "id": 148,
+    "text": "The new name is empty."
+  },
+  {
+    "id": 149,
+    "text": "Name too long"
+  },
+  {
+    "id": 150,
+    "text": "Invalid name"
+  },
+  {
+    "id": 151,
+    "text": "Renamed CD"
+  },
+  {
+    "id": 152,
+    "text": "{0}/{1} Available"
+  },
+  {
+    "id": 153,
+    "text": "{0} days"
+  },
+  {
+    "id": 154,
+    "text": "{0}"
+  },
+  {
+    "id": 155,
+    "text": "{0} points"
+  },
+  {
+    "id": 156,
+    "text": "{0} seconds"
+  },
+  {
+    "id": 157,
+    "text": "Discount {0}"
+  },
+  {
+    "id": 158,
+    "text": "Free Coins"
+  },
+  {
+    "id": 159,
+    "text": "No Ads Package"
+  },
+  {
+    "id": 160,
+    "text": "Interstitial and banner ads will be permanently removed."
+  },
+  {
+    "id": 161,
+    "text": "No Ads"
+  },
+  {
+    "id": 162,
+    "text": "Rewarded ads can continue to be used"
+  },
+  {
+    "id": 163,
+    "text": "Earn coins by watching ads"
+  },
+  {
+    "id": 164,
+    "text": "Get one free coin every day"
+  },
+  {
+    "id": 165,
+    "text": "Gold"
+  },
+  {
+    "id": 166,
+    "text": "Gift Pack"
+  },
+  {
+    "id": 167,
+    "text": "Starter Pack"
+  },
+  {
+    "id": 168,
+    "text": "Only Once"
+  },
+  {
+    "id": 169,
+    "text": "Special Pack"
+  },
+  {
+    "id": 170,
+    "text": "Best Value"
+  },
+  {
+    "id": 171,
+    "text": "Take a break"
+  },
+  {
+    "id": 172,
+    "text": "Advertisement coming soon"
+  },
+  {
+    "id": 173,
+    "text": "Award"
+  },
+  {
+    "id": 174,
+    "text": "Store"
+  },
+  {
+    "id": 175,
+    "text": "Home"
+  },
+  {
+    "id": 176,
+    "text": "Ranking"
+  },
+  {
+    "id": 178,
+    "text": "Moves"
+  },
+  {
+    "id": 180,
+    "text": "Level Complete"
+  },
+  {
+    "id": 182,
+    "text": "No Moves Left"
+  }
+]

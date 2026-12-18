@@ -1,0 +1,58 @@
+[
+  {
+    "v2": {
+      "x": 0,
+      "y": 0
+    },
+    "v3": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "v4": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 0
+    },
+    "itemAtlasAsset": "ItemAtalsAsset",
+    "gpstoreUrl": "https://play.google.com/store/apps/details?id=com.example.templategame",
+    "appstoreUrl": "",
+    "facebookPageId": "",
+    "facebookLikeUsUrlAndroid": "",
+    "facebookLikeUsUrliOS": "",
+    "LikeUsUnlockLevel": 9999,
+    "LikeUsCD": 864000,
+    "RateUsUnlockLevel": 5,
+    "RateUsCD": 86400,
+    "MaxUserEnergy": 5,
+    "EnergyRefillTime": 900,
+    "MaxPlayerNameLen": 12,
+    "PlayerNameChangeCd": 120,
+    "AddStepsUnlockLevel": 5,
+    "HammerUnlockLevel": 7,
+    "GlovesUnlockLevel": 9,
+    "BombUnlockLevel": 11,
+    "AddStepsInitNum": 1,
+    "DrillInitNum": 1,
+    "HammerInitNum": 1,
+    "BombInitNum": 1,
+    "BeforeCurrentCount": 5,
+    "AfterCurrentCount": 30,
+    "StarLevel": 8,
+    "EnergyPrice": 180,
+    "AddStepsBuyPrice": 500,
+    "HammerBuyPrice": 800,
+    "GlovesBuyPrice": 1500,
+    "BombBuyPrice": 2000,
+    "FalilBuyStepNum": 5,
+    "FalilBuyStepNumPrice": 50,
+    "FalilBuyStepNumFree": 1,
+    "FalilBuyStepNumFreeLevel": 15,
+    "LevelAdMinLevel": 5,
+    "LevelAdWaitTime": 15,
+    "LevelAdRewardId": 1,
+    "LevelAdRewardNum": 20,
+    "LevelAdMaxNum": 10
+  }
+]

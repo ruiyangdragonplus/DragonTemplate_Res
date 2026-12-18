@@ -1,0 +1,18 @@
+<!--代码自动收集生成,请勿修改-->
+<module>
+    <refgroup name="Tbi18n" ref="zh_CN,en_US"/>
+
+    <bean name="TextKV" comment="多语言文本">
+        <var name="id" type="int" />
+        <var name="text" type="string#escape=1" />
+    </bean>
+
+    <table name="zh_CN" value="TextKV" input="zh_CN@Localization/01_Loc.xlsx" group="c" tags="Localization" output="zh_CN"/>
+    <table name="en_US" value="TextKV" input="en_US@Localization/01_Loc.xlsx" group="c" tags="Localization" output="en_US"/>
+    <table name="de_DE" value="TextKV" input="de_DE@Localization/01_Loc.xlsx" group="c" tags="Localization" output="de_DE"/>
+    <table name="fr_FR" value="TextKV" input="fr_FR@Localization/01_Loc.xlsx" group="c" tags="Localization" output="fr_FR"/>
+    <table name="ko_KR" value="TextKV" input="ko_KR@Localization/01_Loc.xlsx" group="c" tags="Localization" output="ko_KR"/>
+    <table name="ja_JP" value="TextKV" input="ja_JP@Localization/01_Loc.xlsx" group="c" tags="Localization" output="ja_JP"/>
+    <table name="es_ES" value="TextKV" input="es_ES@Localization/01_Loc.xlsx" group="c" tags="Localization" output="es_ES"/>
+
+</module>

@@ -1,0 +1,18 @@
+<module>
+    <enum name="RedDot" comment="红点类型">
+        <var name="UnknowRedDot" value="0" alias="默认类型" comment="默认类型"/>
+        <var name="PlayerInfoEntry" value="10001" alias="头像入口" comment="头像入口"/>
+        <var name="PortraitTag" value="10002" alias="头像解锁红点" comment="头像解锁红点"/>
+    </enum>
+
+    <bean name="RedDotEntry">
+        <var name="Type" type="RedDot" comment="红点类型"/>
+        <var name="ParentId" type="RedDot" comment="父红点"/>
+        <var name="IsSplitId" type="bool" comment="是否拆分id"/>
+        <var name="ViewType" type="int" comment="红点样式"/>
+        <var name="Icon" type="string" comment="图片"/>
+        <var name="Priority" type="int" comment="显示优先级"/>
+    </bean>
+
+    <table name="TbRedDot" value="RedDotEntry" index="Type" group="c" input="RedDot.xlsx" />
+</module>

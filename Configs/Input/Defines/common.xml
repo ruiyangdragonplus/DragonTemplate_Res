@@ -1,0 +1,54 @@
+<module>
+    <enum name="EBoolOperator">
+        <var name="AND"/>
+        <var name="OR"/>
+    </enum>
+    
+    <bean name="IntRange">
+        <var name="min" type="int"/>
+        <var name="max" type="int"/>
+    </bean>
+    
+    <bean name="FloatRange">
+        <var name="min" type="float"/>
+        <var name="max" type="float"/>
+    </bean>
+
+    <bean name="vec2" valueType="1" sep="," group="*">
+        <var name="x" type="float"/>
+        <var name="y" type="float"/>
+        <mapper target="client" codeTarget="cs-bin,cs-simple-json">
+            <option name="type" value="UnityEngine.Vector2"/>
+            <option name="constructor" value="GameUtility.NewVector2"/>
+        </mapper>
+    </bean>
+    <bean name="vec3" valueType="1" sep="," group="*">
+        <var name="x" type="float"/>
+        <var name="y" type="float"/>
+        <var name="z" type="float"/>
+        <mapper target="client" codeTarget="cs-bin,cs-simple-json">
+            <option name="type" value="UnityEngine.Vector3"/>
+            <option name="constructor" value="GameUtility.NewVector3"/>
+        </mapper>
+        <mapper target="server" codeTarget="cs-bin,cs-dotnet-json">
+            <option name="type" value="System.Numerics.Vector3"/>
+            <option name="constructor" value="GameUtility.NewVector3"/>
+        </mapper>
+    </bean>
+    <bean name="vec4" valueType="1" sep="," group="*">
+        <var name="x" type="float"/>
+        <var name="y" type="float"/>
+        <var name="z" type="float"/>
+        <var name="w" type="float"/>
+        <mapper target="client" codeTarget="cs-bin,cs-simple-json">
+            <option name="type" value="UnityEngine.Vector4"/>
+            <option name="constructor" value="GameUtility.NewVector4"/>
+        </mapper>
+        <mapper target="server" codeTarget="cs-bin,cs-dotnet-json">
+            <option name="type" value="System.Numerics.Vector4"/>
+            <option name="constructor" value="GameUtility.NewVector4"/>
+        </mapper>
+    </bean>
+
+    <table name="TbGlobalConfig" group="c" value="GlobalConfig" mode="one" readSchemaFromFile="true" input="Global.xlsx" />
+</module>

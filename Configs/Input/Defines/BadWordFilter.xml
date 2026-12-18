@@ -1,0 +1,8 @@
+<module>
+    <bean name="BadWordFilter" group="c">
+        <var name="id" type="int" comment="id"/>
+        <var name="badWords" type="string" comment="屏蔽词"/>
+    </bean>
+
+    <table name="TbBadWordFilter" value="BadWordFilter" group="c" input="BadWordFilter/BadWordFilter.xlsx"/>
+</module>

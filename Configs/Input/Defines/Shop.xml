@@ -1,0 +1,44 @@
+<module>
+
+    <enum name="ShopType" comment="商品类型">
+        <var name="Coin" value="1" alias="金币" comment="金币"/>
+        <var name="RemoveAdsBundle" value="2" alias="去广告礼包" comment="免广告礼包"/>
+        <var name="RemoveAds" value="3" alias="去广告" comment="单去广告"/>
+        <var name="NewbieGiftPack" value="4" alias="新手礼包" comment="新手礼包"/>
+        <var name="SpecialGiftPack" value="5" alias="特殊礼包" comment="特殊礼包"/>
+    </enum>
+
+    <enum name="ProductTag" comment="商品标签">
+        <var name="None" value="0" alias="无标签" comment="无标签"/>
+        <var name="Hot" value="1" alias="热销" comment="热销"/>
+        <var name="Discount" value="2" alias="优惠" comment="优惠"/>
+    </enum>
+
+    <bean name="ProductItem" valueType="1" sep=",">
+        <var name="itemId" type="int" group="c" comment="道具id"/>
+        <var name="itemNum" type="int" group="c" comment="道具数量"/>
+    </bean>
+
+    <bean name="Shop">
+        <var name="id" type="int" group="c" comment="唯一标识"/>
+        <var name="shopType" type="ShopType" group="c" comment="商品类型"/>
+        <var name="price" type="string" group="c" comment="价格"/>
+        <var name="productId" type="string" group="c" comment="GooglePlay 商品Id"/>
+        <var name="iosProductId" type="string" group="c" comment="iOS AppStore 商品Id"/>
+        <var name="tag" type="ProductTag" group="c" comment="商品标签"/>
+        <var name="name" type="int" comment="商品名称"/>
+        <var name="desciption" type="int" comment="商品描述"/>
+        <var name="discount" type="int" group="c" comment="显示折扣(百分比)"/>
+    </bean>
+
+
+
+    <bean name="ShopIAPMapping">
+        <var name="id" type="int" group="c" comment="唯一标识"/>
+        <var name="shopProductID" type="string" group="c" comment="shop表中的productID(假支付ID)"/>
+        <var name="iapProductID" type="string" group="c" comment="应用商店中配置的真实的支付ID"/>
+    </bean>
+
+    <table name="TbShop" value="Shop" group="c" input="Shop@Shop/Shop.xlsx"/> 商品表
+    <table name="TbShopIAPMapping" value="ShopIAPMapping" group="c" input="ProductIDMapping@Shop/Shop.xlsx"/> productID映射表
+</module>

@@ -1,0 +1,87 @@
+[
+  {
+    "Id": 10101,
+    "EntranceKey": "",
+    "Type": 1,
+    "Duration": 0,
+    "ShopId": 301,
+    "ItemIds": [
+      1,
+      103,
+      104,
+      105
+    ],
+    "ItemNums": [
+      4000,
+      1,
+      1,
+      1
+    ],
+    "UnlockType": [
+      1,
+      2
+    ],
+    "UnlockParam": [
+      12,
+      1
+    ],
+    "LimitCount": 0,
+    "Sort": 0
+  },
+  {
+    "Id": 20101,
+    "EntranceKey": "Entrance_RemoveADS",
+    "Type": 2,
+    "Duration": 0,
+    "ShopId": 202,
+    "ItemIds": [
+      1,
+      101,
+      104,
+      105
+    ],
+    "ItemNums": [
+      500,
+      1,
+      3,
+      3
+    ],
+    "UnlockType": [
+      1,
+      3
+    ],
+    "UnlockParam": [
+      12,
+      0
+    ],
+    "LimitCount": 0,
+    "Sort": 0
+  },
+  {
+    "Id": 30101,
+    "EntranceKey": "",
+    "Type": 3,
+    "Duration": 0,
+    "ShopId": 401,
+    "ItemIds": [
+      1,
+      102,
+      104
+    ],
+    "ItemNums": [
+      4500,
+      2,
+      3
+    ],
+    "UnlockType": [
+      1,
+      2
+    ],
+    "UnlockParam": [
+      10,
+      9999999
+    ],
+    "LimitCount": 9999999,
+    "Sort": 0
+  }
+]

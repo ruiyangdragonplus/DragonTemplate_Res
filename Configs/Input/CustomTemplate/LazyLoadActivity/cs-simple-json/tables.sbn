@@ -1,0 +1,36 @@
+using Luban;
+using SimpleJSON;
+
+{{namespace_with_grace_begin __namespace}}
+public partial class {{__name}}
+{
+    System.Func<string, JSONNode> defaultLoader;
+
+    {{~for table in __tables ~}}
+    {{~if table.tags["Localization"] ~}}
+    {{~else~}}
+    private {{table.full_name}} m_{{format_property_name __code_style table.name}};
+{{~if table.comment != '' ~}}
+    /// <summary>
+    /// {{escape_comment table.comment}}
+    /// </summary>
+{{~end~}}
+    public {{table.full_name}} {{format_property_name __code_style table.name}} => m_{{format_property_name __code_style table.name}};
+        
+    public {{table.full_name}} Set{{format_property_name __code_style table.name}}(string rawJson)
+    {
+        m_{{format_property_name __code_style table.name}} = new {{table.full_name}}(defaultLoader(rawJson));
+        m_{{format_property_name __code_style table.name}}.ResolveRef(this);
+        return m_{{format_property_name __code_style table.name}};
+    }
+    {{~end~}}
+    {{~end~}}
+
+    public void Load(System.Func<string, JSONNode> loader)
+    {
+        defaultLoader = null;
+        defaultLoader = loader;
+    }
+}
+
+{{namespace_with_grace_end __namespace}}

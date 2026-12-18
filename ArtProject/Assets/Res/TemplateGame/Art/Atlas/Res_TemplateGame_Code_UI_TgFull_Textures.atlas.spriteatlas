@@ -1,0 +1,217 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!687078895 &4343727234628468602
+SpriteAtlas:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Res_TemplateGame_Code_UI_TgFull_Textures.atlas
+  m_EditorData:
+    serializedVersion: 2
+    textureSettings:
+      serializedVersion: 2
+      anisoLevel: 1
+      compressionQuality: 50
+      maxTextureSize: 2048
+      textureCompression: 0
+      filterMode: 1
+      generateMipMaps: 0
+      readable: 0
+      crunchedCompression: 0
+      sRGB: 1
+    platformSettings:
+    - serializedVersion: 4
+      m_BuildTarget: Android
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: iOS
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 48
+      m_TextureCompression: 1
+      m_CompressionQuality: 100
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: Standalone
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: 4
+      m_TextureCompression: 1
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 1
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    - serializedVersion: 4
+      m_BuildTarget: DefaultTexturePlatform
+      m_MaxTextureSize: 2048
+      m_ResizeAlgorithm: 0
+      m_TextureFormat: -1
+      m_TextureCompression: 2
+      m_CompressionQuality: 50
+      m_CrunchedCompression: 0
+      m_AllowsAlphaSplitting: 0
+      m_Overridden: 0
+      m_IgnorePlatformSupport: 0
+      m_AndroidETC2FallbackOverride: 0
+      m_ForceMaximumCompressionQuality_BC6H_BC7: 0
+    packingSettings:
+      serializedVersion: 2
+      padding: 4
+      blockOffset: 1
+      allowAlphaSplitting: 0
+      enableRotation: 0
+      enableTightPacking: 0
+      enableAlphaDilation: 0
+    secondaryTextureSettings: {}
+    variantMultiplier: 1
+    packables:
+    - {fileID: 102900000, guid: 4033387d6e138c7419665fc588606da0, type: 3}
+    bindAsDefault: 1
+    isAtlasV2: 0
+    cachedData: {fileID: 0}
+    packedSpriteRenderDataKeys:
+    - 94ccf640bcc35894f9374e7e6fb133f4: 21300000
+    - d9fa178052b0b254e8d705a2ab3491a4: 21300000
+    - 9c2bd190c8ae313428110e3e82a31d7e: 21300000
+    - 441cd4110215e6e4b8785d756a2652bb: 1503695088569724751
+    - 68c9204182c91c94a9a40626660efd0b: 3575344867417718969
+    - 2f50d8b11a2c701499e7faa8d801b159: 21300000
+    - 292c2d62f077b2543b06e6fe4741c10e: 21300000
+    - daeec972fa9a95c46af3809478e80aae: 21300000
+    - 095ccc9227c31f54fadd8ec256a31dac: 21300000
+    - 44175aa2c62a6734a95fe0f8c3f01023: 21300000
+    - e57c6e430373f24428172c14521c660d: 591792449983088004
+    - b84256a36e77d9d46845845e0a25fa14: 21300000
+    - 280d4bc3c43650543b0e0ba3e92b9cf1: 21300000
+    - 434ed444d413bc849808c87a24e920eb: 21300000
+    - e03a47b4349f11844ad8b9fa28f8d883: 21300000
+    - b5d65775441e1a148bd9c48ee6e00684: 21300000
+    - d49d87755e3304d41bdcfb218e62fd56: 21300000
+    - 60eeba755f0287a4cab186ef780ac2b5: 21300000
+    - 5f72fb95fafbd4742bc1c0701e693221: 21300000
+    - 7ace9336d7a2a3145a439176e306eef4: 21300000
+    - 4158d6b6faa65574eb9856289ccb102a: 21300000
+    - 391818c68a9712c45a15189854854057: 21300000
+    - 2e1c6a7714d5a7446ba42bd650f418f0: -7395389438700486479
+    - fe0ce368aaaf44fc8229e522640de358: 21300000
+    - eec3a2c832e20ae419fe9c474978c3a3: 21300000
+    - b3de2cf8f852f2d4ba53bc63e6f00042: 21300000
+    - 772c25390b029874c87b6ae9f06a8be2: 21300000
+    - 90f68159eee7c254cbedb573c20209b4: 21300000
+    - 79c9042a855ff144ab86fe8c8883b871: 21300000
+    - d96ca7ca177d68b4ab62965bc5e5572f: 21300000
+    - 9d262aca09e10af4c890f64a2d63bb43: 21300000
+    - 9ff816fa89656f04ba2bda243898ec8a: 21300000
+    - b07a600b63ab66747840ebbb2438c535: 21300000
+    - 8fc912dbcbd949b4ba3fb7befb5e91ea: 21300000
+    - 5f3ac7bdfa2684b418e1eb01d572cd58: 21300000
+    - 6b46707e22e78344daf5d5500360b2ff: 21300000
+    - 2de17bbe8824c81468614136cc87511a: 21300000
+    - 148d465f56b449a48a9651a66ffa54dc: 21300000
+    - c504f86f2515248ab91843f72109525d: 21300000
+    - b974b2ef46f91e84bbf7a0c8f2bcd10a: 21300000
+  m_MasterAtlas: {fileID: 0}
+  m_PackedSprites:
+  - {fileID: 21300000, guid: 94ccf640bcc35894f9374e7e6fb133f4, type: 3}
+  - {fileID: 21300000, guid: d9fa178052b0b254e8d705a2ab3491a4, type: 3}
+  - {fileID: 21300000, guid: 9c2bd190c8ae313428110e3e82a31d7e, type: 3}
+  - {fileID: 1503695088569724751, guid: 441cd4110215e6e4b8785d756a2652bb, type: 3}
+  - {fileID: 3575344867417718969, guid: 68c9204182c91c94a9a40626660efd0b, type: 3}
+  - {fileID: 21300000, guid: 2f50d8b11a2c701499e7faa8d801b159, type: 3}
+  - {fileID: 21300000, guid: 292c2d62f077b2543b06e6fe4741c10e, type: 3}
+  - {fileID: 21300000, guid: daeec972fa9a95c46af3809478e80aae, type: 3}
+  - {fileID: 21300000, guid: 095ccc9227c31f54fadd8ec256a31dac, type: 3}
+  - {fileID: 21300000, guid: 44175aa2c62a6734a95fe0f8c3f01023, type: 3}
+  - {fileID: 591792449983088004, guid: e57c6e430373f24428172c14521c660d, type: 3}
+  - {fileID: 21300000, guid: b84256a36e77d9d46845845e0a25fa14, type: 3}
+  - {fileID: 21300000, guid: 280d4bc3c43650543b0e0ba3e92b9cf1, type: 3}
+  - {fileID: 21300000, guid: 434ed444d413bc849808c87a24e920eb, type: 3}
+  - {fileID: 21300000, guid: e03a47b4349f11844ad8b9fa28f8d883, type: 3}
+  - {fileID: 21300000, guid: b5d65775441e1a148bd9c48ee6e00684, type: 3}
+  - {fileID: 21300000, guid: d49d87755e3304d41bdcfb218e62fd56, type: 3}
+  - {fileID: 21300000, guid: 60eeba755f0287a4cab186ef780ac2b5, type: 3}
+  - {fileID: 21300000, guid: 5f72fb95fafbd4742bc1c0701e693221, type: 3}
+  - {fileID: 21300000, guid: 7ace9336d7a2a3145a439176e306eef4, type: 3}
+  - {fileID: 21300000, guid: 4158d6b6faa65574eb9856289ccb102a, type: 3}
+  - {fileID: 21300000, guid: 391818c68a9712c45a15189854854057, type: 3}
+  - {fileID: -7395389438700486479, guid: 2e1c6a7714d5a7446ba42bd650f418f0, type: 3}
+  - {fileID: 21300000, guid: fe0ce368aaaf44fc8229e522640de358, type: 3}
+  - {fileID: 21300000, guid: eec3a2c832e20ae419fe9c474978c3a3, type: 3}
+  - {fileID: 21300000, guid: b3de2cf8f852f2d4ba53bc63e6f00042, type: 3}
+  - {fileID: 21300000, guid: 772c25390b029874c87b6ae9f06a8be2, type: 3}
+  - {fileID: 21300000, guid: 90f68159eee7c254cbedb573c20209b4, type: 3}
+  - {fileID: 21300000, guid: 79c9042a855ff144ab86fe8c8883b871, type: 3}
+  - {fileID: 21300000, guid: d96ca7ca177d68b4ab62965bc5e5572f, type: 3}
+  - {fileID: 21300000, guid: 9d262aca09e10af4c890f64a2d63bb43, type: 3}
+  - {fileID: 21300000, guid: 9ff816fa89656f04ba2bda243898ec8a, type: 3}
+  - {fileID: 21300000, guid: b07a600b63ab66747840ebbb2438c535, type: 3}
+  - {fileID: 21300000, guid: 8fc912dbcbd949b4ba3fb7befb5e91ea, type: 3}
+  - {fileID: 21300000, guid: 5f3ac7bdfa2684b418e1eb01d572cd58, type: 3}
+  - {fileID: 21300000, guid: 6b46707e22e78344daf5d5500360b2ff, type: 3}
+  - {fileID: 21300000, guid: 2de17bbe8824c81468614136cc87511a, type: 3}
+  - {fileID: 21300000, guid: 148d465f56b449a48a9651a66ffa54dc, type: 3}
+  - {fileID: 21300000, guid: c504f86f2515248ab91843f72109525d, type: 3}
+  - {fileID: 21300000, guid: b974b2ef46f91e84bbf7a0c8f2bcd10a, type: 3}
+  m_PackedSpriteNamesToIndex:
+  - ui_common_activity_time
+  - 1shopbg2
+  - ui_home_bg_entry_hint
+  - RK7_0
+  - RK6_0
+  - ui_common_icon_fireworks
+  - ui_common_photo_05
+  - RK4
+  - ui_common_bg_popup_change_name_bg_01
+  - BreakingPack4p
+  - UICatFishing7_0
+  - ui_common_frame_00
+  - BreakingPack2
+  - ui_common_photo_00
+  - ADS
+  - shop_6
+  - RK2
+  - shop_4
+  - ui_shop_icon_coins_01
+  - RK5
+  - BreakingPack4
+  - RK1
+  - UICatFishing8_0
+  - ui_common_button_02_green
+  - ui_guide_bg_arr
+  - BreakingPack5
+  - ui_common_photo_01
+  - 50
+  - ui_guide_bg_game
+  - ui_common_icon_time2
+  - shop_7
+  - ui_common_button_green_Hard
+  - shop_Item_Icon_5
+  - ui_common_activity_bg
+  - shop_1
+  - ui_common_button_icon_video_01
+  - BreakingPack1
+  - ui_common_button_green_SuperHard
+  - ui_common_icon_coins_02
+  - RK
+  m_RenderDataMap: {}
+  m_Tag: Res_TemplateGame_Code_UI_TgFull_Textures.atlas
+  m_IsVariant: 0

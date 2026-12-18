@@ -1,0 +1,12 @@
+[
+  {
+    "TaskName": "RemoveAdGiftAutoPopup",
+    "Priority": 100,
+    "Group": ""
+  },
+  {
+    "TaskName": "NewBieGiftAutoPopup",
+    "Priority": 90,
+    "Group": ""
+  }
+]

@@ -1,0 +1,18 @@
+[
+  {
+    "Type": 10001,
+    "ParentId": 0,
+    "IsSplitId": false,
+    "ViewType": 0,
+    "Icon": "Common_icon_Reminder",
+    "Priority": 0
+  },
+  {
+    "Type": 10002,
+    "ParentId": 10001,
+    "IsSplitId": true,
+    "ViewType": 0,
+    "Icon": "Common_icon_Reminder",
+    "Priority": 0
+  }
+]

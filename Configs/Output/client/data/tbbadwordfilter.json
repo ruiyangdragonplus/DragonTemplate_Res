@@ -1,0 +1,1386 @@
+[
+  {
+    "id": 1,
+    "badWords": "motherfucking"
+  },
+  {
+    "id": 2,
+    "badWords": "window-licker"
+  },
+  {
+    "id": 3,
+    "badWords": "motherfuckers"
+  },
+  {
+    "id": 4,
+    "badWords": "cum-dumpster"
+  },
+  {
+    "id": 5,
+    "badWords": "motherfucker"
+  },
+  {
+    "id": 6,
+    "badWords": "child-fucker"
+  },
+  {
+    "id": 7,
+    "badWords": "arsebastard"
+  },
+  {
+    "id": 8,
+    "badWords": "clusterfuck"
+  },
+  {
+    "id": 9,
+    "badWords": "childfucker"
+  },
+  {
+    "id": 10,
+    "badWords": "choadsmoker"
+  },
+  {
+    "id": 11,
+    "badWords": "psychiatric"
+  },
+  {
+    "id": 12,
+    "badWords": "handicapped"
+  },
+  {
+    "id": 13,
+    "badWords": "cocksuckers"
+  },
+  {
+    "id": 14,
+    "badWords": "cumdumpster"
+  },
+  {
+    "id": 15,
+    "badWords": "thundercunt"
+  },
+  {
+    "id": 16,
+    "badWords": "stupidface"
+  },
+  {
+    "id": 17,
+    "badWords": "dickfucker"
+  },
+  {
+    "id": 18,
+    "badWords": "paedophile"
+  },
+  {
+    "id": 19,
+    "badWords": "cuntpuddle"
+  },
+  {
+    "id": 20,
+    "badWords": "fucksticle"
+  },
+  {
+    "id": 21,
+    "badWords": "cocksucker"
+  },
+  {
+    "id": 22,
+    "badWords": "knobcheese"
+  },
+  {
+    "id": 23,
+    "badWords": "shitmagnet"
+  },
+  {
+    "id": 24,
+    "badWords": "drugged-up"
+  },
+  {
+    "id": 25,
+    "badWords": "dickweasel"
+  },
+  {
+    "id": 26,
+    "badWords": "fucknugget"
+  },
+  {
+    "id": 27,
+    "badWords": "cockburger"
+  },
+  {
+    "id": 28,
+    "badWords": "butterface"
+  },
+  {
+    "id": 29,
+    "badWords": "peckerhead"
+  },
+  {
+    "id": 30,
+    "badWords": "twatwaffle"
+  },
+  {
+    "id": 31,
+    "badWords": "cockwomble"
+  },
+  {
+    "id": 32,
+    "badWords": "cocksucker"
+  },
+  {
+    "id": 33,
+    "badWords": "jizzmuffin"
+  },
+  {
+    "id": 34,
+    "badWords": "fuckbucket"
+  },
+  {
+    "id": 35,
+    "badWords": "douchebag"
+  },
+  {
+    "id": 36,
+    "badWords": "shitpouch"
+  },
+  {
+    "id": 37,
+    "badWords": "shitstain"
+  },
+  {
+    "id": 38,
+    "badWords": "slapbitch"
+  },
+  {
+    "id": 39,
+    "badWords": "goddammit"
+  },
+  {
+    "id": 40,
+    "badWords": "shithouse"
+  },
+  {
+    "id": 41,
+    "badWords": "deaf-mute"
+  },
+  {
+    "id": 42,
+    "badWords": "goddamned"
+  },
+  {
+    "id": 43,
+    "badWords": "buttmunch"
+  },
+  {
+    "id": 44,
+    "badWords": "towelhead"
+  },
+  {
+    "id": 45,
+    "badWords": "cumbubble"
+  },
+  {
+    "id": 46,
+    "badWords": "DILLIGAF?"
+  },
+  {
+    "id": 47,
+    "badWords": "bitchtits"
+  },
+  {
+    "id": 48,
+    "badWords": "fuckstick"
+  },
+  {
+    "id": 49,
+    "badWords": "tittyfuck"
+  },
+  {
+    "id": 50,
+    "badWords": "jizzstain"
+  },
+  {
+    "id": 51,
+    "badWords": "arseclown"
+  },
+  {
+    "id": 52,
+    "badWords": "cuntflaps"
+  },
+  {
+    "id": 53,
+    "badWords": "braindead"
+  },
+  {
+    "id": 54,
+    "badWords": "dickhead"
+  },
+  {
+    "id": 55,
+    "badWords": "bitching"
+  },
+  {
+    "id": 56,
+    "badWords": "buttface"
+  },
+  {
+    "id": 57,
+    "badWords": "fucktard"
+  },
+  {
+    "id": 58,
+    "badWords": "shithead"
+  },
+  {
+    "id": 59,
+    "badWords": "fuckweds"
+  },
+  {
+    "id": 60,
+    "badWords": "knobhead"
+  },
+  {
+    "id": 61,
+    "badWords": "dumbface"
+  },
+  {
+    "id": 62,
+    "badWords": "arsehole"
+  },
+  {
+    "id": 63,
+    "badWords": "fuckface"
+  },
+  {
+    "id": 64,
+    "badWords": "gobshite"
+  },
+  {
+    "id": 65,
+    "badWords": "jizzcock"
+  },
+  {
+    "id": 66,
+    "badWords": "retarded"
+  },
+  {
+    "id": 67,
+    "badWords": "drunkard"
+  },
+  {
+    "id": 68,
+    "badWords": "shitface"
+  },
+  {
+    "id": 69,
+    "badWords": "fuckwads"
+  },
+  {
+    "id": 70,
+    "badWords": "imbecile"
+  },
+  {
+    "id": 71,
+    "badWords": "bullshit"
+  },
+  {
+    "id": 72,
+    "badWords": "bullshit"
+  },
+  {
+    "id": 73,
+    "badWords": "anorexic"
+  },
+  {
+    "id": 74,
+    "badWords": "cuntface"
+  },
+  {
+    "id": 75,
+    "badWords": "bollocks"
+  },
+  {
+    "id": 76,
+    "badWords": "shitting"
+  },
+  {
+    "id": 77,
+    "badWords": "cockhead"
+  },
+  {
+    "id": 78,
+    "badWords": "assclown"
+  },
+  {
+    "id": 79,
+    "badWords": "shitfuck"
+  },
+  {
+    "id": 80,
+    "badWords": "cocknose"
+  },
+  {
+    "id": 81,
+    "badWords": "arsewipe"
+  },
+  {
+    "id": 82,
+    "badWords": "wankface"
+  },
+  {
+    "id": 83,
+    "badWords": "holyshit"
+  },
+  {
+    "id": 84,
+    "badWords": "twatface"
+  },
+  {
+    "id": 85,
+    "badWords": "bastards"
+  },
+  {
+    "id": 86,
+    "badWords": "numskull"
+  },
+  {
+    "id": 87,
+    "badWords": "ballsack"
+  },
+  {
+    "id": 88,
+    "badWords": "fuckbag"
+  },
+  {
+    "id": 89,
+    "badWords": "shitbag"
+  },
+  {
+    "id": 90,
+    "badWords": "bumhole"
+  },
+  {
+    "id": 91,
+    "badWords": "fuckwit"
+  },
+  {
+    "id": 92,
+    "badWords": "asswipe"
+  },
+  {
+    "id": 93,
+    "badWords": "hookers"
+  },
+  {
+    "id": 94,
+    "badWords": "knobber"
+  },
+  {
+    "id": 95,
+    "badWords": "fuxache"
+  },
+  {
+    "id": 96,
+    "badWords": "shitass"
+  },
+  {
+    "id": 97,
+    "badWords": "fucking"
+  },
+  {
+    "id": 98,
+    "badWords": "niggers"
+  },
+  {
+    "id": 99,
+    "badWords": "wazzock"
+  },
+  {
+    "id": 100,
+    "badWords": "faggots"
+  },
+  {
+    "id": 101,
+    "badWords": "beaners"
+  },
+  {
+    "id": 102,
+    "badWords": "fuckwad"
+  },
+  {
+    "id": 103,
+    "badWords": "bulimic"
+  },
+  {
+    "id": 104,
+    "badWords": "pillock"
+  },
+  {
+    "id": 105,
+    "badWords": "bellend"
+  },
+  {
+    "id": 106,
+    "badWords": "shitake"
+  },
+  {
+    "id": 107,
+    "badWords": "nutsack"
+  },
+  {
+    "id": 108,
+    "badWords": "scrotum"
+  },
+  {
+    "id": 109,
+    "badWords": "shitter"
+  },
+  {
+    "id": 110,
+    "badWords": "redneck"
+  },
+  {
+    "id": 111,
+    "badWords": "titfuck"
+  },
+  {
+    "id": 112,
+    "badWords": "frigger"
+  },
+  {
+    "id": 113,
+    "badWords": "dipshit"
+  },
+  {
+    "id": 114,
+    "badWords": "dumbass"
+  },
+  {
+    "id": 115,
+    "badWords": "bitchin"
+  },
+  {
+    "id": 116,
+    "badWords": "dipshit"
+  },
+  {
+    "id": 117,
+    "badWords": "fuckwed"
+  },
+  {
+    "id": 118,
+    "badWords": "titties"
+  },
+  {
+    "id": 119,
+    "badWords": "bastard"
+  },
+  {
+    "id": 120,
+    "badWords": "asshole"
+  },
+  {
+    "id": 121,
+    "badWords": "bitched"
+  },
+  {
+    "id": 122,
+    "badWords": "bitches"
+  },
+  {
+    "id": 123,
+    "badWords": "fuckers"
+  },
+  {
+    "id": 124,
+    "badWords": "tosspot"
+  },
+  {
+    "id": 125,
+    "badWords": "goddamn"
+  },
+  {
+    "id": 126,
+    "badWords": "halfwit"
+  },
+  {
+    "id": 127,
+    "badWords": "wetback"
+  },
+  {
+    "id": 128,
+    "badWords": "cumwipe"
+  },
+  {
+    "id": 129,
+    "badWords": "spastic"
+  },
+  {
+    "id": 130,
+    "badWords": "fuckoff"
+  },
+  {
+    "id": 131,
+    "badWords": "cripple"
+  },
+  {
+    "id": 132,
+    "badWords": "schizo"
+  },
+  {
+    "id": 133,
+    "badWords": "nigger"
+  },
+  {
+    "id": 134,
+    "badWords": "faggot"
+  },
+  {
+    "id": 135,
+    "badWords": "psycho"
+  },
+  {
+    "id": 136,
+    "badWords": "asshat"
+  },
+  {
+    "id": 137,
+    "badWords": "stupid"
+  },
+  {
+    "id": 138,
+    "badWords": "scrote"
+  },
+  {
+    "id": 139,
+    "badWords": "todger"
+  },
+  {
+    "id": 140,
+    "badWords": "niggas"
+  },
+  {
+    "id": 141,
+    "badWords": "fucked"
+  },
+  {
+    "id": 142,
+    "badWords": "crikey"
+  },
+  {
+    "id": 143,
+    "badWords": "spoone"
+  },
+  {
+    "id": 144,
+    "badWords": "pissed"
+  },
+  {
+    "id": 145,
+    "badWords": "beaner"
+  },
+  {
+    "id": 146,
+    "badWords": "hooker"
+  },
+  {
+    "id": 147,
+    "badWords": "rimjob"
+  },
+  {
+    "id": 148,
+    "badWords": "bugger"
+  },
+  {
+    "id": 149,
+    "badWords": "faggot"
+  },
+  {
+    "id": 150,
+    "badWords": "bawbag"
+  },
+  {
+    "id": 151,
+    "badWords": "wanker"
+  },
+  {
+    "id": 152,
+    "badWords": "retard"
+  },
+  {
+    "id": 153,
+    "badWords": "damned"
+  },
+  {
+    "id": 154,
+    "badWords": "effing"
+  },
+  {
+    "id": 155,
+    "badWords": "spakka"
+  },
+  {
+    "id": 156,
+    "badWords": "weirdo"
+  },
+  {
+    "id": 157,
+    "badWords": "minger"
+  },
+  {
+    "id": 158,
+    "badWords": "sucker"
+  },
+  {
+    "id": 159,
+    "badWords": "fatass"
+  },
+  {
+    "id": 160,
+    "badWords": "fkUprk"
+  },
+  {
+    "id": 161,
+    "badWords": "tosser"
+  },
+  {
+    "id": 162,
+    "badWords": "whores"
+  },
+  {
+    "id": 163,
+    "badWords": "douche"
+  },
+  {
+    "id": 164,
+    "badWords": "bumder"
+  },
+  {
+    "id": 165,
+    "badWords": "cretin"
+  },
+  {
+    "id": 166,
+    "badWords": "fucker"
+  },
+  {
+    "id": 167,
+    "badWords": "clunge"
+  },
+  {
+    "id": 168,
+    "badWords": "gringo"
+  },
+  {
+    "id": 169,
+    "badWords": "thicko"
+  },
+  {
+    "id": 170,
+    "badWords": "titty"
+  },
+  {
+    "id": 171,
+    "badWords": "shite"
+  },
+  {
+    "id": 172,
+    "badWords": "cunts"
+  },
+  {
+    "id": 173,
+    "badWords": "IDGAF"
+  },
+  {
+    "id": 174,
+    "badWords": "LMFAO"
+  },
+  {
+    "id": 175,
+    "badWords": "b1tches"
+  },
+  {
+    "id": 176,
+    "badWords": "b1tch"
+  },
+  {
+    "id": 177,
+    "badWords": "bitch"
+  },
+  {
+    "id": 178,
+    "badWords": "dykes"
+  },
+  {
+    "id": 179,
+    "badWords": "cocks"
+  },
+  {
+    "id": 180,
+    "badWords": "dopey"
+  },
+  {
+    "id": 181,
+    "badWords": "shite"
+  },
+  {
+    "id": 182,
+    "badWords": "shits"
+  },
+  {
+    "id": 183,
+    "badWords": "chink"
+  },
+  {
+    "id": 184,
+    "badWords": "fucks"
+  },
+  {
+    "id": 185,
+    "badWords": "skank"
+  },
+  {
+    "id": 186,
+    "badWords": "clits"
+  },
+  {
+    "id": 187,
+    "badWords": "idiot"
+  },
+  {
+    "id": 188,
+    "badWords": "KMRRA"
+  },
+  {
+    "id": 189,
+    "badWords": "dinlo"
+  },
+  {
+    "id": 190,
+    "badWords": "ponce"
+  },
+  {
+    "id": 191,
+    "badWords": "pussy"
+  },
+  {
+    "id": 192,
+    "badWords": "sluts"
+  },
+  {
+    "id": 193,
+    "badWords": "honky"
+  },
+  {
+    "id": 194,
+    "badWords": "fanny"
+  },
+  {
+    "id": 195,
+    "badWords": "FUBAR"
+  },
+  {
+    "id": 196,
+    "badWords": "SNAFU"
+  },
+  {
+    "id": 197,
+    "badWords": "SMBFF"
+  },
+  {
+    "id": 198,
+    "badWords": "whore"
+  },
+  {
+    "id": 199,
+    "badWords": "dildo"
+  },
+  {
+    "id": 200,
+    "badWords": "freak"
+  },
+  {
+    "id": 201,
+    "badWords": "nigga"
+  },
+  {
+    "id": 202,
+    "badWords": "bimbo"
+  },
+  {
+    "id": 203,
+    "badWords": "dafuq"
+  },
+  {
+    "id": 204,
+    "badWords": "whore"
+  },
+  {
+    "id": 205,
+    "badWords": "kikes"
+  },
+  {
+    "id": 206,
+    "badWords": "choad"
+  },
+  {
+    "id": 207,
+    "badWords": "SU&S"
+  },
+  {
+    "id": 208,
+    "badWords": "dumb"
+  },
+  {
+    "id": 209,
+    "badWords": "darn"
+  },
+  {
+    "id": 210,
+    "badWords": "damn"
+  },
+  {
+    "id": 211,
+    "badWords": "quim"
+  },
+  {
+    "id": 212,
+    "badWords": "coon"
+  },
+  {
+    "id": 213,
+    "badWords": "ESAD"
+  },
+  {
+    "id": 214,
+    "badWords": "cock"
+  },
+  {
+    "id": 215,
+    "badWords": "fuck"
+  },
+  {
+    "id": 216,
+    "badWords": "slag"
+  },
+  {
+    "id": 217,
+    "badWords": "clit"
+  },
+  {
+    "id": 218,
+    "badWords": "kike"
+  },
+  {
+    "id": 219,
+    "badWords": "milf"
+  },
+  {
+    "id": 220,
+    "badWords": "mofo"
+  },
+  {
+    "id": 221,
+    "badWords": "dago"
+  },
+  {
+    "id": 222,
+    "badWords": "STFU"
+  },
+  {
+    "id": 223,
+    "badWords": "cock"
+  },
+  {
+    "id": 224,
+    "badWords": "shat"
+  },
+  {
+    "id": 225,
+    "badWords": "FOAF"
+  },
+  {
+    "id": 226,
+    "badWords": "cunt"
+  },
+  {
+    "id": 227,
+    "badWords": "cunt"
+  },
+  {
+    "id": 228,
+    "badWords": "tits"
+  },
+  {
+    "id": 229,
+    "badWords": "jerk"
+  },
+  {
+    "id": 230,
+    "badWords": "gook"
+  },
+  {
+    "id": 231,
+    "badWords": "dopy"
+  },
+  {
+    "id": 232,
+    "badWords": "kike"
+  },
+  {
+    "id": 233,
+    "badWords": "wank"
+  },
+  {
+    "id": 234,
+    "badWords": "damn"
+  },
+  {
+    "id": 235,
+    "badWords": "crap"
+  },
+  {
+    "id": 236,
+    "badWords": "slut"
+  },
+  {
+    "id": 237,
+    "badWords": "arse"
+  },
+  {
+    "id": 238,
+    "badWords": "flid"
+  },
+  {
+    "id": 239,
+    "badWords": "FYFI"
+  },
+  {
+    "id": 240,
+    "badWords": "jizz"
+  },
+  {
+    "id": 241,
+    "badWords": "fags"
+  },
+  {
+    "id": 242,
+    "badWords": "OMFG"
+  },
+  {
+    "id": 243,
+    "badWords": "GTFO"
+  },
+  {
+    "id": 244,
+    "badWords": "GDMF"
+  },
+  {
+    "id": 245,
+    "badWords": "shag"
+  },
+  {
+    "id": 246,
+    "badWords": "homo"
+  },
+  {
+    "id": 247,
+    "badWords": "ROFL"
+  },
+  {
+    "id": 248,
+    "badWords": "KMSL"
+  },
+  {
+    "id": 249,
+    "badWords": "twat"
+  },
+  {
+    "id": 250,
+    "badWords": "mong"
+  },
+  {
+    "id": 251,
+    "badWords": "dick"
+  },
+  {
+    "id": 252,
+    "badWords": "dyke"
+  },
+  {
+    "id": 253,
+    "badWords": "derp"
+  },
+  {
+    "id": 254,
+    "badWords": "shit"
+  },
+  {
+    "id": 255,
+    "badWords": "nuts"
+  },
+  {
+    "id": 256,
+    "badWords": "FNG"
+  },
+  {
+    "id": 257,
+    "badWords": "git"
+  },
+  {
+    "id": 258,
+    "badWords": "YMF"
+  },
+  {
+    "id": 259,
+    "badWords": "FML"
+  },
+  {
+    "id": 260,
+    "badWords": "WTF"
+  },
+  {
+    "id": 261,
+    "badWords": "FDB"
+  },
+  {
+    "id": 262,
+    "badWords": "fag"
+  },
+  {
+    "id": 263,
+    "badWords": "fag"
+  },
+  {
+    "id": 264,
+    "badWords": "FFS"
+  },
+  {
+    "id": 265,
+    "badWords": "tit"
+  },
+  {
+    "id": 266,
+    "badWords": "div"
+  },
+  {
+    "id": 267,
+    "badWords": "SMB"
+  },
+  {
+    "id": 268,
+    "badWords": "SMD"
+  },
+  {
+    "id": 269,
+    "badWords": "AMF"
+  },
+  {
+    "id": 270,
+    "badWords": "FTW"
+  },
+  {
+    "id": 271,
+    "badWords": "HS!"
+  },
+  {
+    "id": 272,
+    "badWords": "T&A"
+  },
+  {
+    "id": 273,
+    "badWords": "BFD"
+  },
+  {
+    "id": 274,
+    "badWords": "ass"
+  },
+  {
+    "id": 275,
+    "badWords": "FU"
+  },
+  {
+    "id": 276,
+    "badWords": "sex"
+  },
+  {
+    "id": 277,
+    "badWords": "s*x"
+  },
+  {
+    "id": 278,
+    "badWords": "*sex"
+  },
+  {
+    "id": 279,
+    "badWords": "sex*"
+  },
+  {
+    "id": 280,
+    "badWords": "s_x"
+  },
+  {
+    "id": 281,
+    "badWords": "sex_"
+  },
+  {
+    "id": 282,
+    "badWords": "_sex"
+  },
+  {
+    "id": 283,
+    "badWords": "s#x"
+  },
+  {
+    "id": 284,
+    "badWords": "#sex"
+  },
+  {
+    "id": 285,
+    "badWords": "sex#"
+  },
+  {
+    "id": 286,
+    "badWords": "blowjob"
+  },
+  {
+    "id": 287,
+    "badWords": "bdsm"
+  },
+  {
+    "id": 288,
+    "badWords": "boobs"
+  },
+  {
+    "id": 289,
+    "badWords": "tits"
+  },
+  {
+    "id": 290,
+    "badWords": "suck"
+  },
+  {
+    "id": 291,
+    "badWords": "cunilingus"
+  },
+  {
+    "id": 292,
+    "badWords": "anal"
+  },
+  {
+    "id": 293,
+    "badWords": "deepthroat"
+  },
+  {
+    "id": 294,
+    "badWords": "deep throat"
+  },
+  {
+    "id": 295,
+    "badWords": "gangbang"
+  },
+  {
+    "id": 296,
+    "badWords": "masturbation"
+  },
+  {
+    "id": 297,
+    "badWords": "orgy"
+  },
+  {
+    "id": 298,
+    "badWords": "pedo"
+  },
+  {
+    "id": 299,
+    "badWords": "cumshot"
+  },
+  {
+    "id": 300,
+    "badWords": "cum shot"
+  },
+  {
+    "id": 301,
+    "badWords": "horny"
+  },
+  {
+    "id": 302,
+    "badWords": "squirt"
+  },
+  {
+    "id": 303,
+    "badWords": "bukkake"
+  },
+  {
+    "id": 304,
+    "badWords": "sperm"
+  },
+  {
+    "id": 305,
+    "badWords": "seed"
+  },
+  {
+    "id": 306,
+    "badWords": "spunk"
+  },
+  {
+    "id": 307,
+    "badWords": "pov"
+  },
+  {
+    "id": 308,
+    "badWords": "f*ck"
+  },
+  {
+    "id": 309,
+    "badWords": "*fuck"
+  },
+  {
+    "id": 310,
+    "badWords": "fuck*"
+  },
+  {
+    "id": 311,
+    "badWords": "fu*k"
+  },
+  {
+    "id": 312,
+    "badWords": "*uck"
+  },
+  {
+    "id": 313,
+    "badWords": "fuc*"
+  },
+  {
+    "id": 314,
+    "badWords": "f**k"
+  },
+  {
+    "id": 315,
+    "badWords": "f_ck"
+  },
+  {
+    "id": 316,
+    "badWords": "_fuck"
+  },
+  {
+    "id": 317,
+    "badWords": "fuck_"
+  },
+  {
+    "id": 318,
+    "badWords": "fu_k"
+  },
+  {
+    "id": 319,
+    "badWords": "_uck"
+  },
+  {
+    "id": 320,
+    "badWords": "fuc_"
+  },
+  {
+    "id": 321,
+    "badWords": "f__k"
+  },
+  {
+    "id": 322,
+    "badWords": "f-ck"
+  },
+  {
+    "id": 323,
+    "badWords": ""
+  },
+  {
+    "id": 324,
+    "badWords": "fuck-"
+  },
+  {
+    "id": 325,
+    "badWords": "fu-k"
+  },
+  {
+    "id": 326,
+    "badWords": ""
+  },
+  {
+    "id": 327,
+    "badWords": "fuc-"
+  },
+  {
+    "id": 328,
+    "badWords": "f--k"
+  },
+  {
+    "id": 329,
+    "badWords": "f%ck"
+  },
+  {
+    "id": 330,
+    "badWords": "%fuck"
+  },
+  {
+    "id": 331,
+    "badWords": "fuck%"
+  },
+  {
+    "id": 332,
+    "badWords": "fu%k"
+  },
+  {
+    "id": 333,
+    "badWords": "%uck"
+  },
+  {
+    "id": 334,
+    "badWords": "fuc%"
+  },
+  {
+    "id": 335,
+    "badWords": "f%%k"
+  },
+  {
+    "id": 336,
+    "badWords": "f#ck"
+  },
+  {
+    "id": 337,
+    "badWords": "#fuck"
+  },
+  {
+    "id": 338,
+    "badWords": "fuck#"
+  },
+  {
+    "id": 339,
+    "badWords": "fu#k"
+  },
+  {
+    "id": 340,
+    "badWords": "#uck"
+  },
+  {
+    "id": 341,
+    "badWords": "fuc#"
+  },
+  {
+    "id": 342,
+    "badWords": "f##k"
+  },
+  {
+    "id": 343,
+    "badWords": "nazi"
+  },
+  {
+    "id": 344,
+    "badWords": "cultists"
+  },
+  {
+    "id": 345,
+    "badWords": "nazi cultists"
+  },
+  {
+    "id": 346,
+    "badWords": "\n%\n^\n*\n[\n]\n?\nisis\nisrael"
+  }
+]

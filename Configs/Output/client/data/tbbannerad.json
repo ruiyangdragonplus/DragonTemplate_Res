@@ -1,0 +1,18 @@
+[
+  {
+    "id": 1,
+    "placeId": 1,
+    "playerGroup": 100,
+    "unlockLv": 9999,
+    "freezeCD": 0,
+    "dailyTimesLimit": 999
+  },
+  {
+    "id": 2,
+    "placeId": 1,
+    "playerGroup": 200,
+    "unlockLv": 15,
+    "freezeCD": 0,
+    "dailyTimesLimit": 999
+  }
+]

@@ -1,0 +1,22 @@
+<module>
+    <enum name="EGameEntry">
+        <var name="FirstRecharge" value="1" comment="首充礼包入口"/>
+        <var name="EndlessGiftPack" value="2" comment="无尽礼包入口" />
+        <var name="LiveGiftPack" value="3" comment="体力礼包入口" />
+        <var name="ToolGiftPack" value="4" comment="工具礼包入口" />
+        <var name="PushGiftPack" value="5" comment="推送礼包入口" />
+        <var name="TripleGiftPack" value="6" comment="三合一礼包入口" />
+        <var name="Mail" value="7" comment="邮件入口" />
+        <var name="SignIn" value="10" comment="签到入口" />
+        <var name="BreakIceGift" value="15" comment="破冰礼包" />
+        <var name="RemoveAdGift" value="16" comment="去广告礼包" />
+    </enum>
+
+    <bean name="GameEntry">
+        <var name="EntryType" type="EGameEntry" comment="入口类型"/>
+        <var name="Priority" type="int" comment="优先级(升序)"/>
+        <var name="UniqueName" type="string" comment="唯一标识"/>
+    </bean>
+
+    <table name="TbGameEntry" value="GameEntry" index="EntryType" group="c" input="GameEntry.xlsx" />
+</module>

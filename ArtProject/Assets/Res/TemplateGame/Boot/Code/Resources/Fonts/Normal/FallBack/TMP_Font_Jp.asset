@@ -1,0 +1,298 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!28 &-5626019532342704214
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TMP_Font_Jp Atlas
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 4
+  m_Width: 1
+  m_Height: 1
+  m_CompleteImageSize: 1
+  m_MipsStripped: 0
+  m_TextureFormat: 1
+  m_MipCount: 1
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 0
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 0
+  m_PlatformBlob: 
+  image data: 1
+  _typelessdata: 00
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!21 &-4394761414439433706
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: TMP_Font_Jp Material
+  m_Shader: {fileID: 4800000, guid: 68e6db2ebdc24f95958faec2be5558d6, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Cube:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FaceTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: -5626019532342704214}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OutlineTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _Ambient: 0.5
+    - _Bevel: 0.5
+    - _BevelClamp: 0
+    - _BevelOffset: 0
+    - _BevelRoundness: 0
+    - _BevelWidth: 0
+    - _BumpFace: 0
+    - _BumpOutline: 0
+    - _ColorMask: 15
+    - _CullMode: 0
+    - _Diffuse: 0.5
+    - _FaceDilate: 0
+    - _FaceUVSpeedX: 0
+    - _FaceUVSpeedY: 0
+    - _GlowInner: 0.05
+    - _GlowOffset: 0
+    - _GlowOuter: 0.05
+    - _GlowPower: 0.75
+    - _GradientScale: 9
+    - _LightAngle: 3.1416
+    - _MaskSoftnessX: 0
+    - _MaskSoftnessY: 0
+    - _OutlineSoftness: 0
+    - _OutlineUVSpeedX: 0
+    - _OutlineUVSpeedY: 0
+    - _OutlineWidth: 0
+    - _PerspectiveFilter: 0.875
+    - _Reflectivity: 10
+    - _ScaleRatioA: 1
+    - _ScaleRatioB: 1
+    - _ScaleRatioC: 1
+    - _ScaleX: 1
+    - _ScaleY: 1
+    - _ShaderFlags: 0
+    - _Sharpness: 0
+    - _SpecularPower: 2
+    - _Stencil: 0
+    - _StencilComp: 8
+    - _StencilOp: 0
+    - _StencilReadMask: 255
+    - _StencilWriteMask: 255
+    - _TextureHeight: 2048
+    - _TextureWidth: 2048
+    - _UnderlayDilate: 0
+    - _UnderlayOffsetX: 0
+    - _UnderlayOffsetY: 0
+    - _UnderlaySoftness: 0
+    - _VertexOffsetX: 0
+    - _VertexOffsetY: 0
+    - _WeightBold: 0.75
+    - _WeightNormal: 0
+    m_Colors:
+    - _ClipRect: {r: -32767, g: -32767, b: 32767, a: 32767}
+    - _EnvMatrixRotation: {r: 0, g: 0, b: 0, a: 0}
+    - _FaceColor: {r: 1, g: 1, b: 1, a: 1}
+    - _GlowColor: {r: 0, g: 1, b: 0, a: 0.5}
+    - _MaskCoord: {r: 0, g: 0, b: 32767, a: 32767}
+    - _OutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReflectFaceColor: {r: 0, g: 0, b: 0, a: 1}
+    - _ReflectOutlineColor: {r: 0, g: 0, b: 0, a: 1}
+    - _SpecularColor: {r: 1, g: 1, b: 1, a: 1}
+    - _UnderlayColor: {r: 0, g: 0, b: 0, a: 0.5}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 71c1514a6bd24e1e882cebbe1904ce04, type: 3}
+  m_Name: TMP_Font_Jp
+  m_EditorClassIdentifier: 
+  m_Version: 1.1.0
+  m_FaceInfo:
+    m_FaceIndex: 0
+    m_FamilyName: ??B2???SC
+    m_StyleName: Black
+    m_PointSize: 38
+    m_Scale: 1
+    m_UnitsPerEM: 1000
+    m_LineHeight: 38
+    m_AscentLine: 33.44
+    m_CapLine: 29
+    m_MeanLine: 22
+    m_Baseline: 0
+    m_DescentLine: -4.56
+    m_SuperscriptOffset: 33.44
+    m_SuperscriptSize: 0.5
+    m_SubscriptOffset: -4.56
+    m_SubscriptSize: 0.5
+    m_UnderlineOffset: -3.8
+    m_UnderlineThickness: 1.9
+    m_StrikethroughOffset: 8.8
+    m_StrikethroughThickness: 1.9
+    m_TabWidth: 9
+  m_Material: {fileID: -4394761414439433706}
+  m_SourceFontFileGUID: 684f5c50d9f65834f929464e6faf7e0c
+  m_CreationSettings:
+    sourceFontFileName: 
+    sourceFontFileGUID: 684f5c50d9f65834f929464e6faf7e0c
+    faceIndex: 0
+    pointSizeSamplingMode: 0
+    pointSize: 38
+    padding: 8
+    paddingMode: 2
+    packingMode: 4
+    atlasWidth: 2048
+    atlasHeight: 2048
+    characterSetSelectionMode: 8
+    characterSequence: "H,a,p,y,M,e,r,g,o,m,,,\u30D7,\u30EC,\u30A4,\u518D,\u958B,O,K,\u3082,\u3069,\u308B,\u8AAD,\u3080,\u3059,\u3050,\u306B,\u8CFC,\u5165,\u30EA,\u30BF,\u30A2,\u30BC,\u30F3,\u30C8,\u3092,\u3051,\u96C6,\u3081,\u53D7,\u53D6,N,E,W,\u59CB,\u30B9,\u30AD,\u30C3,\u89B3,\u5F8C,\u3067,\u306F,\u3044,\u3048,\u7D42,\u4E86,\u7D9A,\u6B21,\u9032,\u5E30,\u56FD,\u3057,\u307E,\u9023,\u643A,\u63A5,\u9001,\u4F7F,\u3046,\u4ECA,\u306E,\u5FA9,\u5143,\u304F,\u4E00,\u5EA6,\u529B,\u30E3,\u30BB,\u30EB,\u4E8C,\u91CD,\u5831,\u916C,\u79C1,\u305F,\u3061,\u3088,\u306A,\u5BB6,\u8A66,\u884C,\u3066,\u8ACB,\u6C42,\u5168,\u4F53,\u8A70,\u66FF,\u30D9,\u98FE,\u308A,\u30B3,\u30AF,\u30B7,\u30E7,\u7121,\u6599,\u304A,\u3068,!,\u30C0,\u30A6,\u30ED,\u30FC,\u30C9,\u4E2D,\u2026,\u8FD1,\u65E5,\u516C,\u65B0,\u304C,\u6E96,\u5099,\u3055,\u308C,F,c,b,k,\u30D5,\u30A1,\u30DA,\u30B8,\u3063,\u3060,\u3002,\u3053,\u30B2,\u30E0,?,1,\uFF5E,4,\u3064,\u661F,5,\u6E80,\u676F,\u6BCE,\u5F97,\u30C6,\u30D3,\u5E83,\u544A,\u3079,\u7372,\u30B5,\u30BD,.,\u5B8C,\u6210,\u90E8,\u5C4B,\u304D,\u5931,\u6557,\u30D0,\u30CD,\u78BA,\u8A8D,\u305D,\u3089,\u307F,\u3054,\u8912,\u7F8E,\u898B,\u77E5,\u305B,\u3083,\u3078,\u8A00,\u8A9E,\u9078,\u629E,\u8A2D,\u5B9A,\u97F3,\u697D,\u554F,\u5408,\u308F,\u5E97,\u30E6,\u30B6,I,D,\uFF1A,{,0,},\u8FBC,\u30B0,\u6357,\u7BC0,\u7D04,\u30AB,\u540C,\u671F,A,l,\u30E1,\u904A,\u3073,\u65B9,\u4ED5,\u4E8B,\u30C7,\u88C5,\u89E3,\u9664,\u6311,\u6226,\u8CB7,\u6700,\u4EBA,\u6C17,\u3042,\u30AA,\u521D,\u5FC3,\u8005,\u7518,\u30A8,\u30AC,\u30CA,\u8C6A,\u83EF,\u30DE,\u524A,\u30D1,\u30B1,\u30D8,\u95A2,\u6570,\u3093,\u30C1,\u6B69,\u7DAD,\u6301,\u304B,\u30E9,\u4E0A,\u56DE,\u5E78,\u529F,\u5145,\u96FB,\u6B63,\u5E38,\u62D8,\u675F,\u8A31,\u53EF,\u4E0E,\u72B6,\u6CC1,C,n,t,\u30DD,\u5229,\u7528,\u898F,\u3001,\u610F,\u5FC5,\u8981,\u7570,\u6CE8,\u6DF1,\u4FDD,\u30A3,\u80FD,\u66F4,\u4E0D,\u5B89,\u30EF,\u691C,\u8A0E,\u3084,\u76F4,\u652F,\u6255,\u8CEA,\u6709,\u52B9,\u8D77,\u52D5,\u8A3C,z,\u8A55,\u4FA1,\u5C11,\u6642,\u9593,\u307B,\u5927,\u52A9,\u7D50,\u69CB,\u601D,\u51FA,S,v,\u88FD,\u54C1,G,\u51E6,\u7406,\u5B58,\u5728,\u7591,\u5F15,\u62D2,\u5426,\u8907,\u672A,\u9806,\u5E8F,\u6587,P,i,T,u,s,\u614B,\u8FF7,\u60D1,\u5225,\u4ED6,\u751F,\u9589,\u3058,\u300C,\u300D,\u30C4,\u5E73,\u548C,\u30BA,\u96E3,\u8AB0,\u90B8,\u5B85,\u74A7,\u89AA,\u611B,\u30AE,\u82B1,\u54B2,\u305C,\u3072,\u6765,\u597D,-,\u65E7,\u53CB,\u8A08,\u5230,\u7740,\u6B53,\u8FCE,\u4FE1,\u983C,\u7D4C,\u9A13,\u30DC,\u767A,\u8868,\u80F8,\u8CDE,\u30E5,\u30A7,\u6CD5,\u8CA9,\u58F2,\u30D4,\u623B,\u7AE0,\uFF05,\u624B,\u541B,\u81EA,\u5206,\u5185,\uFF08,\uFF09,\u5024,\u307C,\u5C0F,\u9262,\u690D,\u9EC4,\u8272,\u9774,\u7D2B,\u6C34,\u5DEE,\u4E09,\u8F2A,\u8ECA,\u767D,\u8776,\u67AF,\u8449,\u5922,\u30B4,\u76BF,\u56DB,\u30CF,\u578B,\u30D6,\u5C64,\u30E4,\u30D2,\u7D19,\u30A9,\u6A21,\u69D8,\u82BD,\u7A2E,\u5B50,\u82D7,\u6728,\u7DD1,\u7269,\u5F6B,\u523B,\u6708,\u677E,\u732B,\u72AC,\u8DF3,\u306D,\u99AC,\u30CB,\u738B,\u51A0,\u3076,\u8C61,\u4E73,\u68D2,\u4F5C,\u696D,\u53F0,\u9752,\u30DF,\u89D2,\u5207,\u4E32,\u77F3,\u68DA,\u5EAD,\u9CE5,\u5674,\u9676,\u5668,\u6C38,\u6CC9,\u7070,\u9B5A,\u8EAB,\u91D1,\u6A5F,\u68B0,\u5F0F,\u914D,\u9054,\u30E2,\u5B9D,\u6307,\u6DF7,\u671D,\u98DF,\u5730,\u30CE,\u500B,\u9175,\u629C,/,\u713C,\u9178,\u7D20,\u6D77,\u63A2,\u5075,\u5E3D,\u7834,\u7247,X,\u7802,(,3,),6,2,\u9285,\u9280,\u93E1,\u9650,\u5272,\u7D44,\u7ACB,\u73CD,\u6750,\u8D64,\u901A,\u5EFA,\u7BB1,\u57FA,\u672C,\u8CC7,\u6E90,\u4F9B,\u7D66,\u9AD8,\u7D1A,\u7B49,\u75B2,\u7720,\u98F2,\u3087,\u5C4A,\u8FFD,\u52A0,\u8ABF,\u63D0,\u8A3A,\u65AD,\u62BC,\u3056,\u8AB2,\u984C,\u660E,\u5F85,\u77ED,\u7E2E,\u8CAA,\u6B32,\u671B,\u53CE,\u591A,\u6025,\u53E4,\u30F4,\u61F8,\u547D,\u50CD,\u3070,\u51B7,\u5374,\u91CF,\u683C,\u7523,\u805E,\u6674,+,\u62DB,\u76EE,7,\u5EAB,\u5341,\u5968,\u52B1,V,\u8A73,\u7D30,\u60C5,\u89A7,L,U,R,\u5897,\u524D,\u7279,\u5178,\u6E08,\u512A,\u79C0,\u4EFB,\u52D9,\u822A,\u5192,\u967A,\u7A7A,\u98DB,\u5834,\u79CB,\u9811,\u5F35,\u5BA2,\u8CA8,\u6D88,\u8CBB,<,=,#,B,>,%,f,\u6E1B,\u9858,\u9802,\u6234,\u5F79,\u72C2,\u6F6E,\u9320,\u9020,x,\u9396,\u8FC5,\u901F,9,d,\u4E57,\u3052,\u9B54,\u30DB,\u8CAF,\u57CB,\u7D22,\u8D05,\u6CA2,\u4F1D,\u8AAC,\u4F4D,\u6027,\u5E2F,\u8A71,\u3071,\u6383,\u826F,\u8B66,\u8B70,\u5049,\u53C2,\u771F,\u5B9F,\u6B8B,\u5FF5,\u4EF6,\u76F8,\u767B,\u5F62,\u793A,[,],\u4EE5,\u4E0B,\u5DE6,\u4F59,\u8DB3,\u542B,\u3005,\u7167,\u79FB,\u4EE3,8,\u5404,\u9003,\u63CF,\u753B,\u5009,\u9332,\u73FE,\u614E,\u64CD,\u5F53,\u5B57,\u6CE1,\u64A4,\u7A81,\u822C,\u7684,\u666E,\u904D,\u7A4D,\u6975,\u7A32,\u59BB,',\u305A,\u79E9,\u7531,:,\u5BB9,\u4E3B,h,\u79D2,\u90F5,\u4FBF,\u8D08,\u8336,\u5148,\u4F55,\u4E88,\u540D,\uFF03,\u4F4E,\u6D3B,\u9818,\u66F8,\u7F72,\u65E2,\u8B58,\u5411,\u4E5E,\u4F75,\u5E45,\u6607,\u756A,\u5236,\u5354,\u6539,\u5584,\u904B,\u55B6,\u611F,\u8B1D,\u4ED8,\u56F3,\u8358,\u60F3,\u50CF,\u307D,\u878D,\uFF01,\u888B,\u4EA4,\u63DB,\u4FEE,\u301C,w,\u8208,\u5473,\u7C21,\u5358,\u304E,\u7FD2,\uFF1F,\u885B,\u7D71,\u9053,\u5177,\u8C4A,\u5BCC,\u975E,\u5FD8,\u7F6E,\u8CB4,\u58CA,\u7D99,\u88DC,\u679C,\u5CF6,\u6676,\u7D1B,\u8033,\u6CBB,\u7642,\u75C5,\u9042,\u5C02,\u4F1A,\u5B09,\u74F6,\u5E8A,\u6905,\u5098,\u7159,\u6839,\u58C1,\u5857,\u7A93,\u8217,\u5DE5,\u8EE2,\u706F,\u8349,\u539F,\u5909,\u5217,\u8F38,\u5316,\u7CA7,\u200B,\u5E1D,\u6696,\u7089,\u6170,\u5E03,\u7BC4,\u56F2,\u968E,\u623F,\u6BB5,\u706B,\u5BDD,\u5BA4,\u88CF,\u6EDD,\u6E56,\u7554,\u6577,\u5C45,\u8535,\u9E7F,\u8FBA,\u5929,\u4E95,\u6B62,\uFFE5,\u3077,\u30CC,\u91CE,\u7363,\u8F1D,\u897F,\u66AE,\u51AC,\u98A8,\u8239,\u6625,\u6163,\u70B9,\u2161,\u5915,\u68EE,\u5FDC,\u6BCD,\u8FB2,\u5E2B,\u65C5,\u9632,\u58EB,\u6551,\u6559,\u80B2,\u6240,\u7236,\u711A,\u91E3,\u591C,\u30E8,\u5E02,\u9244,\u5C71,\u8108,\u5CB8,\u7DDA,\u6CBF,\u30FB,\u57CE,\u8DD1,\u7B2C,\u5E74,\u7AF6,\u6280,\u65E9,\u4E89,\u6C7A,\u9673,\u52DD,\u5C01,\u8FD4,\u8CA0,\u3041,\u5BFE,\u6A19,\u76E3,\u8996,\u5C04,\u7A76,\u6F14,\u53EC,\u559A,\u7D39,\u4ECB,\u547C,\u6355,\u6756,\u8089,\u52AA,\u308D,\u653B,\u7565,~,\u679A,\u7FCC,\u653E,\u83AB,\u8D8A,\u96A0,\u8D85,\u9805,\u8A18,\u5F7C,\u76D7,\u534A,\u81D3,\u901D,\u846C,\u5100,\uFF13,\u5F01,\u8B77,\u907A,\u682A,\u5E0C,\u8584,\u552F,\u6A29,\u5EC3,\u5AE1,\u7537,\u4F9D,\u5A5A,\u843D,\u4E45,\u305E,\u6D3E,\u9063,\u4E08,\u592B,\u9762,\u8003,\u88D5,\u99C4,\u7BC9,\u793E,\u7BA1,\u508D,\u4EA1,\u5F8B,\u9867,\u8CAC,\u7136,\u90FD,\u57F7,\u6838,\u8B72,\u6E21,\u5973,\u5916,\u6575,\u78E8,\u4E16,\u9055,\u4FC2,\u8CA1,\u5265,\u596A,\u6574,\u7FA9,\u59B9,\u604B,\u50B7,\u985E,\u5BB3,\u88AB,\u61C7,\u5BDF,\u4F3C,\u9803,\u300E,\u300F,\u7686,\u5E2D,\u80C6,\u5287,\u904E,\u627F,\u71B1,\u3065,\u6C0F,\u9577,\u65CF,\u5F37,\u6069,\u5642,\u4F01,\u8857,\u5C0A,\u656C,\u5FB4,\u8AA0,\u7DD2,\u5B66,\u7533,\u8A33,\u5C0B,\u5FEB,\u96C7,\u8077,\u9A19,\u60E8,\u5FD9,\u6271,\u92ED,\u6F5C,\u8010,\u60AA,\u62E0,\u5C40,\u5224,\u8B90,\u8CBC,\u72A0,\u7272,\u76CA,\u8A17,\u79D8,\u5BC6,\u52C9,\u984D,\u62B1,\u82B8,\u8853,\u53E3,\u3086,\u596E,\u5E95,\u95D8,\u6075,\u9759,\u5F31,\u6CE3,\u5F71,\u8E8A,\u8E87,\u53F7,\u9B45,\u606F,\u6328,\u62F6,\u8105,\u8FEB,\u80CC,\u66B4,\u9732,\u72AF,\u7F6A,\u754C,\u511F,\u5F1F,\u7D61,\u6DF9,\u969B,\u8AC7,\u899A,\u5A18,\u5BC2,\u53BB,\u58F0,\u53EB,\u9ED2,\u5E55,\u6545,\u602A,\u63A8,\u6E2C,\u5074,\u90CE,\u6628,\u53F1,\u60B2,\u6B73,\u54C0,\u6D99,\u3075,\u3074,\u6614,\u5632,\u7B11,\u9031,\u6F0F,\u8A98,\u67FB,\u63C3,\u82E6,\u5C65,\u865A,\u6804,\u6211,\u6162,\u616E,\u52D8,\u96E8,\u964D,\u53B3,\u7B97,\u5805,\u6094,\u5370,\u5FA1,\u50B5,\u7DE0,\u5727,\u6697,\u5F90,\u97FF,\u5197,\u8A6B,\u5BDB,\u82E5,\u793C,\u6012,\u5C06,\u4E71,\u50B2,\u6016,\u77AC,\u611A,\u68C4,\u5ACC,\u523A,\u80A2,\u5B88,\u9045,\u5199,\u8C46,\u6FC3,\u7948,\u9999,\u4F4F,\u6821,\u4F11,\u6687,\u8A87,\u670D,\u82F1,\u672B,\u5305,\u6563,\u8102,\u5065,\u5EB7,\u5F3E,\u6B4C,\u9060,\u61D0,\u7559,\u7DBA,\u9E97,\u983B,\u7E41,\u5468,\u6295,\u7A3F,\u559C,\u7119,\u714E,\u6065,\",\u6253,\u7A3C,\u7AE5,\u8B21,\u6D41,\u6279,\u5348,\u96E2,\u90F7,\u540A,\u795E,\u5149,\u666F,\u9580,\u7D14,\u53CD,\u6620,\u9069,\u9000,\u5C48,\u6148,\u4EF2,\u8AA4,\u5171,\u63FA,\u7B54,\u5FE0,\u6D1E,\u5AC9,\u59AC,\u624D,\u98FD,\u9A5A,\u72FC,\u72FD,\u5247,\u6B20,\u8A2A,\u4EF0,\u52C7,\u533B,\u75C7,\u5FCD,\u9F62,\u96D1,\u8A8C,\u9685,\u6B74,\u53F2,\u7530,\u820E,\u9B42,\u9EA6,\u7551,\u6A39,\u5712,\u6CCA,\u8EFD,\u8179,\u75DB,\u5B64,\u72EC,\u6050,\u59C9,\u7D75,\u5618,\u8DF5,\u6848,\u5C5E,\u52E7,\u96F0,\u77DB,\u76FE,\u7D0D,\u8AD6,\u5317,\u6B27,\u7C8B,\u50BE,\u74B0,\u5883,\u8A63,\u8F29,\u81F4,\u7763,\u7387,\u4F8B,\u6212,\u80AF,\u8F9E,\u63EE,\u7E3E,\u79F0,\u8CDB,\u5F93,\u5352,\u8CAB,\u89E6,\u7B56,\u6761,\u9014,\u6E0B,\u6EDE,\u4EEE,\u4FB5,\u658E,\u639B,\u673A,\u504F,\u8FF0,\u7E70,\u8CE2,\u5C31,\u64AE,\u502B,\u7AEF,\u920D,\u4EE4,\u8AE6,\u63A1,\u5C3D,\u62DD,\u5C55,\u5FD7,\u56F0,\u8DDD,\u9BAE,\u9ED9,\u632F,\u821E,\u67B7,\u618E,\u6790,\u6B7B,\u61B6,\u501F,\u6669,\u306C,\u5EA7,\u9662,\u758E,\u6C88,\u640D,\u6BD4,\u7814,\u50DA,\u6E29,\u500D,\u5A01,\u63A7,\u598A,\u5A20,\u63F4,\u9665,\u6EA2,\u716E,\u968F,\u6613,\u5A66,\u52B4,\u505C,\u5951,\u7B46,\u6E6F,\u9727,\u7FFC,\u57DF,\u592A,\u967D,\u8CD1,\u58C7,\u5FAE,\u4E38,\u7B52,\u8DE1,\u67C4,\u7DE8,\u7CF8,\u6BDB,\u7389,\u8987,\u71C3,\u6CE2,\uFF06,\u52DF,\u5451,\u8A34,\u8A1F,\u5076,\u5B22,\u8840,\u5302,\u55C5,\u6CF3,\u6FFE,\u6ED1,\u66C7,\u5263,\u9854,\u96A3,\u4F3A,\u539A,\u723D,\u54E1,\u9375,\u53CC,\u885D,\u7CFB,\u4E21,\u7E54,\u99B4,\u67D3,\u5947,\u5999,\u4F34,\u53CA,\u59FF,\u57A3,\u9084,\u30F6,\u6C5F,\u571F,\u6E7E,\u30BE,\u59A5,\u56FA,\u535A,\u9928,\u9006,\u50AC,\u5275,\u6C8C,\u62B5,\u6297,\u2014,\u5DFB,\u76F2,\u53F3,\u8155,\u9A0E,\u8F9B,\u7701,\u7E4A,\u7D76,\u66A2,\u982D,\u7FFB,\u88C2,\u2015,\u61A7,\u5504,\u3085,\u654F,\u7652,\u6D45,\u52E2,\u5965,\u6398,\u74E6,\u792B,\u7D0B,\u8ECD,\u8056,\u96C4,\u58F7,\u934B,\u5186,\u7DCB,\u8B0E,\u7B94,\u9AA8,\u7D68,\u6BEF,\u76E4,\u5012,\u7FBD,\u895F,\u99D2,\u969C,\u796Dabcdefghijklmnopqrstuvwxyz1234567890-ABCDEFGHIJKLMNOPQRSTUVWXYZ!#@#$%^&*()[];',../\\{}:<>?_"
+    referencedFontAssetGUID: 7bd60be05191fd44593e0f4ff99ef1d2
+    referencedTextAssetGUID: 96f2bc6804d19974bb710439f46ccbb1
+    fontStyle: 0
+    fontStyleModifier: 0
+    renderMode: 4165
+    includeFontFeatures: 0
+  m_SourceFontFile: {fileID: 12800000, guid: 684f5c50d9f65834f929464e6faf7e0c, type: 3}
+  m_SourceFontFilePath: 
+  m_AtlasPopulationMode: 1
+  InternalDynamicOS: 0
+  m_GlyphTable: []
+  m_CharacterTable: []
+  m_AtlasTextures:
+  - {fileID: -5626019532342704214}
+  m_AtlasTextureIndex: 0
+  m_IsMultiAtlasTexturesEnabled: 1
+  m_GetFontFeatures: 1
+  m_ClearDynamicDataOnBuild: 1
+  m_AtlasWidth: 2048
+  m_AtlasHeight: 2048
+  m_AtlasPadding: 8
+  m_AtlasRenderMode: 4165
+  m_UsedGlyphRects: []
+  m_FreeGlyphRects:
+  - m_X: 0
+    m_Y: 0
+    m_Width: 2047
+    m_Height: 2047
+  m_FontFeatureTable:
+    m_MultipleSubstitutionRecords: []
+    m_LigatureSubstitutionRecords: []
+    m_GlyphPairAdjustmentRecords: []
+    m_MarkToBaseAdjustmentRecords: []
+    m_MarkToMarkAdjustmentRecords: []
+  m_ShouldReimportFontFeatures: 0
+  m_FallbackFontAssetTable: []
+  m_FontWeightTable:
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  - regularTypeface: {fileID: 0}
+    italicTypeface: {fileID: 0}
+  fontWeights: []
+  normalStyle: 0
+  normalSpacingOffset: 0
+  boldStyle: 0.75
+  boldSpacing: 7
+  italicStyle: 35
+  tabSize: 10
+  m_fontInfo:
+    Name: 
+    PointSize: 0
+    Scale: 0
+    CharacterCount: 0
+    LineHeight: 0
+    Baseline: 0
+    Ascender: 0
+    CapHeight: 0
+    Descender: 0
+    CenterLine: 0
+    SuperscriptOffset: 0
+    SubscriptOffset: 0
+    SubSize: 0
+    Underline: 0
+    UnderlineThickness: 0
+    strikethrough: 0
+    strikethroughThickness: 0
+    TabWidth: 0
+    Padding: 0
+    AtlasWidth: 0
+    AtlasHeight: 0
+  m_glyphInfoList: []
+  m_KerningTable:
+    kerningPairs: []
+  fallbackFontAssets: []
+  atlas: {fileID: 0}

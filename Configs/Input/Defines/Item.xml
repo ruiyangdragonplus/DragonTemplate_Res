@@ -1,0 +1,143 @@
+<module>
+
+    <enum name="Quality" comment="品质">
+        <var name="One" value="1" alias="普通" comment="普通"/>
+        <var name="Two" alias="优秀" comment="优秀"/>
+        <var name="Three" alias="精良" comment="精良"/>
+        <var name="Four" alias="稀有" comment="稀有"/>
+        <var name="Five" alias="卓越" comment="卓越"/>
+        <var name="Six" alias="史诗" comment="史诗"/>
+        <var name="Seven" alias="传奇" comment="传奇"/>
+        <var name="Eight" alias="不朽" comment="不朽"/>
+        <var name="Nine" alias="超越" comment="超越"/>
+        <var name="Ten" alias="鎏金" comment="鎏金"/>
+        <var name="Eleven" alias="红色" comment="红色"/>
+    </enum>
+
+    <enum name="ItemType" comment="道具类型">
+        <var name="Common" value="0" alias="通用" comment="通用"/>
+        <var name="Currency" value="1" alias="货币" comment="货币"/>
+        <var name="Infinite" value="2" alias="时限道具" comment="时限道具"/>
+        <var name="Portrait" value="3" alias="头像" comment="头像"/>
+        <var name="PortraitFrame" value="4" alias="头像框" comment="头像框"/>
+    </enum>
+
+    <enum name="EFlyPosition" group="c" comment="道具飞行归位位置">
+        <var name="None" value="0" alias="无" comment="无"/>
+        <var name="Live" alias="体力栏" comment="体力栏"/>
+        <var name="Coin" alias="金币栏" comment="金币栏"/>
+        <var name="Diamond" alias="钻石栏" comment="钻石栏"/>
+        <var name="Shop" alias="商城" comment="商城"/>
+        <var name="Exp" value="6" alias="经验" comment="经验"/>
+        <var name="Prop" alias="道具" comment="道具"/>
+        <var name="Head" alias="头像" comment="头像"/>
+    </enum>
+
+    <bean name="ItemBase">
+        <var name="id" type="int" comment="唯一标识"/>
+        <var name="name" type="int#ref=Tbi18n" group="c" comment="名称"/>
+        <var name="desc" type="int#ref=Tbi18n?" group="c" comment="描述"/>
+        <var name="icon" type="string" comment="道具icon" group="c"/>
+        <var name="quality" type="Quality" comment="道具品质"/>
+        <var name="flyTo" type="EFlyPosition" group="c" comment="图标飞行归位位置"/>
+
+    </bean>
+
+    <bean name="Item"  parent="ItemBase">
+        <var name="itemType" type="ItemType" group="c" comment="道具子类型"/>
+        <var name="maxStack" type="int" group="c" comment="持有上限"/>
+        <var name="funcString" type="string" group="c" comment="执行函数"/>
+        <var name="initialCount" type="int" comment="初始值"/>
+    </bean>
+
+    <enum name="PropType" comment="道具类型">
+        <var name="Magic" value="1" alias="魔法棒" comment="魔法棒"/>
+        <var name="Broom" alias="扫帚" comment="扫帚"/>    
+        <var name="Magnet" alias="磁铁" comment="磁铁"/>
+    </enum>
+
+    <bean name="PropItem"  parent="ItemBase" comment="道具">
+        <var name="UnlockLevel" type="int" group="c" comment="解锁关卡"/>
+        <var name="PropType" type="PropType" group="c" comment="道具类型"/>
+        <var name="BigIcon" type="string" group="c" comment="大图标"/>
+    </bean>
+
+    <bean name="PrivilegeItem"  parent="ItemBase" comment="特权">
+        <var name="privilegeType" type="PrivilegeType" comment="特权类型"/>
+    </bean>
+
+    <enum name="PrivilegeType" comment="特权类型">
+        <var name="UnlimitPrompt" value="1" alias="无限提示" comment="局内无限提示道具"/>
+        <var name="RemoveAD" alias="去广告" comment="去除所有广告"/>
+        <var name="UnlockPicture" alias="解锁图片" comment="解锁所有图库中的图片"/>
+        <var name="BuyAtlas7Off" alias="图集7折" comment="购买图集7折"/>
+        <var name="LevelPass3Rate" alias="通关3倍奖励" comment="通关3倍奖励"/>
+    </enum>
+
+    <bean name="RewardBoxItem" parent="ItemBase">
+        <var name="iconIndex" type="int" comment="宝箱图标索引"/>
+        <var name="itemList" type="(list#sep=|),IRewardItem" comment="奖励物品列表"/>
+        <var name="randomList" type="(list#sep=|),WeightItemList" comment="随机奖励列表"/>
+    </bean>
+
+    <bean name="IRewardItem" sep=",">
+        <var name="id" type="int#ref=TbItemBase" comment="道具id"/>
+
+        <bean name="RewardItem">
+            <var name="count" type="int" comment="数量"/>
+        </bean>
+
+        <bean name="RangeItem">
+            <var name="countRange" type="IntRange#sep=:" comment="数量范围"/>
+        </bean>
+
+        <bean name="RandomItem">
+            <var name="count" type="int" comment="数量"/>
+            <var name="random" type="int" comment="概率"/>
+        </bean>
+    </bean>
+
+    <bean name="RewardList">
+        <var name="items" type="(list#sep=|), (RewardItem#sep=,)"/>
+    </bean>
+
+    <bean name="WeightItemList">
+        <var name="itemList" type="(list#sep=;), (WeightItem#sep=,)"/>
+    </bean>
+    <bean name="WeightItem" sep=",">
+        <var name="id" type="int#ref=TbItemBase" comment="道具id"/>
+        <var name="count" type="int" comment="数量"/>
+        <var name="weight" type="int" comment="权重"/>
+    </bean>
+    <bean name="CostItem" sep=",">
+        <var name="id" type="int#ref=TbItemBase" comment="道具id"/>
+        <var name="count" type="int" comment="数量"/>
+    </bean>
+    <enum name="HeadFrameUnlockType" comment="头像和头像框解锁条件">
+        <var name="Default" value="0" alias="默认解锁" comment="默认解锁"/>
+        <var name="Level" value="1" alias="关卡解锁" comment="关卡解锁"/>
+        <var name="ClaimItem" value="2" alias="投放道具解锁" comment="投放道具解锁"/>
+    </enum>
+
+    <enum name="HeadFrameType" comment="头像和头像框类型">
+        <var name="Head" value="0" alias="头像" comment="头像"/>
+        <var name="Frame" value="1" alias="头像框" comment="头像框"/>
+    </enum>
+
+    <bean name = "HeadFrameItem" parent="ItemBase" >
+        <var name="HeadFrameUnlockType" type="HeadFrameUnlockType" group="c" comment="解锁类型"/>
+        <var name="UnlockArg" type="int" group="c" comment="解锁参数"/>
+        <var name="HeadFrameType" type="HeadFrameType" group="c" comment="类型"/>
+        <var name="Sort" type="int" group="c" comment="排序，正序"/>
+        <var name="Vfx" type="string" group="c" comment="特效资源"/>
+    </bean>
+
+    <refgroup name="TbItemBase" ref="TbItem,TbRewardBoxItem,TbPrivilege,TbProp" />
+
+    <table name="TbItemGlobal" value="ItemGlobal" mode="one" readSchemaFromFile="true" input="Item/Global.xlsx"/> 全局配置道具表
+    <table name="TbItem" value="Item" input="Item@Item/Item.xlsx"/> 道具表
+    <table name="TbProp" value="PropItem" group="c" input="Prop@Item/Item.xlsx"/> 关卡道具表
+    <table name="TbRewardBoxItem" value="RewardBoxItem" input="RewardBox@Item/Item.xlsx"/> 奖励宝箱表
+    <table name="TbPrivilege" value="PrivilegeItem" input="Privilege@Item/Item.xlsx"/> 奖励宝箱表
+    <table name="TbHeadFrameItem" value="HeadFrameItem" group="c" input="HeadFrameItem@Item/HeadFrameItem.xlsx"/> 头像和头像框表
+</module>

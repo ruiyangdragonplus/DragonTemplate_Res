@@ -1,0 +1,3 @@
+<module>
+    <table name="TbGuideStep" group="c" index="Key" value="GuideStep" readSchemaFromFile="true"  input="GuideStep@Guide/Guide.xlsx"/>
+</module>

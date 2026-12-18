@@ -1,0 +1,714 @@
+[
+  {
+    "id": 1,
+    "text": "TemplateGame"
+  },
+  {
+    "id": 2,
+    "text": "Level {0}"
+  },
+  {
+    "id": 3,
+    "text": "Weiter"
+  },
+  {
+    "id": 4,
+    "text": "OK"
+  },
+  {
+    "id": 5,
+    "text": "Zurück"
+  },
+  {
+    "id": 6,
+    "text": "Öffnen"
+  },
+  {
+    "id": 7,
+    "text": "Schließen"
+  },
+  {
+    "id": 8,
+    "text": "Abholen"
+  },
+  {
+    "id": 9,
+    "text": "Behauptet"
+  },
+  {
+    "id": 10,
+    "text": "Neu"
+  },
+  {
+    "id": 11,
+    "text": "Tippen Sie, um fortzufahren"
+  },
+  {
+    "id": 12,
+    "text": "Tippen Sie auf den Anspruch"
+  },
+  {
+    "id": 13,
+    "text": "Aktualisieren"
+  },
+  {
+    "id": 14,
+    "text": "Ja"
+  },
+  {
+    "id": 15,
+    "text": "Nein"
+  },
+  {
+    "id": 16,
+    "text": "Gratis"
+  },
+  {
+    "id": 17,
+    "text": "Weiter"
+  },
+  {
+    "id": 18,
+    "text": "Öffnen"
+  },
+  {
+    "id": 19,
+    "text": "Nochmal"
+  },
+  {
+    "id": 20,
+    "text": "Besorgen"
+  },
+  {
+    "id": 21,
+    "text": "Einstellungen"
+  },
+  {
+    "id": 22,
+    "text": "Soundeffekte"
+  },
+  {
+    "id": 23,
+    "text": "Vibration"
+  },
+  {
+    "id": 24,
+    "text": "Musik"
+  },
+  {
+    "id": 25,
+    "text": "Sprache"
+  },
+  {
+    "id": 26,
+    "text": "Konto abmelden"
+  },
+  {
+    "id": 27,
+    "text": "Abmeldebestätigung"
+  },
+  {
+    "id": 28,
+    "text": "Wenn Sie Ihr Konto löschen, verlieren Sie alle Daten (inkl. Level-Fortschritt) und können das Spiel auf diesem Gerät nicht fortsetzen. Bitte vorsichtig sein. Sind Sie sicher, dass Sie Ihr Konto löschen möchten?"
+  },
+  {
+    "id": 29,
+    "text": "Nach dem Löschen verlieren Sie endgültig alle Spieldaten (inkl. Level-Fortschritt) und können sie nicht wiederherstellen. Bitte geben Sie unten die Zahl {0} ein und tippen Sie auf Bestätigen."
+  },
+  {
+    "id": 30,
+    "text": "Klicken, um einzugeben..."
+  },
+  {
+    "id": 31,
+    "text": "Datenschutzerklärung"
+  },
+  {
+    "id": 32,
+    "text": "Nutzungsbedingungen"
+  },
+  {
+    "id": 33,
+    "text": "UID: {0}"
+  },
+  {
+    "id": 34,
+    "text": "Version: {0}"
+  },
+  {
+    "id": 35,
+    "text": "Pause"
+  },
+  {
+    "id": 36,
+    "text": "Neues Item freischalten"
+  },
+  {
+    "id": 37,
+    "text": "Zauberstab"
+  },
+  {
+    "id": 38,
+    "text": "Einen Bereich sofort abschließen"
+  },
+  {
+    "id": 39,
+    "text": "Zauberbesen"
+  },
+  {
+    "id": 40,
+    "text": "Die Gegenstände auf dem Regal vervollständigen"
+  },
+  {
+    "id": 41,
+    "text": "Universalmagnet"
+  },
+  {
+    "id": 42,
+    "text": "Gegenstände zufällig vervollständigen"
+  },
+  {
+    "id": 43,
+    "text": "Anzeigen laden ..."
+  },
+  {
+    "id": 44,
+    "text": "Dieses Item wird auf Level {0} freigeschaltet"
+  },
+  {
+    "id": 45,
+    "text": "Dieser Bereich ist abgeschlossen"
+  },
+  {
+    "id": 46,
+    "text": "Keine Gegenstände zum Aufräumen"
+  },
+  {
+    "id": 47,
+    "text": "Verbindung zum Server fehlgeschlagen. Bitte überprüfe deine Internetverbindung\nund versuche es noch mal."
+  },
+  {
+    "id": 48,
+    "text": "Notiz"
+  },
+  {
+    "id": 49,
+    "text": "Fortschrittsauswahl"
+  },
+  {
+    "id": 50,
+    "text": "Welchen Fortschritt möchten Sie behalten?"
+  },
+  {
+    "id": 51,
+    "text": "Auf der Wolke"
+  },
+  {
+    "id": 52,
+    "text": "Auf dem Gerät"
+  },
+  {
+    "id": 53,
+    "text": "Server"
+  },
+  {
+    "id": 54,
+    "text": "Ihr Gerät"
+  },
+  {
+    "id": 55,
+    "text": "Wir haben dein Spielprofil wiederhergestellt. Viel Spaß beim Weiterspielen!"
+  },
+  {
+    "id": 95,
+    "text": "Ich akzeptiere die Datenschutzvereinbarung."
+  },
+  {
+    "id": 56,
+    "text": "Um weiter zu spielen, müssen Sie bestätigen, dass Sie unserer Datenschutzrichtlinie zustimmen."
+  },
+  {
+    "id": 96,
+    "text": "Ich stimme zu"
+  },
+  {
+    "id": 57,
+    "text": "Sie haben das Spiel auf einem anderen Gerät geöffnet. Um auf dem anderen Gerät zu spielen, schließen Sie dieses Spiel bitte. Um hier weiter zu spielen, tippen Sie einfach auf OK und dieses Spiel wird neu starten."
+  },
+  {
+    "id": 58,
+    "text": "Spielen"
+  },
+  {
+    "id": 59,
+    "text": "Glückwunsch!"
+  },
+  {
+    "id": 60,
+    "text": "Level"
+  },
+  {
+    "id": 61,
+    "text": "Bald verfügbar"
+  },
+  {
+    "id": 62,
+    "text": "Level {0} abschließen"
+  },
+  {
+    "id": 63,
+    "text": "Startseite"
+  },
+  {
+    "id": 64,
+    "text": "Kontaktiere uns"
+  },
+  {
+    "id": 65,
+    "text": "Email:"
+  },
+  {
+    "id": 66,
+    "text": "Senden"
+  },
+  {
+    "id": 67,
+    "text": "Text eingeben"
+  },
+  {
+    "id": 68,
+    "text": "Geben Sie hier Ihre E -Mail -Adresse ein"
+  },
+  {
+    "id": 69,
+    "text": "Geben Sie hier Ihre Fragen ein"
+  },
+  {
+    "id": 70,
+    "text": "Bitte geben Sie eine gültige E-Mail-Adresse ein"
+  },
+  {
+    "id": 71,
+    "text": "Entfernen Sie das Anzeigenpaket"
+  },
+  {
+    "id": 72,
+    "text": "Anzeigen entfernen"
+  },
+  {
+    "id": 73,
+    "text": "Belohnung erhalten"
+  },
+  {
+    "id": 74,
+    "text": "Belohnung nachträglich"
+  },
+  {
+    "id": 75,
+    "text": "Verbindung zum Shop fehlgeschlagen! Bitte versuchen Sie es später erneut."
+  },
+  {
+    "id": 76,
+    "text": "Bitte wähle den zu platzierenden Gegenstand"
+  },
+  {
+    "id": 77,
+    "text": "Schritte: {0}"
+  },
+  {
+    "id": 78,
+    "text": "Level {0}"
+  },
+  {
+    "id": 79,
+    "text": "Lieferungen"
+  },
+  {
+    "id": 80,
+    "text": "Zusätzliche Schritte hinzufügen"
+  },
+  {
+    "id": 81,
+    "text": "Klicken Sie hier, um ein Grundstück zu zerstören."
+  },
+  {
+    "id": 82,
+    "text": "Zerstöre das von dir ausgewählte Stück."
+  },
+  {
+    "id": 83,
+    "text": "Platziere es auf der Fliese und zerstöre dann die umliegenden Teile."
+  },
+  {
+    "id": 84,
+    "text": "Gegenstände wurden freigeschaltet"
+  },
+  {
+    "id": 85,
+    "text": "Zusätzliche Schritte hinzufügen"
+  },
+  {
+    "id": 86,
+    "text": "Klicken Sie hier, um ein Grundstück zu zerstören."
+  },
+  {
+    "id": 87,
+    "text": "Zerstöre das von dir ausgewählte Stück."
+  },
+  {
+    "id": 88,
+    "text": "Platziere es auf der Fliese und zerstöre dann die umliegenden Teile."
+  },
+  {
+    "id": 90,
+    "text": "Schwer"
+  },
+  {
+    "id": 91,
+    "text": "Extrem schwer"
+  },
+  {
+    "id": 113,
+    "text": "Medium"
+  },
+  {
+    "id": 92,
+    "text": "Verlust von Menschenleben"
+  },
+  {
+    "id": 93,
+    "text": "Beenden bestätigen?"
+  },
+  {
+    "id": 94,
+    "text": "Zurück zur Startseite"
+  },
+  {
+    "id": 97,
+    "text": "Max"
+  },
+  {
+    "id": 98,
+    "text": "Leben wieder auffüllen"
+  },
+  {
+    "id": 99,
+    "text": "Verbleibende Zeit, die für die Genesung benötigt wird"
+  },
+  {
+    "id": 100,
+    "text": "+{0} Leben"
+  },
+  {
+    "id": 101,
+    "text": "Herzlichen Glückwunsch zum Abschluss des Levels!"
+  },
+  {
+    "id": 102,
+    "text": "Auferstehung"
+  },
+  {
+    "id": 103,
+    "text": "Spielen Sie weiter, indem Sie die Anzahl der Züge erhöhen."
+  },
+  {
+    "id": 104,
+    "text": "+{0} Schritte"
+  },
+  {
+    "id": 105,
+    "text": "Über etwas springen"
+  },
+  {
+    "id": 106,
+    "text": "Langes Drücken zeigt das Schachbrett an."
+  },
+  {
+    "id": 107,
+    "text": "Verlust von Menschenleben"
+  },
+  {
+    "id": 108,
+    "text": "Beenden bestätigen?"
+  },
+  {
+    "id": 109,
+    "text": "Wiederholen"
+  },
+  {
+    "id": 110,
+    "text": "Zurück zur Startseite"
+  },
+  {
+    "id": 111,
+    "text": "Bleiben Sie dran"
+  },
+  {
+    "id": 112,
+    "text": "Kein Platz verfügbar"
+  },
+  {
+    "id": 114,
+    "text": "Unzureichende Goldmünzen"
+  },
+  {
+    "id": 115,
+    "text": "Die Anzeige ist noch nicht fertig."
+  },
+  {
+    "id": 116,
+    "text": "Werbung nicht aktiviert"
+  },
+  {
+    "id": 117,
+    "text": "Auf der Werbe-CD"
+  },
+  {
+    "id": 118,
+    "text": "Die Werbeeinblendungen überschritten die täglichen Wiedergabelimits."
+  },
+  {
+    "id": 119,
+    "text": "Bitte überprüfen Sie Ihren Netzwerkstatus."
+  },
+  {
+    "id": 120,
+    "text": "Die Verbindung zum API-Server ist fehlgeschlagen. Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut."
+  },
+  {
+    "id": 121,
+    "text": "Die Verbindung zum Spielserver konnte nicht hergestellt werden. Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut."
+  },
+  {
+    "id": 122,
+    "text": "Die Anmeldung am Spielserver ist fehlgeschlagen. Bitte überprüfen Sie Ihre Netzwerkverbindung und versuchen Sie es erneut."
+  },
+  {
+    "id": 123,
+    "text": "Die Netzwerkverbindung wurde unterbrochen. Bitte überprüfen Sie Ihre Netzwerkeinstellungen und versuchen Sie es erneut."
+  },
+  {
+    "id": 124,
+    "text": "Das Konto wurde auf einem anderen Gerät angemeldet."
+  },
+  {
+    "id": 125,
+    "text": "Sie wurden vom Netzwerk getrennt."
+  },
+  {
+    "id": 126,
+    "text": "Der Server wird derzeit gewartet und Sie wurden vom Netzwerk getrennt."
+  },
+  {
+    "id": 127,
+    "text": "Es konnte keine Verbindung zu Google Play hergestellt werden. Bitte versuchen Sie es später erneut."
+  },
+  {
+    "id": 128,
+    "text": "Es konnte keine Verbindung zum iTunes Store hergestellt werden. Bitte versuchen Sie es später erneut."
+  },
+  {
+    "id": 129,
+    "text": "Kauf fehlgeschlagen. Erneut versuchen?"
+  },
+  {
+    "id": 130,
+    "text": "Kauf fehlgeschlagen"
+  },
+  {
+    "id": 131,
+    "text": "Bestellung abgeschlossen"
+  },
+  {
+    "id": 132,
+    "text": "Im Moment müssen keine Produkte wiederhergestellt werden."
+  },
+  {
+    "id": 133,
+    "text": "Wiederherstellung erfolgreich"
+  },
+  {
+    "id": 134,
+    "text": "Unwiederbringliches Privileg"
+  },
+  {
+    "id": 135,
+    "text": "Ihr Antrag auf Kontolöschung wurde übermittelt. Ihr Konto wird in 7 Tagen endgültig gelöscht."
+  },
+  {
+    "id": 136,
+    "text": "Ihre Apple-ID war bereits mit einem anderen Account verknüpft. Das Problem wurde behoben."
+  },
+  {
+    "id": 137,
+    "text": "Ihr Facebook-Konto war mit einem anderen Konto verknüpft. Das Problem wurde behoben."
+  },
+  {
+    "id": 138,
+    "text": "Facebook-Kontoverknüpfung fehlgeschlagen, Authentifizierungsfehler."
+  },
+  {
+    "id": 139,
+    "text": "Neue Version"
+  },
+  {
+    "id": 140,
+    "text": "Eine neue Version ist verfügbar. Bitte besuchen Sie den Store, um sie herunterzuladen und zu aktualisieren. Melden Sie sich nach der Aktualisierung an, um weitere Spielinhalte freizuschalten."
+  },
+  {
+    "id": 141,
+    "text": "Später"
+  },
+  {
+    "id": 142,
+    "text": "Bewerte das Spiel"
+  },
+  {
+    "id": 143,
+    "text": "Wenn Ihnen dieses Spiel gefällt, nehmen Sie sich bitte einen Moment Zeit für eine Fünf-Sterne-Bewertung! Das hilft uns sehr! Vielen Dank!"
+  },
+  {
+    "id": 144,
+    "text": "Jetzt bewerten"
+  },
+  {
+    "id": 145,
+    "text": "Erinnerung später"
+  },
+  {
+    "id": 146,
+    "text": "Nein, danke."
+  },
+  {
+    "id": 147,
+    "text": "Erfolgreich gespeichert"
+  },
+  {
+    "id": 148,
+    "text": "Der neue Name ist leer."
+  },
+  {
+    "id": 149,
+    "text": "Name zu lang"
+  },
+  {
+    "id": 150,
+    "text": "Ungültiger Name"
+  },
+  {
+    "id": 151,
+    "text": "Umbenannte CD"
+  },
+  {
+    "id": 152,
+    "text": "{0}/{1} Verfügbar"
+  },
+  {
+    "id": 153,
+    "text": "{0} Tage"
+  },
+  {
+    "id": 154,
+    "text": "{0}"
+  },
+  {
+    "id": 155,
+    "text": "{0} Punkte"
+  },
+  {
+    "id": 156,
+    "text": "{0} Sekunden"
+  },
+  {
+    "id": 157,
+    "text": "Rabatt {0}"
+  },
+  {
+    "id": 158,
+    "text": "Gratis-Münzen"
+  },
+  {
+    "id": 159,
+    "text": "Paket ohne Werbung"
+  },
+  {
+    "id": 160,
+    "text": "Interstitial- und Bannerwerbung werden dauerhaft entfernt."
+  },
+  {
+    "id": 161,
+    "text": "Keine Werbung"
+  },
+  {
+    "id": 162,
+    "text": "Prämienanzeigen können weiterhin verwendet werden."
+  },
+  {
+    "id": 163,
+    "text": "Verdiene Münzen durch das Ansehen von Werbung"
+  },
+  {
+    "id": 164,
+    "text": "Erhalten Sie jeden Tag eine Gratis-Münze."
+  },
+  {
+    "id": 165,
+    "text": "Gold"
+  },
+  {
+    "id": 166,
+    "text": "Geschenkpackung"
+  },
+  {
+    "id": 167,
+    "text": "Starterpaket"
+  },
+  {
+    "id": 168,
+    "text": "Nur einmal"
+  },
+  {
+    "id": 169,
+    "text": "Spezialpaket"
+  },
+  {
+    "id": 170,
+    "text": "Bestes Preis-Leistungs-Verhältnis"
+  },
+  {
+    "id": 171,
+    "text": "Mach eine Pause"
+  },
+  {
+    "id": 172,
+    "text": "Werbung folgt in Kürze"
+  },
+  {
+    "id": 173,
+    "text": "Vergeben"
+  },
+  {
+    "id": 174,
+    "text": "Speichern"
+  },
+  {
+    "id": 175,
+    "text": "Heim"
+  },
+  {
+    "id": 176,
+    "text": "Rang"
+  },
+  {
+    "id": 178,
+    "text": "Züge"
+  },
+  {
+    "id": 180,
+    "text": "Level abgeschlossen"
+  },
+  {
+    "id": 182,
+    "text": "Keine Züge übrig"
+  }
+]

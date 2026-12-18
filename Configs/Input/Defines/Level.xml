@@ -1,0 +1,4 @@
+<module>
+    <table name="TbLevel" group="c" index="id" value="Level" readSchemaFromFile="true"  input="Level@Level.xlsx"/>
+
+</module>

@@ -1,0 +1,14 @@
+[
+  {
+    "Id": "Entrance_RemoveADS",
+    "Area": "Left",
+    "Order": 50,
+    "PrefabPath": "Tg_UI_EntryNoAds"
+  },
+  {
+    "Id": "NewbieEntrance",
+    "Area": "Left",
+    "Order": 60,
+    "PrefabPath": "Tg_UI_EntryStarterPack"
+  }
+]

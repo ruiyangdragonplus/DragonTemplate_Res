@@ -1,0 +1,1 @@
+dotnet net8.0/GenMeta.dll

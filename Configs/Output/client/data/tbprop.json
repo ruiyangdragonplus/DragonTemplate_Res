@@ -1,0 +1,35 @@
+[
+  {
+    "id": 10001,
+    "name": 37,
+    "desc": 38,
+    "icon": "UI_Icon_Prop01",
+    "quality": 1,
+    "flyTo": 7,
+    "UnlockLevel": 7,
+    "PropType": 1,
+    "BigIcon": "UI_Icon_Prop01"
+  },
+  {
+    "id": 10002,
+    "name": 39,
+    "desc": 40,
+    "icon": "UI_Icon_Prop02",
+    "quality": 1,
+    "flyTo": 7,
+    "UnlockLevel": 11,
+    "PropType": 2,
+    "BigIcon": "UI_Icon_Prop02"
+  },
+  {
+    "id": 10003,
+    "name": 41,
+    "desc": 42,
+    "icon": "UI_Icon_Prop03",
+    "quality": 1,
+    "flyTo": 7,
+    "UnlockLevel": 16,
+    "PropType": 3,
+    "BigIcon": "UI_Icon_Prop03"
+  }
+]

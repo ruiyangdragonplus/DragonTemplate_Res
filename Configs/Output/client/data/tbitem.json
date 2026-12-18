@@ -1,0 +1,86 @@
+[
+  {
+    "id": 1,
+    "name": 20,
+    "desc": 20,
+    "icon": "tg_ui_icon_coin",
+    "quality": 1,
+    "flyTo": 2,
+    "itemType": 1,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 3000
+  },
+  {
+    "id": 2,
+    "name": 20,
+    "desc": 20,
+    "icon": "UI_Icon_Live",
+    "quality": 1,
+    "flyTo": 1,
+    "itemType": 1,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 5
+  },
+  {
+    "id": 101,
+    "name": 20,
+    "desc": 20,
+    "icon": "UI_Icon_ADS",
+    "quality": 1,
+    "flyTo": 7,
+    "itemType": 1,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 0
+  },
+  {
+    "id": 102,
+    "name": 20,
+    "desc": 20,
+    "icon": "AddSteps",
+    "quality": 1,
+    "flyTo": 7,
+    "itemType": 4,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 0
+  },
+  {
+    "id": 103,
+    "name": 20,
+    "desc": 20,
+    "icon": "Hammer",
+    "quality": 1,
+    "flyTo": 7,
+    "itemType": 4,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 0
+  },
+  {
+    "id": 104,
+    "name": 20,
+    "desc": 20,
+    "icon": "Gloves",
+    "quality": 1,
+    "flyTo": 7,
+    "itemType": 4,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 0
+  },
+  {
+    "id": 105,
+    "name": 20,
+    "desc": 20,
+    "icon": "Bomb",
+    "quality": 1,
+    "flyTo": 7,
+    "itemType": 4,
+    "maxStack": 0,
+    "funcString": "",
+    "initialCount": 0
+  }
+]

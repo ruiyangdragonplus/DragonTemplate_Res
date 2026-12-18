@@ -1,0 +1,50 @@
+[
+  {
+    "PresetKey": "BasicGroupInvalid",
+    "PresetValue": "({BasicGroup} == 0 or {BasicGroup} == 1000) and {Campaign} <= 0 and {RegisterDays}>= 0"
+  },
+  {
+    "PresetKey": "IsPlayerT0T1",
+    "PresetValue": "{In}({Country},{T0T1})"
+  },
+  {
+    "PresetKey": "IsPlayerT2",
+    "PresetValue": "{In}({Country},{T2})"
+  },
+  {
+    "PresetKey": "IsPlayerOther",
+    "PresetValue": "{Nin}({Country},{T0T1T2})"
+  },
+  {
+    "PresetKey": "T0",
+    "PresetValue": "\"US\""
+  },
+  {
+    "PresetKey": "T1",
+    "PresetValue": "\"GB\",\"AU\",\"CA\",\"JP\",\"DE\""
+  },
+  {
+    "PresetKey": "T2",
+    "PresetValue": "\"FR\",\"BR\",\"NO\",\"NL\",\"SE\",\"TW\",\"HK\",\"CH\""
+  },
+  {
+    "PresetKey": "T0T1",
+    "PresetValue": "\"US\",\"GB\",\"AU\",\"CA\",\"JP\",\"DE\""
+  },
+  {
+    "PresetKey": "T0T1T2",
+    "PresetValue": "\"US\",\"GB\",\"AU\",\"CA\",\"JP\",\"DE\",\"FR\",\"BR\",\"NO\",\"NL\",\"SE\",\"TW\",\"HK\",\"CH\""
+  },
+  {
+    "PresetKey": "PlatformIOS",
+    "PresetValue": "\"IPhonePlayer\""
+  },
+  {
+    "PresetKey": "IsPlatformIOS",
+    "PresetValue": "{In}({Platform},{PlatformIOS})"
+  },
+  {
+    "PresetKey": "IsPlatformOther",
+    "PresetValue": "{Nin}({Platform},{PlatformIOS})"
+  }
+]

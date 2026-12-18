@@ -1,0 +1,7 @@
+{
+  "global": {
+    "base_url": "https://table-tools.dragonplus.com/tools/googlespreadsheet/exportTable",
+    "password": "PLACEHOLDER",
+    "filelist_config": "../../Input/filelist.json"
+  }
+}

@@ -1,0 +1,13 @@
+<module>
+
+    <enum name="RewardsDoubledType" comment="奖励翻倍类型">
+        <var name="None" value="0" alias="无" comment="无"/>
+        <var name="LevelReward" value="1" alias="拼图完成奖励" comment="拼图完成奖励"/>
+        <var name="DailyReward" value="2" alias="签到奖励" comment="签到奖励"/>
+        <var name="TaskReward" value="3" alias="任务奖励" comment="任务奖励"/>
+    </enum>
+
+
+    <table name="TbRewardsDoubled" value="RewardsDoubled" group="c" readSchemaFromFile="true" input="RewardsDoubled@RewardsDoubled/RewardsDoubled.xlsx"/>
+
+</module>

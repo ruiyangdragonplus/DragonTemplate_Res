@@ -1,0 +1,102 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 185f6993d5150494d98da50e26cb1c25, type: 3}
+  m_Name: AssetBundleCollectorSetting
+  m_EditorClassIdentifier: 
+  ShowPackageView: 0
+  ShowEditorAlias: 0
+  UniqueBundleName: 0
+  Packages:
+  - PackageName: assets
+    PackageDesc: 
+    EnableAddressable: 1
+    LocationToLower: 0
+    IncludeAssetGUID: 0
+    IgnoreDefaultType: 0
+    AutoCollectShaders: 1
+    Groups:
+    - GroupName: GamePlay
+      GroupDesc: 
+      AssetTags: INIT_PACKAGE
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/Res/TemplateGame/Shell/Code
+        CollectorGUID: 7cd0042a0c69a439fa951df1f1e250e3
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSecondDirectory
+        FilterRuleName: CollectCustomFlavor
+        AssetTags: 
+        UserData: TopTag
+      - CollectPath: Assets/Config
+        CollectorGUID: f5797cb11966948419e2c75c2a5e33b2
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSecondDirectory
+        FilterRuleName: CollectAllFlavor
+        AssetTags: 
+        UserData: TopTag
+      - CollectPath: Assets/Res/TemplateGame/Boot/Code/Resources/Fonts
+        CollectorGUID: f6d49846ee7fa441f88f926b97e9baf0
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackSecondDirectory
+        FilterRuleName: CollectCustom
+        AssetTags: 
+        UserData: TopTag
+      - CollectPath: Assets/Res/TemplateGame/Shell/ShaderVariants
+        CollectorGUID: 29fe8a6f4ed7b4e1b90bde6d2a58f6df
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackShaderVariants
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: 
+    - GroupName: ModuleGroup
+      GroupDesc: 
+      AssetTags: INIT_PACKAGE
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/Res/TemplateGame/Module
+        CollectorGUID: 98bdaaf3ca85c46e9a1efb079f0f3890
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAll
+        AssetTags: 
+        UserData: TopTag
+    - GroupName: GuideGroup
+      GroupDesc: 
+      AssetTags: INIT_PACKAGE
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/Res/TemplateGame/Guide/Code/Prefabs
+        CollectorGUID: b409e87a56afbb049a99222fb0097d4e
+        CollectorType: 0
+        AddressRuleName: AddressByRelativePath
+        PackRuleName: PackSecondDirectory
+        FilterRuleName: CollectCustom
+        AssetTags: 
+        UserData: TopTag
+    - GroupName: TemplateGame
+      GroupDesc: 
+      AssetTags: 
+      ActiveRuleName: EnableGroup
+      Collectors:
+      - CollectPath: Assets/Res/TemplateGame/Code
+        CollectorGUID: b9546911ba529334c842cb26768afdb3
+        CollectorType: 0
+        AddressRuleName: AddressByFileName
+        PackRuleName: PackDirectory
+        FilterRuleName: CollectAllFlavor
+        AssetTags: 
+        UserData: 

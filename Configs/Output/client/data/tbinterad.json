@@ -1,0 +1,130 @@
+[
+  {
+    "id": 101,
+    "placeId": 1,
+    "playerGroup": 100,
+    "unlockLv": 9999,
+    "freezeCD": 9999,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 102,
+    "placeId": 1,
+    "playerGroup": 200,
+    "unlockLv": 15,
+    "freezeCD": 240,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 103,
+    "placeId": 1,
+    "playerGroup": 300,
+    "unlockLv": 15,
+    "freezeCD": 180,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 104,
+    "placeId": 1,
+    "playerGroup": 400,
+    "unlockLv": 15,
+    "freezeCD": 60,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 201,
+    "placeId": 2,
+    "playerGroup": 100,
+    "unlockLv": 9999,
+    "freezeCD": 9999,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 202,
+    "placeId": 2,
+    "playerGroup": 200,
+    "unlockLv": 15,
+    "freezeCD": 240,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 203,
+    "placeId": 2,
+    "playerGroup": 300,
+    "unlockLv": 15,
+    "freezeCD": 180,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 204,
+    "placeId": 2,
+    "playerGroup": 400,
+    "unlockLv": 15,
+    "freezeCD": 60,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 301,
+    "placeId": 3,
+    "playerGroup": 100,
+    "unlockLv": 9999,
+    "freezeCD": 9999,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 302,
+    "placeId": 3,
+    "playerGroup": 200,
+    "unlockLv": 15,
+    "freezeCD": 240,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 303,
+    "placeId": 3,
+    "playerGroup": 300,
+    "unlockLv": 15,
+    "freezeCD": 180,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 304,
+    "placeId": 3,
+    "playerGroup": 400,
+    "unlockLv": 15,
+    "freezeCD": 60,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 401,
+    "placeId": 4,
+    "playerGroup": 100,
+    "unlockLv": 9999,
+    "freezeCD": 9999,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 402,
+    "placeId": 4,
+    "playerGroup": 200,
+    "unlockLv": 15,
+    "freezeCD": 240,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 403,
+    "placeId": 4,
+    "playerGroup": 300,
+    "unlockLv": 15,
+    "freezeCD": 180,
+    "dailyTimesLimit": 9999
+  },
+  {
+    "id": 404,
+    "placeId": 4,
+    "playerGroup": 400,
+    "unlockLv": 15,
+    "freezeCD": 60,
+    "dailyTimesLimit": 9999
+  }
+]

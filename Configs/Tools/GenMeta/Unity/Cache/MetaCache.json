@@ -1,0 +1,918 @@
+[
+  {
+    "filePath": "GenMeta/../../Output/client/code/en_US.cs",
+    "guid": "eda64625add14cda8289de2ee9edc390"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ja_JP.cs",
+    "guid": "76c055e51e5a48aeb717f1734a97c517"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbItem.cs",
+    "guid": "0b21ecacd14a48a2998d94ddc4af046a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/GameplayConfig.cs",
+    "guid": "b72d75113bc8491cafbb03be2de47364"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/vec4.cs",
+    "guid": "fcde7131a5274a1eaed19beca9b627b7"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ItemType.cs",
+    "guid": "de1880199a174895b46ccaec0ef1ffd1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/de_DE.cs",
+    "guid": "244dadf9036644049ab9983a99044e1f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ko_KR.cs",
+    "guid": "6e7b6592e30f49a89331981e2795174e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/vec3.cs",
+    "guid": "0a90ec9fe2e540ddbc67fe89e657d8f6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Quality.cs",
+    "guid": "03a3ae256a504d1fa0b0371c63a51cc7"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/vec2.cs",
+    "guid": "f2daa3471af94c529d9dcc6b0cfced70"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Item.cs",
+    "guid": "6da5f41915a64ca6a77a02ef99c7ae1f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/fr_FR.cs",
+    "guid": "f3ba0c04293a4e5eaf58d3065b6d9ad9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/zh_CN.cs",
+    "guid": "d8b7a7f75f61420680adbdd79ccf12e8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/ko_KR.json",
+    "guid": "3294851466d34e2583ee6910f561a171"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/ja_JP.json",
+    "guid": "34cd007893c5493fb0b1fc0804e5a86d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/zh_CN.json",
+    "guid": "2abb96476fc24fb18025e9c709d33440"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/en_US.json",
+    "guid": "76089ddb6af5444b98ce97b071ae7d66"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbitem.json",
+    "guid": "c50e8f94390e4388aa15c5ce3382be30"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/de_DE.json",
+    "guid": "489485c7801644e39089b9da5b794228"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/fr_FR.json",
+    "guid": "b6fa2a2f7595448cb567cd0d1019d297"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ItemBase.cs",
+    "guid": "60ac7da1439648a89e2ae00bc653c93d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ItemGlobal.cs",
+    "guid": "e5db3d6f14534263ae954265f108e166"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbItemGlobal.cs",
+    "guid": "b09ee87110e24e4d874fbd405a39e77c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbitemglobal.json",
+    "guid": "830cf87cb10e4daeb5e7340202cab83f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbShop.cs",
+    "guid": "73626beba9c546818df5ee047c1600b8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Shop.cs",
+    "guid": "c8de87a184d14a2b9d399d93c78fcdcc"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ShopType.cs",
+    "guid": "70b70ea8942848a393ca45c67d4897eb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbshop.json",
+    "guid": "a6a6c866357145cc9bbc769c24f3c77b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TextKV.cs",
+    "guid": "6bb7cf2bca58471b9c2a03d1cafd329a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/EFlyPosition.cs",
+    "guid": "13c888453dd74b61bdf1081a4078203c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RewardBoxItem.cs",
+    "guid": "5bc2f82a941f40a3aa067ae7cb6ab8d0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbGlobalConfig.cs",
+    "guid": "c4cf16066895469ca661d826ad6f0db9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbRewardBoxItem.cs",
+    "guid": "047237f65ee1493f95dcada0c16e5af0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/GlobalConfig.cs",
+    "guid": "0c44f39ff3db467994ed62a7d9139b85"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/IRewardItem.cs",
+    "guid": "a86bc4b02d174bd384b26354b4a58dd3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RangeItem.cs",
+    "guid": "afc9130dcf7f44f8b385b597c92473b8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/IntRange.cs",
+    "guid": "8eb44f3dfe8447248dbf1fe47e116492"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RewardItem.cs",
+    "guid": "720370418b414c88a2984fab28487273"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Level.cs",
+    "guid": "a4d982567e5845b09b200ba51a124d73"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbLevel.cs",
+    "guid": "05e63bc777be46ada631d477153491e8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbglobalconfig.json",
+    "guid": "dc8a869fbe7f463fa273c60dc4f3a06d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tblevel.json",
+    "guid": "a340724e6ae0461b837355629b5465cf"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbrewardboxitem.json",
+    "guid": "0ae4ffc935214836a35cd55cc0872210"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/WeightItemList.cs",
+    "guid": "8e555ee220d642de8c7f82ab3cf32db9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/WeightItem.cs",
+    "guid": "6a3ad7b91cdb4409a3770e2c185ebdfd"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ProductTag.cs",
+    "guid": "f8024d44e8804b46afee9239deb35cf9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RedDotEntry.cs",
+    "guid": "5c4aed6798c140878ecea3e678e5ef76"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbRedDot.cs",
+    "guid": "4808cfec85814741b93ed52cf4fa5fbb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RedDot.cs",
+    "guid": "faaae93c5603415f9fef4999a97a73ac"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbreddot.json",
+    "guid": "698ef04feedb453badd7ca502db3fae4"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/GameEntry.cs",
+    "guid": "a78fd1c50cc64d7ca7c4629d1a5d8a80"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/EGameEntry.cs",
+    "guid": "cdeb3eecba3e4832bb368af6e0e953e0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbGameEntry.cs",
+    "guid": "5158daf842e241a6a4406fffdee6af25"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbgameentry.json",
+    "guid": "3a6bec23f7994744affa182ffc9917d1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/GuideStep.cs",
+    "guid": "c11dfe1fa2164742adea8689507319bb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbGuideStep.cs",
+    "guid": "cf3d261ef4ef4f38a603e54b7a4c3ec4"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbguidestep.json",
+    "guid": "a4a9e5db4a034ceabbde225da4a25a57"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Notification.cs",
+    "guid": "fcb9d14f47454ecbb3d3321068e99f80"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbNotification.cs",
+    "guid": "235e7f804f98420bb94980b2923b878a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbnotification.json",
+    "guid": "ad22d037aeea4cb3bad9746acb7e88c0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbBadWordFilter.cs",
+    "guid": "aba9f74e94fd402eb367554b57d85fd9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/BadWordFilter.cs",
+    "guid": "0fd99fa4095a43dbb0617c7817bece43"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbbadwordfilter.json",
+    "guid": "d615c1a4919e4d9b9a9e65cb319ac97e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\BadWordFilter.cs",
+    "guid": "5423bbb4cc57477c8cdb332c00e577f3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\de_DE.cs",
+    "guid": "8b76d97c47ac4715bc6346a97840335a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\EFlyPosition.cs",
+    "guid": "4046ccde40e741dea44bd97167ac5c95"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\EGameEntry.cs",
+    "guid": "0bbb54e8c1cf46dcbe36e5b4b4b04d2c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\en_US.cs",
+    "guid": "b69a845e5a0d4e12b809f4c7c148d2ad"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\fr_FR.cs",
+    "guid": "1a0dc47e86074d269605a080f568e08d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\GameEntry.cs",
+    "guid": "b1ecc22fb02147d68564432aece5c9ba"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\GameplayConfig.cs",
+    "guid": "3e689ec79d2d4103b8d5612946bd669e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\GlobalConfig.cs",
+    "guid": "98a25f43cc95410695f624429fb391f3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\GuideStep.cs",
+    "guid": "80e51f067c9141a28dbee66f0ba845f6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\IntRange.cs",
+    "guid": "5a0c0ee5da8d40a3abcb6f2ddbbad566"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\IRewardItem.cs",
+    "guid": "cd9686355ac844ac8297e900bf9663bf"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Item.cs",
+    "guid": "73de8ac0f20f482288b65b9310c011dc"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ItemBase.cs",
+    "guid": "d819feaccbfc4fa0980a1e2275f4ced7"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ItemGlobal.cs",
+    "guid": "08c0215cff9e44d4b857368787507bc7"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ItemType.cs",
+    "guid": "483499b887da4b4dade668436f227bf6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ja_JP.cs",
+    "guid": "54046064b6634c5095dfba54212ae0a3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ko_KR.cs",
+    "guid": "775151bcfa9c4f949cb291a1599f7825"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Level.cs",
+    "guid": "d45d5d285b644c37a232d7899d9cc49b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Notification.cs",
+    "guid": "d797b1278b3443e492221ea87c7a68c1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ProductTag.cs",
+    "guid": "793ccf6a1bf447e8bf81967a688421e2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Quality.cs",
+    "guid": "cd5f681892df455caac66c4d5d440f47"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RangeItem.cs",
+    "guid": "fff6b53c4b83426daa038bf6384ea46d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RedDot.cs",
+    "guid": "292322e11c64484481fd664a7e33d9e7"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RedDotEntry.cs",
+    "guid": "c3b913fb7ff14021943561c8d19d0910"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RewardBoxItem.cs",
+    "guid": "01bc5f1975d04c019b0a29b94bf1083a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RewardItem.cs",
+    "guid": "332fc5daaa9445a5ad247403fa5d7113"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Shop.cs",
+    "guid": "4a8b830c00a9450f90ccb928c7b388bc"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ShopType.cs",
+    "guid": "1f2469d8f03b4140904962acdf7091e0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbBadWordFilter.cs",
+    "guid": "f464cc8a422a4ceca4b56606356cebf2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbGameEntry.cs",
+    "guid": "872bfd77a2734eae901693bcdc4abbe9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbGlobalConfig.cs",
+    "guid": "260500395cee49918aabf56a23b5a69d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbGuideStep.cs",
+    "guid": "cd1a5087bda749bc92656e4392852ddc"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbItem.cs",
+    "guid": "8893f6f864074ecc81a6e7a8991c6ee0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbItemGlobal.cs",
+    "guid": "b42a515399da4eda91958a31ab7270c2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbLevel.cs",
+    "guid": "dcc759c13c56409096e5bd9618b406db"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbNotification.cs",
+    "guid": "802c9970829e4e15bc79a62addda81ed"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbRedDot.cs",
+    "guid": "a3ce638ead80458881fe9310fc0df117"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbRewardBoxItem.cs",
+    "guid": "74f83962adb144a68bd07f25888e7dc1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbShop.cs",
+    "guid": "60fdc97f1ae942669f776bf06adc0c74"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TextKV.cs",
+    "guid": "1b17a90c743440e2b341f3e73db138e5"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\vec2.cs",
+    "guid": "68d05677fed74aca9cd9574b36123ad2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\vec3.cs",
+    "guid": "ddaf8693a47b44eba14371a1b6e222a2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\vec4.cs",
+    "guid": "c6dc059233d44455ba6ad074ce8df2fd"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\WeightItem.cs",
+    "guid": "3b8665eea3a1450d8f20d649d974a060"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\WeightItemList.cs",
+    "guid": "7e3c02d6539c4ccc8accd6e4cf2326a6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\zh_CN.cs",
+    "guid": "1ccfdcd62c624128b48d9086c59877ae"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\de_DE.json",
+    "guid": "41f6b83bb0db431299c1551f4920453d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\en_US.json",
+    "guid": "ec21a73fd5194b1eaf0fae9efd840f8b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\fr_FR.json",
+    "guid": "0bfd465c3f234d6eaf32e0a7650e1414"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\ja_JP.json",
+    "guid": "d82ba9ff5980465db8bf1bb69a0027f6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\ko_KR.json",
+    "guid": "80ad8121d448461580dd30bb40c84fc3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbbadwordfilter.json",
+    "guid": "5fa624ce5a4b4fbb8f936f537da4e58a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbgameentry.json",
+    "guid": "5ac99cd436404166992c92ba233ec96c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbglobalconfig.json",
+    "guid": "2acddb645de045bcb063df65c9096f28"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbguidestep.json",
+    "guid": "4723fe17b66c4a9c858d0698987ab53e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbitem.json",
+    "guid": "9bf89bea937e4e649c605466382fe21e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbitemglobal.json",
+    "guid": "9b3fcadc2cb6498ab71ba1206276a271"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tblevel.json",
+    "guid": "7514043059694a73bfd3c15f17e2abd4"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbnotification.json",
+    "guid": "59547a31156c4f8cb9a9c9ce9c6c4157"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbreddot.json",
+    "guid": "ed857e44a23345c2a535988613b9d9b9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbrewardboxitem.json",
+    "guid": "fb5fa20276dd43e6ad5cc2999a866f12"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbshop.json",
+    "guid": "8309fae7baf443a4a0a0d3298e942e39"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\zh_CN.json",
+    "guid": "a4b06495c9c5431d876dc94ee2678a31"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/HeadFrameUnlockType.cs",
+    "guid": "91dd92d9ecbe4574b5dcf636953f525e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/HeadFrameType.cs",
+    "guid": "670da055acc041de85b3f77a4ca389a6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbHeadFrameItem.cs",
+    "guid": "9476a67ea5694d329f7f72695537335c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/HeadFrameItem.cs",
+    "guid": "dae80a3f7acb4469a1d22c12e9f1247f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbheadframeitem.json",
+    "guid": "a0f05c3a78904e929564ccae128bc029"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\HeadFrameItem.cs",
+    "guid": "973319df414846c1bb4975c6bde1d56f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\HeadFrameType.cs",
+    "guid": "d030c03030334046a7a9a6e533cd80d1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\HeadFrameUnlockType.cs",
+    "guid": "dd85bac6543a4272870f42bd8a2a716f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbHeadFrameItem.cs",
+    "guid": "af6e2a25fab247a98bf9069608fbf12b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbheadframeitem.json",
+    "guid": "cb2cafa4bfea4e728f7d292d50d6eda0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbSegmentationRulePreset.cs",
+    "guid": "01488e160fff48d48430a346b84d6fee"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/SegmentationMappingGroup.cs",
+    "guid": "37574f7136b54151a2c067051473ad6c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbSegmentationShop.cs",
+    "guid": "2830665cbf1f49b89ae1a17737e49ba1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbSegmentationAdvertise.cs",
+    "guid": "ddb4ab0e0ef34fd5b65dd4b79eaba585"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbBehavioralSegmentationRules.cs",
+    "guid": "ca46fed4b41f43a198a7bfbd0c8f4fd5"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/SegmentationRule.cs",
+    "guid": "929c7243fba148bb9e9bcac17b0eeb3a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/SegmentationRulePreset.cs",
+    "guid": "790643e342354310ba38205fc319a1d8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbBasicSegmentationRules.cs",
+    "guid": "6f593d25fcc04994927ffb62e2e01616"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbsegmentationadvertise.json",
+    "guid": "88cece5e0f9b4cecb029df475f41f4af"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbsegmentationshop.json",
+    "guid": "e3b55199ffdd4f74a41d62034d7574ee"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbbasicsegmentationrules.json",
+    "guid": "4f4f37a37e6447d882da6ecdc382e6be"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbsegmentationrulepreset.json",
+    "guid": "a2dd82123861440697464ffc2e8548a5"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbbehavioralsegmentationrules.json",
+    "guid": "81cbee5bccc64cb3ad6f0e69479424dc"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbShopIAPMapping.cs",
+    "guid": "9b5da28c1fb74f64971c916ea595c9b5"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/ShopIAPMapping.cs",
+    "guid": "57929adf39ed419a80e50d292324ea1d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbshopiapmapping.json",
+    "guid": "248674b32c724313ad111c3c0bd4376e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RandomItem.cs",
+    "guid": "9935ed015ac942ea9bdd01b183b698da"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/Advertise.cs",
+    "guid": "dfc4f6ccc44248458b26a9c71bac233a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/BannerAd.cs",
+    "guid": "39b99dc957a04aa5a6c0ee9b817fa016"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbBannerAd.cs",
+    "guid": "af346be79ee34e46a1b1a450f03eac28"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbbannerad.json",
+    "guid": "fc1e96d8863744db81c7c8ba1f298510"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbInterAd.cs",
+    "guid": "42d6b963d8a247af844d53c43f75eae6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/InterAd.cs",
+    "guid": "9952344fe6cd46aab327c352091cfe7a"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbinterad.json",
+    "guid": "879fc54bf8b64163af402c6dc7c3ae54"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/RewardAd.cs",
+    "guid": "1d6876d134a940d1a766c2ca30c2a2f1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbRewardAd.cs",
+    "guid": "66a96c6f55c346de814a06fa1f600ae2"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbrewardad.json",
+    "guid": "4d3251f954754c7da50ae18a09523ecb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/AdverBase.cs",
+    "guid": "84f0ba0d12b94b3dae09af4df9b86131"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/PrivilegeItem.cs",
+    "guid": "0f44f79959864f03a78af1b225f8a630"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/TbPrivilege.cs",
+    "guid": "f01d49cef5ff4d2fb3b7b14d821256b3"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data/tbprivilege.json",
+    "guid": "94a904fc733d40c7861561217216a160"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code/PrivilegeType.cs",
+    "guid": "046bef16dea34e1fb91aee40e4d43966"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\AdverBase.cs",
+    "guid": "48bece32c8e643c093f02ef2af014905"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Advertise.cs",
+    "guid": "1c47ec37340743ebafbd864400309296"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\BannerAd.cs",
+    "guid": "aa32d42419ba4e89a95e11aa5e981f2c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\CountryStage.cs",
+    "guid": "a7c8923aa99e472ebba7a2e427c252aa"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\es_ES.cs",
+    "guid": "491eac57d8e04ac2b08899bcf24a6b10"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\Faq.cs",
+    "guid": "213dd83d720044d3b0234fd57f57c7f0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\FaqI18n.cs",
+    "guid": "c14c7a5d09bd4ce0a564b95de4723f41"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\GiftCfg.cs",
+    "guid": "44a98e86357446a4b72d8b1278dc5078"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\InterAd.cs",
+    "guid": "46bcc26dbbc64451bd572ac9fdde5300"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\MainControl.cs",
+    "guid": "2de3c60eaa554746ab7d407c0ac085a1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\MainTaskNode.cs",
+    "guid": "9f54a4ab21c249909d14cd3b01d886a0"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\MainUIEntrance.cs",
+    "guid": "ade1d770917d459695fea603b3850a9d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\PrivilegeItem.cs",
+    "guid": "0ddcb26cd3ae474e999c37ed7bf903e4"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\PrivilegeType.cs",
+    "guid": "e8dc0911a8784778a46c0f64ec870c25"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RandomItem.cs",
+    "guid": "c642c9586326485d9551589cf6175988"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\RewardAd.cs",
+    "guid": "bbfb5529a4ab429789a5b5f72dc59238"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\SegmentationMappingGroup.cs",
+    "guid": "425460761c7041438a954519d5f3995e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\SegmentationRule.cs",
+    "guid": "583d700cebd14fc581084bd557bb5736"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\SegmentationRulePreset.cs",
+    "guid": "719987cb0380467abba2dc7b8933d527"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\ShopIAPMapping.cs",
+    "guid": "c4329b088a164199a5b098b7ebb5e4cb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbBannerAd.cs",
+    "guid": "ddc8fe45208c45df84aaf410115dc9ff"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbBasicSegmentationRules.cs",
+    "guid": "382a920279fa453ba5e699418ff5d6cb"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbBehavioralSegmentationRules.cs",
+    "guid": "36e2255dd5d74d98984445cdf75db3b8"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbCountryStage.cs",
+    "guid": "97159df811404205869c35824bb3a6d1"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbFaq.cs",
+    "guid": "32b348fea7b04086bc2d29d98733daa4"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbFaqI18n.cs",
+    "guid": "0aae1dada5d648408c26ae9f0df5d86b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbGiftConfig.cs",
+    "guid": "cf33b0d8c26b455a979fa0ab4aa172ab"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbInterAd.cs",
+    "guid": "f68b7fda3645421d9b4602ec9edcfb9e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbMainControl.cs",
+    "guid": "92543e2cbfdc48b8be85c1a9add0e15b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbMainTaskNode.cs",
+    "guid": "7f18468e03cc42c9a7af11dc1f22695e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbMainUIEntrance.cs",
+    "guid": "f0127ba75d4e45a694a85de198ef7099"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbPrivilege.cs",
+    "guid": "1d07a4e5a3b34293ab1cd6da16df1a4d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbRewardAd.cs",
+    "guid": "df09e9531bd3445793612ea6f872b11f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbSegmentationAdvertise.cs",
+    "guid": "ec6dedbc20b8455eacf7eeab3f2dc768"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbSegmentationRulePreset.cs",
+    "guid": "88c1e4dff8ac4dd1ab066fdda5e0694b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbSegmentationShop.cs",
+    "guid": "d7295b7747ed450e82143d676a93d06c"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbShopIAPMapping.cs",
+    "guid": "8d5c6731c682461bbf214df289ded07f"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\es_ES.json",
+    "guid": "ec998c44a5744edc85ae80bbead7e549"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbbannerad.json",
+    "guid": "2ead58d9a7f043a98b80f90bc09e4546"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbbasicsegmentationrules.json",
+    "guid": "07c4f3b3b43d44ac99f6c90c560134c5"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbbehavioralsegmentationrules.json",
+    "guid": "29737ae1b24e4b9cbb8826ff01e7fdfa"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbcountrystage.json",
+    "guid": "fb3830d70fe54044bee40262cf798c77"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbfaq.json",
+    "guid": "e4b77d556e6a415e93b31c1249871999"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbfaqi18n.json",
+    "guid": "71cae68ef3b445cab075d5e675afd42b"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbgiftconfig.json",
+    "guid": "f2af3e40abbc461ab4b5bbba9a25308d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbinterad.json",
+    "guid": "c7e934331f05441cbad87c8d7cf2a234"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbmaincontrol.json",
+    "guid": "5a7a293d8bd843f2b7aa8e8c3c30c4ca"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbmaintasknode.json",
+    "guid": "1ed83f2c33084e41b28e56931fe5e441"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbmainuientrance.json",
+    "guid": "30206577fbe74eb29a81d215c76ad00d"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbprivilege.json",
+    "guid": "1c38c3b22b7b4d13a8e944309c6389a6"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbrewardad.json",
+    "guid": "9a3ed8450e914c01b99fc6113267e1e9"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbsegmentationadvertise.json",
+    "guid": "310d0050d2624138be7169804d008738"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbsegmentationrulepreset.json",
+    "guid": "9382f61ceb3a46f4aa3a6bc15e742499"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbsegmentationshop.json",
+    "guid": "434e1b79994b4d6cacf79418f48be028"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbshopiapmapping.json",
+    "guid": "3e70b6bbd95c40a199e2f80e64809a35"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\PropItem.cs",
+    "guid": "8038ed7f1a5f4b95979c46d6011240ae"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\PropType.cs",
+    "guid": "571979e157d64819af0718e8250b026e"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/code\\TbProp.cs",
+    "guid": "dcc054029a7a4ed29774c67bbec1d412"
+  },
+  {
+    "filePath": "GenMeta/../../Output/client/data\\tbprop.json",
+    "guid": "88626175f5424896ad6e9ab99b8048d3"
+  }
+]

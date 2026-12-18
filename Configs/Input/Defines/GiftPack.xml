@@ -1,0 +1,4 @@
+<module>
+    <table name="TbGiftConfig" group="c" index="Id" value="GiftCfg" readSchemaFromFile="true"  input="GiftCfg@GiftPack/GiftPack.xlsx"/>
+    
+</module>

@@ -1,0 +1,26 @@
+<module>
+    <bean name="AdverBase">
+        <var name="id" type="int" group="c" comment="id"/>
+        <var name="placeId" type="int" group="c" comment="广告位"/>
+        <var name="playerGroup" type="int" group="c" comment="用户分层"/>
+        <var name="unlockLv" type="int" group="c" comment="解锁等级"/>
+        <var name="freezeCD" type="int" group="c" comment="冷却cd(秒)"/>
+        <var name="dailyTimesLimit" type="int" group="c" comment="每日弹出限制次数"/>
+    </bean>
+    <bean name="RewardAd"  parent="AdverBase">
+        <var name="playCount" type="int" group="c" comment="获取奖励需要播放广告次数"/>
+        <var name="rewards" type="(list#sep=|),(RewardItem#sep=,)" group="c" comment="奖励"/>
+        <var name="multi" type="int" group="c" comment="翻倍数"/>
+        <var name="isHideAdvBtn" type="bool" group="c" comment="是否隐藏广告按钮"/>
+    </bean>
+    <bean name="InterAd"  parent="AdverBase">
+    </bean>
+    <bean name="BannerAd"  parent="AdverBase">
+    </bean>
+
+    
+    <table name="TbRewardAd" value="RewardAd" group="c" input="RewardAd@Advertise/Advertise.xlsx"/>
+    <table name="TbInterAd" value="InterAd" group="c" input="InterAd@Advertise/Advertise.xlsx"/>
+    <table name="TbBannerAd" value="BannerAd" group="c" input="BannerAd@Advertise/Advertise.xlsx"/>
+
+</module>
