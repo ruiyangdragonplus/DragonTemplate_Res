@@ -150,14 +150,14 @@
       "url": "https://unity.packages.applovin.com"
     },
     "com.applovin.mediation.adapters.moloco.android": {
-      "version": "4080000.0.0",
+      "version": "4150000.0.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
       "url": "https://unity.packages.applovin.com"
     },
     "com.applovin.mediation.adapters.moloco.ios": {
-      "version": "4060000.0.0",
+      "version": "4130100.0.0",
       "depth": 0,
       "source": "registry",
       "dependencies": {},
@@ -265,7 +265,7 @@
       "url": "https://upm.dragonplus.vip"
     },
     "com.dragonplus.ad.max": {
-      "version": "1.0.253",
+      "version": "1.0.258",
       "depth": 0,
       "source": "registry",
       "dependencies": {
@@ -273,9 +273,9 @@
         "com.dragonplus.save": "1.0.126",
         "com.dragonplus.ad": "1.0.143",
         "com.dragonplus.uniwebview": "1.0.1",
-        "com.dragonplus.tracking": "1.0.223",
+        "com.dragonplus.tracking": "1.0.226",
         "com.dragonplus.native.bridge": "1.0.103",
-        "com.dragonplus.iap": "1.0.156"
+        "com.dragonplus.iap": "1.0.159"
       },
       "url": "https://upm.dragonplus.vip"
     },
@@ -328,7 +328,7 @@
       "url": "https://upm.dragonplus.vip"
     },
     "com.dragonplus.iap": {
-      "version": "1.0.156",
+      "version": "1.0.159",
       "depth": 1,
       "source": "registry",
       "dependencies": {
@@ -388,13 +388,13 @@
       "url": "https://upm.dragonplus.vip"
     },
     "com.dragonplus.tracking": {
-      "version": "1.0.223",
+      "version": "1.0.226",
       "depth": 1,
       "source": "registry",
       "dependencies": {
         "com.adjust.sdk": "0.0.9",
         "com.cysharp.unitask": "2.5.4",
-        "com.dragonplus.iap": "1.0.156",
+        "com.dragonplus.iap": "1.0.159",
         "com.dragonplus.core": "1.0.103",
         "com.dragonplus.config.hub": "1.0.131",
         "com.dragonplus.save": "1.0.126",
@@ -541,13 +541,6 @@
         "com.unity.mathematics": "1.2.1",
         "com.unity.modules.jsonserialize": "1.0.0"
       },
-      "url": "https://packages.unity.com"
-    },
-    "com.unity.collab-proxy": {
-      "version": "2.7.1",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {},
       "url": "https://packages.unity.com"
     },
     "com.unity.collections": {
@@ -817,16 +810,6 @@
         "com.unity.modules.ui": "1.0.0",
         "com.unity.modules.imgui": "1.0.0"
       }
-    },
-    "com.unity.visualscripting": {
-      "version": "1.9.4",
-      "depth": 0,
-      "source": "registry",
-      "dependencies": {
-        "com.unity.ugui": "1.0.0",
-        "com.unity.modules.jsonserialize": "1.0.0"
-      },
-      "url": "https://packages.unity.com"
     },
     "com.yasirkula.nativeshare": {
       "version": "1.5.3",
