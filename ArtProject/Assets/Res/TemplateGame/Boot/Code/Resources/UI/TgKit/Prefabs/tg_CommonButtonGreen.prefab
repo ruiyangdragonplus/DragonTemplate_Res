@@ -87,7 +87,7 @@ GameObject:
   - component: {fileID: 4936094110349597445}
   - component: {fileID: 5194370296129588419}
   m_Layer: 5
-  m_Name: CommonButtonGreen
+  m_Name: tg_CommonButtonGreen
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -191,7 +191,6 @@ GameObject:
   - component: {fileID: 4291312403844795178}
   - component: {fileID: 3819403227122363259}
   - component: {fileID: 7742827119596130556}
-  - component: {fileID: 8106317464791457514}
   m_Layer: 5
   m_Name: TextName
   m_TagString: Untagged
@@ -318,18 +317,3 @@ MonoBehaviour:
   m_hasFontAssetChanged: 0
   m_baseMaterial: {fileID: 0}
   m_maskOffset: {x: 0, y: 0, z: 0, w: 0}
---- !u!114 &8106317464791457514
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7154438046486592000}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 27500083c733441d29cfe7bcb7a78ef8, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  Term: 
-  m_Matrial: Button OutLine Green
-  m_SpecialFont: 0
