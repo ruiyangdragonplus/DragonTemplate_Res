@@ -30,3 +30,11 @@ FR2_Cache.asset.meta
 # 系统
 .DS_Store
 Thumbs.db
+
+# 热更代码构建产物（HotfixDll 任务生成；目录里只跟踪 *_holder.bytes 占位）
+ArtProject/Assets/Res/TemplateGame/Module/**/*.dll.bytes
+ArtProject/Assets/Res/TemplateGame/Module/**/*.dll.bytes.meta
+ArtProject/Assets/Res/TemplateGame/Module/**/*.pdb.bytes
+ArtProject/Assets/Res/TemplateGame/Module/**/*.pdb.bytes.meta
+ArtProject/Assets/Res/TemplateGame/Module/**/HotUpdate*Assembly.txt.bytes
+ArtProject/Assets/Res/TemplateGame/Module/**/HotUpdate*Assembly.txt.bytes.meta
