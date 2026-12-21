@@ -1,6 +1,0 @@
-﻿{
-    "name": "StompyRobot.SRF",
-    "defineConstraints": [
-        "!DISABLE_SRDEBUGGER"
-    ]
-}
