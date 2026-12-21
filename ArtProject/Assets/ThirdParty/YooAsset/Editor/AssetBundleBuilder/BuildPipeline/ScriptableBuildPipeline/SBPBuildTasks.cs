@@ -28,7 +28,7 @@ namespace UnityEditor.Build.Pipeline.Tasks
 #endif
             buildTasks.Add(new CalculateAssetDependencyData());
             buildTasks.Add(new StripUnusedSpriteSources());
-            buildTasks.Add(new CreateBuiltInShadersBundle(builtInShaderBundleName));
+            buildTasks.Add(new CreateBuiltInShadersBundle(builtInShaderBundleName)); // 项目改动：官方 2.1.2 要求 SBP 2.x 的 CreateBuiltInBundle，我们留在 SBP 1.21.25，沿用 1.x 的写法
             buildTasks.Add(new PostDependencyCallback());
 
             // Packing

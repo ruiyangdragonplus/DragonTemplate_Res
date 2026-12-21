@@ -21,8 +21,8 @@ MonoBehaviour:
     EnableAddressable: 1
     LocationToLower: 0
     IncludeAssetGUID: 0
-    IgnoreDefaultType: 0
     AutoCollectShaders: 1
+    IgnoreRuleName: KeepUnknownTypeIgnoreRule
     Groups:
     - GroupName: GamePlay
       GroupDesc: 
