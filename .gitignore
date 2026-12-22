@@ -38,3 +38,7 @@ ArtProject/Assets/Res/TemplateGame/Module/**/*.pdb.bytes
 ArtProject/Assets/Res/TemplateGame/Module/**/*.pdb.bytes.meta
 ArtProject/Assets/Res/TemplateGame/Module/**/HotUpdate*Assembly.txt.bytes
 ArtProject/Assets/Res/TemplateGame/Module/**/HotUpdate*Assembly.txt.bytes.meta
+ArtProject/Assets/Res/TemplateGame/Launcher/Module/**/*.dll.bytes
+ArtProject/Assets/Res/TemplateGame/Launcher/Module/**/*.dll.bytes.meta
+ArtProject/Assets/Res/TemplateGame/Launcher/Module/**/*.pdb.bytes
+ArtProject/Assets/Res/TemplateGame/Launcher/Module/**/*.pdb.bytes.meta
